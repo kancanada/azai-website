@@ -45,7 +45,7 @@
       "image": "https://azai.ca/paper/icon.png",
       "screenshot": [
         "https://azai.ca/paper/img/library.jpg",
-        "https://azai.ca/paper/img/scan.jpg",
+        "https://azai.ca/paper/img/start.jpg",
         "https://azai.ca/paper/img/write.jpg",
         "https://azai.ca/paper/img/export.jpg",
         "https://azai.ca/paper/img/ebook.jpg"
@@ -190,16 +190,17 @@
   .fan .p2 { left: 50%; margin-left: -135px; width: 270px; top: 0; transform: rotate(-2deg); z-index: 2; }
   .fan:hover .p1 { transform: rotate(-14deg) translate(-10px,40px); }
   .fan:hover .p3 { transform: rotate(13deg) translate(10px,30px); }
-  .doodle { position: absolute; fill: none; stroke: #FFF7F0; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
-  .doodle.sig { width: 260px; bottom: -6px; left: 50%; margin-left: -130px; z-index: 3; }
-  .doodle.sig path { stroke-dasharray: 900; stroke-dashoffset: 900; animation: draw 1.6s 1.8s ease-out forwards; }
-  @media (prefers-reduced-motion: reduce) { .hero-wrap h1 svg path, .doodle.sig path { animation: none; stroke-dashoffset: 0; } }
+  .zoom { position: absolute; z-index: 3; left: -40px; bottom: 30px; width: 360px; margin: 0; background: #fff; border-radius: 22px; padding: 10px; box-shadow: 0 30px 70px rgba(40,10,0,.5); transform: rotate(-3deg); animation: pop .6s 1.2s both cubic-bezier(.2,.9,.3,1.3); }
+  .zoom img { border-radius: 14px; }
+  @keyframes pop { from { opacity: 0; transform: rotate(-3deg) scale(.8); } to { opacity: 1; transform: rotate(-3deg) scale(1); } }
+  @media (prefers-reduced-motion: reduce) { .hero-wrap h1 svg path { animation: none; stroke-dashoffset: 0; } .zoom { animation: none; } }
   @media (max-width: 980px) {
     .hero-wrap .hero { grid-template-columns: 1fr; padding: 48px 20px 64px; }
     .hero-wrap h1 { font-size: 64px; letter-spacing: -1.5px; }
-    .fan { height: 460px; max-width: 420px; margin: 0 auto; width: 100%; }
-    .fan .phone { width: 180px; }
-    .fan .p2 { width: 200px; margin-left: -100px; }
+    .fan { height: 520px; max-width: 360px; margin: 0 auto; width: 100%; }
+    .fan .p1, .fan .p3 { display: none; }
+    .fan .p2 { width: 230px; margin-left: -115px; transform: rotate(-2deg); }
+    .zoom { left: 50%; margin-left: -165px; width: 330px; bottom: 0; }
   }
 
   /* ---- Sections ---- */
@@ -311,7 +312,7 @@
     <div class="phone p1"><img src="/paper/img/ebook.jpg" width="600" height="1333" alt="Highlighting a line in an ebook"></div>
     <div class="phone p3"><img src="/paper/img/export.jpg" width="600" height="1333" alt="Your marked-up PDF, ready to share"></div>
     <div class="phone p2"><img src="/paper/img/write.jpg" width="600" height="1333" alt="A budget spreadsheet with a total circled in red pen"></div>
-    <svg class="doodle sig" viewBox="0 0 300 120" aria-hidden="true"><path d="M10 80 C40 20 70 10 70 60 C70 100 100 40 120 36 C140 32 130 86 160 74 C185 64 196 44 220 50 C240 55 250 70 290 62"/></svg>
+    <figure class="zoom"><img src="/paper/img/zoom.jpg" width="720" height="443" alt="Close-up: the Q4 total of 100400 circled in red pen, with the note over budget - cut?"></figure>
   </div>
  </div>
 </header>
@@ -322,8 +323,7 @@
   <p class="intro">Scan or open a file, write on it, and send it back. Every stroke saves itself.</p>
   <div class="steps">
     <div class="step">
-      <div class="phone"><img src="/paper/img/scan.jpg" width="600" height="1333" loading="lazy"
-           alt="A two-page scan open in Paper's editor, with the pen, highlighter, eraser, text and signature tools"></div>
+      <div class="phone"><img src="/paper/img/start.jpg" width="600" height="1333" loading="lazy" alt="Paper's start screen: Open a file or Scan paper"></div>
       <div class="n">01</div>
       <h3>Scan it</h3>
       <p>Point your camera at the page. Paper finds the edges, straightens the page and cleans up shadows. Scan several pages at once, or pick photos from your gallery.</p>
