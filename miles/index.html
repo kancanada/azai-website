@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AZAI Miles — Automatic Mileage Tracker for IRS and CRA, No Subscription</title>
+<meta name="description" content="AZAI Miles logs every drive on its own. Tap Business or Personal, see what your business miles are worth, and hand your accountant a clean IRS or CRA mileage log. No account, no drive limit, no ads. Pay once.">
+<meta name="author" content="Kan Canada Trading Corp.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://azai.ca/miles/">
+<link rel="icon" type="image/png" href="/miles/favicon.png">
+<link rel="apple-touch-icon" href="/miles/apple-touch-icon.png">
+<meta name="theme-color" content="#F7F8FC">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AZAI">
+<meta property="og:title" content="AZAI Miles — your mileage log writes itself">
+<meta property="og:description" content="Automatic IRS and CRA mileage log for Android. No account, no drive limit, no subscription. Pay once.">
+<meta property="og:image" content="https://azai.ca/miles/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://azai.ca/miles/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AZAI Miles — your mileage log writes itself">
+<meta name="twitter:description" content="Automatic IRS and CRA mileage log for Android. No account, no drive limit, no subscription. Pay once.">
+<meta name="twitter:image" content="https://azai.ca/miles/og.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://azai.ca/miles/#app",
+      "name": "AZAI Miles: Mileage Tracker",
+      "alternateName": "AZAI Miles",
+      "description": "Automatic mileage log for US (IRS) and Canadian (CRA) taxes. Logs every trip on its own; tap Business or Personal; export a PDF or CSV log. No account, no drive limit, no ads. Free, with a one-time Pro purchase.",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Android 10 or later",
+      "url": "https://azai.ca/miles/",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.kancanada.mileage",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.kancanada.mileage",
+      "image": "https://azai.ca/miles/icon.png",
+      "screenshot": [
+        "https://azai.ca/miles/img/trips.jpg",
+        "https://azai.ca/miles/img/notify.jpg",
+        "https://azai.ca/miles/img/sort.jpg",
+        "https://azai.ca/miles/img/log.jpg",
+        "https://azai.ca/miles/img/places.jpg"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Free: automatic tracking, sorting, street names, maps, totals, named places and this month's log preview, with no cap on drives."
+        },
+        {
+          "@type": "Offer",
+          "price": "29.99",
+          "priceCurrency": "USD",
+          "description": "AZAI Miles Pro, a one-time purchase: save, print or email your log, trips that sort themselves, unlimited voice entries and more than one vehicle."
+        }
+      ],
+      "featureList": [
+        "Automatic trip detection",
+        "Business or Personal in one tap",
+        "Street names on trips",
+        "Business miles valued at the IRS rate",
+        "PDF or CSV mileage log with the records the IRS (Publication 463) or CRA asks for",
+        "Named places on a map",
+        "No account, no ads, no advertising ID"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Kan Canada Trading Corp.",
+        "url": "https://azai.ca/",
+        "email": "asoni@kancanada.com"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "AZAI",
+          "item": "https://azai.ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AZAI Miles",
+          "item": "https://azai.ca/miles/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@300;400;500;600&display=swap');
+
+  /* ---- Palette: matches the AZAI Miles app ---- */
+  :root {
+    --bg: #F7F8FC;
+    --bg-2: #FFFFFF;
+    --ink: #14172B;
+    --ink-soft: #545A72;
+    --ink-faint: #8F94A8;
+    --hairline: #DFE2EE;
+    --accent: #2B4BD6;
+    --phone: #15171F;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 400;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--hairline); }
+  a:hover { border-bottom-color: var(--accent); }
+  img { display: block; max-width: 100%; height: auto; }
+
+  nav {
+    display: flex; justify-content: space-between; align-items: center;
+    max-width: 1080px; margin: 0 auto; padding: 24px 40px;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 500; border: 0; font-size: 14px; }
+  .brand img { width: 24px; height: 24px; border-radius: 6px; }
+  .nav-right { font-size: 13px; color: var(--ink-soft); }
+  .nav-right a { color: var(--ink-soft); border: 0; margin-left: 24px; }
+  .nav-right a:hover { color: var(--ink); }
+
+  /* ---- Hero ---- */
+  .hero {
+    max-width: 1080px; margin: 48px auto 96px; padding: 0 40px;
+    display: grid; grid-template-columns: 1fr 300px; gap: 64px; align-items: center;
+  }
+  .eyebrow {
+    font-size: 11px; font-weight: 500; text-transform: uppercase;
+    letter-spacing: 1.6px; color: var(--accent); margin-bottom: 16px;
+  }
+  .hero h1 {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 64px; font-weight: 600; letter-spacing: -1px;
+    line-height: 1.04; margin-bottom: 20px; text-wrap: balance;
+  }
+  .hero h1 em { color: var(--accent); font-style: normal; }
+  .hero .tagline { font-size: 18px; color: var(--ink-soft); max-width: 540px; margin-bottom: 32px; }
+  .checks { list-style: none; margin-bottom: 36px; display: grid; gap: 8px; }
+  .checks li { font-size: 15px; padding-left: 26px; position: relative; }
+  .checks li::before {
+    content: ""; position: absolute; left: 4px; top: 7px;
+    width: 10px; height: 10px; border-radius: 50%; background: var(--accent);
+  }
+  .cta { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 14px 22px; font-size: 14px; font-weight: 500;
+    border: 1px solid var(--hairline); color: var(--ink-soft); border-radius: 999px;
+  }
+  .btn .meta { font-size: 11px; color: var(--ink-faint); margin-left: 6px; }
+  .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .btn.primary .meta { color: #C9D2F7; }
+  .cta small { font-size: 13px; color: var(--ink-soft); }
+
+  .phone {
+    border-radius: 36px; border: 8px solid var(--phone); background: var(--phone);
+    box-shadow: 0 30px 60px rgba(60, 45, 25, 0.22), 0 0 0 1px rgba(0,0,0,0.04); overflow: hidden;
+  }
+  .phone img { border-radius: 28px; }
+
+  /* ---- Sections ---- */
+  section { max-width: 1080px; margin: 0 auto; padding: 72px 40px; border-top: 1px solid var(--hairline); }
+  .section-label {
+    font-size: 11px; font-weight: 500; text-transform: uppercase;
+    letter-spacing: 1.6px; color: var(--accent); margin-bottom: 12px;
+  }
+  section h2 {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 42px; font-weight: 600; letter-spacing: -0.6px; line-height: 1.12;
+    margin-bottom: 16px; max-width: 720px;
+  }
+  section .intro { font-size: 16px; color: var(--ink-soft); max-width: 640px; margin-bottom: 48px; }
+
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+  .step .phone { margin-bottom: 24px; border-width: 6px; border-radius: 30px; }
+  .step .phone img { border-radius: 24px; }
+  .step .n { font-size: 12px; color: var(--accent); font-weight: 500; margin-bottom: 6px; }
+  .step h3 { font-size: 18px; font-weight: 500; margin-bottom: 6px; }
+  .step p { font-size: 14px; color: var(--ink-soft); line-height: 1.6; }
+
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 56px; }
+  .feature h3 { font-size: 17px; font-weight: 500; margin-bottom: 8px; }
+  .feature p { font-size: 14px; color: var(--ink-soft); line-height: 1.6; }
+
+  .split { display: grid; grid-template-columns: 1fr 280px; gap: 64px; align-items: center; }
+  .split p { font-size: 16px; color: var(--ink-soft); margin-bottom: 14px; max-width: 560px; }
+  .split p strong { color: var(--ink); font-weight: 500; }
+
+  .formats { list-style: none; display: grid; gap: 10px; margin: 8px 0 20px; max-width: 560px; }
+  .formats li { font-size: 16px; padding-left: 26px; position: relative; color: var(--ink); }
+  .formats li::before {
+    content: ""; position: absolute; left: 4px; top: 8px;
+    width: 10px; height: 10px; border-radius: 50%; background: var(--accent);
+  }
+  .formats li span { color: var(--ink-soft); }
+
+  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 760px; }
+  .plan { background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 18px; padding: 28px; }
+  .plan.pro { border-color: var(--accent); }
+  .plan .name { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 1.2px; color: var(--ink-soft); }
+  .plan .amount { font-family: 'Source Serif 4', Georgia, serif; font-size: 40px; font-weight: 600; margin: 6px 0 2px; }
+  .plan .sub { font-size: 13px; color: var(--ink-soft); margin-bottom: 16px; }
+  .plan ul { list-style: none; display: grid; gap: 8px; font-size: 14px; }
+  .plan li { padding-left: 20px; position: relative; }
+  .plan li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 600; }
+  .price-note { font-size: 14px; color: var(--ink-soft); margin-top: 20px; max-width: 760px; }
+
+  footer {
+    max-width: 1080px; margin: 0 auto; padding: 48px 40px 64px;
+    border-top: 1px solid var(--hairline);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    font-size: 12px; color: var(--ink-soft);
+  }
+  footer a { color: var(--ink-soft); border: 0; }
+  footer .links a { margin-left: 20px; }
+  footer .links a:hover { color: var(--ink); }
+
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr; gap: 40px; }
+    .hero .phone { max-width: 260px; }
+    .steps, .grid-3 { grid-template-columns: 1fr; gap: 40px; }
+    .step .phone { max-width: 260px; }
+    .split { grid-template-columns: 1fr; gap: 32px; }
+    .split .phone { max-width: 240px; }
+    .plans { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 720px) {
+    .hero h1 { font-size: 44px; }
+    section h2 { font-size: 32px; }
+    nav { padding: 20px 16px; }
+    .nav-right a { margin-left: 16px; }
+    .hero, section, footer { padding-left: 16px; padding-right: 16px; }
+    section { padding-top: 56px; padding-bottom: 56px; }
+    footer .links a { margin-left: 0; margin-right: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <a class="brand" href="/miles/">
+    <img src="/miles/favicon.png" alt="" width="24" height="24">
+    <span>azai miles</span>
+  </a>
+  <div class="nav-right">
+    <a href="#how">How it works</a>
+    <a href="#pricing">Pricing</a>
+    <a href="/">AZAI</a>
+  </div>
+</nav>
+
+<main>
+
+<header class="hero">
+  <div>
+    <div class="eyebrow">Automatic mileage log · Android · US and Canada</div>
+    <h1>Drive as normal. <em>Your mileage log writes itself.</em></h1>
+    <p class="tagline">
+      AZAI Miles logs every trip on its own. Tap Business or Personal and you're
+      done. At tax time, hand your accountant a clean mileage log with the
+      records the IRS or CRA asks for.
+    </p>
+    <ul class="checks">
+      <li>No account to create and no monthly drive limit</li>
+      <li>Business miles and their value at the IRS rate, on the home screen</li>
+      <li>Your trips on your phone, not on our servers (we have none)</li>
+      <li>No ads. Pay once for Pro. Nothing renews</li>
+    </ul>
+    <div class="cta">
+      <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.kancanada.mileage&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dlanding">Get it on Google Play <span class="meta">Free</span></a>
+      <small>Android 10+ · US and Canada</small>
+    </div>
+  </div>
+  <div class="phone"><img src="/miles/img/trips.jpg" width="600" height="1333"
+         alt="AZAI Miles trips screen: this month's business miles and their value at the IRS rate, with trips to sort as Business or Personal"></div>
+</header>
+
+<section id="how">
+  <div class="section-label">How it works</div>
+  <h2>Drive. Tap. Send the log.</h2>
+  <p class="intro">No sign-up: open it and drive. The app does the logging; you make one tap per trip.</p>
+  <div class="steps">
+    <div class="step">
+      <div class="phone"><img src="/miles/img/notify.jpg" width="600" height="1333" loading="lazy"
+         alt="AZAI Miles notification after a trip, with Business and Personal buttons"></div>
+      <div class="n">01</div>
+      <h3>It logs itself</h3>
+      <p>Starts when you drive, stops when you park. Short stops at lights and drive-throughs stay in one trip, and each trip shows the street where you started and stopped.</p>
+    </div>
+    <div class="step">
+      <div class="phone"><img src="/miles/img/sort.jpg" width="600" height="1333" loading="lazy"
+         alt="AZAI Miles trips list with Business and Personal buttons on each trip and an Undo bar"></div>
+      <div class="n">02</div>
+      <h3>Sort in seconds</h3>
+      <p>Tap Business or Personal right on the trip, with Undo, or straight from the notification. Sort a whole week at once. Personal trips never need a purpose.</p>
+    </div>
+    <div class="step">
+      <div class="phone"><img src="/miles/img/log.jpg" width="600" height="1333" loading="lazy"
+         alt="AZAI Miles reports screen: log ready for tax time, business and personal miles, and a preview of the mileage log"></div>
+      <div class="n">03</div>
+      <h3>Hand over a clean log</h3>
+      <p>PDF or CSV for any dates: date, start and end, miles, purpose, vehicle and totals. "Ready for tax time?" shows what's missing before you send it.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-label">Features</div>
+  <h2>Know what your driving is worth.</h2>
+  <p class="intro">Made for the self-employed, tradespeople and employees who get paid back for their miles.</p>
+  <div class="grid-3">
+    <div class="feature">
+      <h3>Money on the home screen</h3>
+      <p>This month's business miles and their value at the IRS rate (72.5¢ a mile in 2026). In Canada, business kilometres and how much of your driving was for work.</p>
+    </div>
+    <div class="feature">
+      <h3>The records the IRS asks for</h3>
+      <p>Logs include the records in IRS Publication 463, or the records the CRA asks for, with your name, business and license plate at the top.</p>
+    </div>
+    <div class="feature">
+      <h3>Honest by design</h3>
+      <p>Trips added by hand are marked, so the log stays honest. Missed one? Add it by hand, or add the way back in one tap.</p>
+    </div>
+    <div class="feature">
+      <h3>Watch a trip live</h3>
+      <p>See the trip on the map as you drive, with a Stop button. Add parking and tolls to any trip.</p>
+    </div>
+    <div class="feature">
+      <h3>A clear alert, a one-tap fix</h3>
+      <p>If tracking ever stops, the app tells you plainly and gives you one button to fix it.</p>
+    </div>
+    <div class="feature">
+      <h3>Monthly reminder</h3>
+      <p>On the 1st of each month, a reminder that last month's log is ready.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="split">
+    <div>
+      <div class="section-label">Your places</div>
+      <h2>Name a place once. Every trip there shows the name.</h2>
+      <p>Call it "Shop" or "Smith job" and it's named on every trip from then on. See all your places on a map, and add one by searching or by moving a pin.</p>
+      <p>With Pro, trips sort themselves: your regular places, regular routes and work hours, including split shifts.</p>
+    </div>
+    <div class="phone"><img src="/miles/img/places.jpg" width="600" height="1333" loading="lazy"
+         alt="AZAI Miles places screen: a map of named places and a list with how many trips went to each"></div>
+  </div>
+</section>
+
+<section>
+  <div class="section-label">Privacy</div>
+  <h2>No account. No ads. Your trips on your phone.</h2>
+  <p class="intro">Your trips are stored on your phone, not on our servers: we have none. No ads and no advertising ID. Back up to a file wherever you choose, such as your own Google Drive.</p>
+  <p class="intro" style="margin-bottom:0">Read the full <a href="/miles/privacy.html">privacy policy</a>.</p>
+</section>
+
+<section id="pricing">
+  <div class="section-label">Pricing</div>
+  <h2>Free to log. Pay once for Pro.</h2>
+  <p class="intro">No cap on drives in either version. Pro is one payment, not a subscription. Nothing renews.</p>
+  <div class="plans">
+    <div class="plan">
+      <div class="name">Free</div>
+      <div class="amount">$0</div>
+      <div class="sub">No cap on drives</div>
+      <ul>
+        <li>Automatic tracking and sorting</li>
+        <li>Street names and maps</li>
+        <li>Totals and named places</li>
+        <li>This month's log preview</li>
+        <li>10 voice entries to try</li>
+      </ul>
+    </div>
+    <div class="plan pro">
+      <div class="name">AZAI Miles Pro</div>
+      <div class="amount">US$29.99</div>
+      <div class="sub">One time · CA$39.99 in Canada</div>
+      <ul>
+        <li>Everything in Free</li>
+        <li>Save, print or email your log (PDF or spreadsheet), with one tap to your accountant</li>
+        <li>Trips that sort themselves: regular places, routes and work hours</li>
+        <li>Unlimited voice entries</li>
+        <li>More than one vehicle</li>
+      </ul>
+    </div>
+  </div>
+  <p class="price-note">Google Play shows the price in your local currency. New users see a launch price for 72 hours after first opening the app.</p>
+</section>
+
+</main>
+
+<footer>
+  <div>AZAI Miles is made by Kan Canada Trading Corp., British Columbia, Canada · <a href="/">AZAI</a></div>
+  <div class="links">
+    <a href="/">All apps</a>
+    <a href="/miles/privacy.html">Privacy</a>
+    <a href="mailto:asoni@kancanada.com">Contact</a>
+  </div>
+</footer>
+
+</body>
+</html>

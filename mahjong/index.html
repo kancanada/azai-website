@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahjong Solitaire: Zen Tiles — Relaxing Tile Matching for Android, Offline</title>
+<meta name="description" content="Mahjong Solitaire: Zen Tiles is a calm tile-matching game for Android. Big, clear tiles, an Easy Read tile set, 600 levels, a Daily Challenge, and it plays offline. Free with ads; remove ads once.">
+<meta name="author" content="Kan Canada Trading Corp.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://azai.ca/mahjong/">
+<link rel="icon" type="image/png" href="/mahjong/favicon.png">
+<link rel="apple-touch-icon" href="/mahjong/apple-touch-icon.png">
+<meta name="theme-color" content="#EEF1EA">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AZAI">
+<meta property="og:title" content="Mahjong Solitaire: Zen Tiles — relaxing tile matching">
+<meta property="og:description" content="Big, clear tiles, 600 levels and a Daily Challenge. Plays offline. Free with ads, or remove them once.">
+<meta property="og:image" content="https://azai.ca/mahjong/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://azai.ca/mahjong/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mahjong Solitaire: Zen Tiles — relaxing tile matching">
+<meta name="twitter:description" content="Big, clear tiles, 600 levels and a Daily Challenge. Plays offline. Free with ads, or remove them once.">
+<meta name="twitter:image" content="https://azai.ca/mahjong/og.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://azai.ca/mahjong/#app",
+      "name": "Mahjong Solitaire: Zen Tiles",
+      "alternateName": "Mahjong Solitaire",
+      "description": "A calm mahjong solitaire tile-matching game: 600 levels across 40 original layouts, a Daily Challenge, Classic and Easy Read tile sets, and it plays offline. Free with ads, with a one-time purchase to remove ads.",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Android 7.0 or later",
+      "url": "https://azai.ca/mahjong/",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.kancanada.mahjong",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.kancanada.mahjong",
+      "image": "https://azai.ca/mahjong/icon.png",
+      "screenshot": [
+        "https://azai.ca/mahjong/img/home.jpg",
+        "https://azai.ca/mahjong/img/play.jpg",
+        "https://azai.ca/mahjong/img/easyread.jpg",
+        "https://azai.ca/mahjong/img/daily.jpg",
+        "https://azai.ca/mahjong/img/freeplay.jpg"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Free to play, with ads."
+        },
+        {
+          "@type": "Offer",
+          "price": "2.99",
+          "priceCurrency": "USD",
+          "description": "Remove Ads, a one-time purchase: removes banner and between-level ads for good and adds 2 extra hints every level."
+        }
+      ],
+      "featureList": [
+        "Every board can be solved",
+        "600 levels across 40 original layouts",
+        "Daily Challenge with a calendar and streak",
+        "Classic and Easy Read tile sets",
+        "Unlimited undo, hints and shuffles",
+        "Plays offline"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Kan Canada Trading Corp.",
+        "url": "https://azai.ca/",
+        "email": "asoni@kancanada.com"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "AZAI",
+          "item": "https://azai.ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Mahjong Solitaire",
+          "item": "https://azai.ca/mahjong/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@300;400;500;600&display=swap');
+
+  /* ---- Palette: matches the Mahjong Solitaire app ---- */
+  :root {
+    --bg: #EEF1EA;
+    --bg-2: #FBFCF8;
+    --ink: #1D2A22;
+    --ink-soft: #55635A;
+    --ink-faint: #8B978F;
+    --hairline: #D7DED3;
+    --accent: #2E6B4E;
+    --phone: #18201B;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 400;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--hairline); }
+  a:hover { border-bottom-color: var(--accent); }
+  img { display: block; max-width: 100%; height: auto; }
+
+  nav {
+    display: flex; justify-content: space-between; align-items: center;
+    max-width: 1080px; margin: 0 auto; padding: 24px 40px;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 500; border: 0; font-size: 14px; }
+  .brand img { width: 24px; height: 24px; border-radius: 6px; }
+  .nav-right { font-size: 13px; color: var(--ink-soft); }
+  .nav-right a { color: var(--ink-soft); border: 0; margin-left: 24px; }
+  .nav-right a:hover { color: var(--ink); }
+
+  /* ---- Hero ---- */
+  .hero {
+    max-width: 1080px; margin: 48px auto 96px; padding: 0 40px;
+    display: grid; grid-template-columns: 1fr 300px; gap: 64px; align-items: center;
+  }
+  .eyebrow {
+    font-size: 11px; font-weight: 500; text-transform: uppercase;
+    letter-spacing: 1.6px; color: var(--accent); margin-bottom: 16px;
+  }
+  .hero h1 {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 64px; font-weight: 600; letter-spacing: -1px;
+    line-height: 1.04; margin-bottom: 20px; text-wrap: balance;
+  }
+  .hero h1 em { color: var(--accent); font-style: normal; }
+  .hero .tagline { font-size: 18px; color: var(--ink-soft); max-width: 540px; margin-bottom: 32px; }
+  .checks { list-style: none; margin-bottom: 36px; display: grid; gap: 8px; }
+  .checks li { font-size: 15px; padding-left: 26px; position: relative; }
+  .checks li::before {
+    content: ""; position: absolute; left: 4px; top: 7px;
+    width: 10px; height: 10px; border-radius: 50%; background: var(--accent);
+  }
+  .cta { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 14px 22px; font-size: 14px; font-weight: 500;
+    border: 1px solid var(--hairline); color: var(--ink-soft); border-radius: 999px;
+  }
+  .btn .meta { font-size: 11px; color: var(--ink-faint); margin-left: 6px; }
+  .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .btn.primary .meta { color: #BFD8C9; }
+  .cta small { font-size: 13px; color: var(--ink-soft); }
+
+  .phone {
+    border-radius: 36px; border: 8px solid var(--phone); background: var(--phone);
+    box-shadow: 0 30px 60px rgba(60, 45, 25, 0.22), 0 0 0 1px rgba(0,0,0,0.04); overflow: hidden;
+  }
+  .phone img { border-radius: 28px; }
+
+  /* ---- Sections ---- */
+  section { max-width: 1080px; margin: 0 auto; padding: 72px 40px; border-top: 1px solid var(--hairline); }
+  .section-label {
+    font-size: 11px; font-weight: 500; text-transform: uppercase;
+    letter-spacing: 1.6px; color: var(--accent); margin-bottom: 12px;
+  }
+  section h2 {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 42px; font-weight: 600; letter-spacing: -0.6px; line-height: 1.12;
+    margin-bottom: 16px; max-width: 720px;
+  }
+  section .intro { font-size: 16px; color: var(--ink-soft); max-width: 640px; margin-bottom: 48px; }
+
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+  .step .phone { margin-bottom: 24px; border-width: 6px; border-radius: 30px; }
+  .step .phone img { border-radius: 24px; }
+  .step .n { font-size: 12px; color: var(--accent); font-weight: 500; margin-bottom: 6px; }
+  .step h3 { font-size: 18px; font-weight: 500; margin-bottom: 6px; }
+  .step p { font-size: 14px; color: var(--ink-soft); line-height: 1.6; }
+
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 56px; }
+  .feature h3 { font-size: 17px; font-weight: 500; margin-bottom: 8px; }
+  .feature p { font-size: 14px; color: var(--ink-soft); line-height: 1.6; }
+
+  .split { display: grid; grid-template-columns: 1fr 280px; gap: 64px; align-items: center; }
+  .split p { font-size: 16px; color: var(--ink-soft); margin-bottom: 14px; max-width: 560px; }
+  .split p strong { color: var(--ink); font-weight: 500; }
+
+  .formats { list-style: none; display: grid; gap: 10px; margin: 8px 0 20px; max-width: 560px; }
+  .formats li { font-size: 16px; padding-left: 26px; position: relative; color: var(--ink); }
+  .formats li::before {
+    content: ""; position: absolute; left: 4px; top: 8px;
+    width: 10px; height: 10px; border-radius: 50%; background: var(--accent);
+  }
+  .formats li span { color: var(--ink-soft); }
+
+  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 760px; }
+  .plan { background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 18px; padding: 28px; }
+  .plan.pro { border-color: var(--accent); }
+  .plan .name { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 1.2px; color: var(--ink-soft); }
+  .plan .amount { font-family: 'Source Serif 4', Georgia, serif; font-size: 40px; font-weight: 600; margin: 6px 0 2px; }
+  .plan .sub { font-size: 13px; color: var(--ink-soft); margin-bottom: 16px; }
+  .plan ul { list-style: none; display: grid; gap: 8px; font-size: 14px; }
+  .plan li { padding-left: 20px; position: relative; }
+  .plan li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 600; }
+  .price-note { font-size: 14px; color: var(--ink-soft); margin-top: 20px; max-width: 760px; }
+
+  footer {
+    max-width: 1080px; margin: 0 auto; padding: 48px 40px 64px;
+    border-top: 1px solid var(--hairline);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    font-size: 12px; color: var(--ink-soft);
+  }
+  footer a { color: var(--ink-soft); border: 0; }
+  footer .links a { margin-left: 20px; }
+  footer .links a:hover { color: var(--ink); }
+
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr; gap: 40px; }
+    .hero .phone { max-width: 260px; }
+    .steps, .grid-3 { grid-template-columns: 1fr; gap: 40px; }
+    .step .phone { max-width: 260px; }
+    .split { grid-template-columns: 1fr; gap: 32px; }
+    .split .phone { max-width: 240px; }
+    .plans { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 720px) {
+    .hero h1 { font-size: 44px; }
+    section h2 { font-size: 32px; }
+    nav { padding: 20px 16px; }
+    .nav-right a { margin-left: 16px; }
+    .hero, section, footer { padding-left: 16px; padding-right: 16px; }
+    section { padding-top: 56px; padding-bottom: 56px; }
+    footer .links a { margin-left: 0; margin-right: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <a class="brand" href="/mahjong/">
+    <img src="/mahjong/favicon.png" alt="" width="24" height="24">
+    <span>mahjong solitaire</span>
+  </a>
+  <div class="nav-right">
+    <a href="#how">How it works</a>
+    <a href="#pricing">Pricing</a>
+    <a href="/">AZAI</a>
+  </div>
+</nav>
+
+<main>
+
+<header class="hero">
+  <div>
+    <div class="eyebrow">Mahjong solitaire · Android</div>
+    <h1>Unwind with a calm game of <em>Mahjong Solitaire.</em></h1>
+    <p class="tagline">
+      Match pairs of identical tiles to clear the board. Every board can be
+      solved, so a good game always comes down to your choices, never to luck.
+    </p>
+    <ul class="checks">
+      <li>Big, clear tiles, and an Easy Read tile set</li>
+      <li>600 levels across 40 original layouts</li>
+      <li>A new Daily Challenge every day</li>
+      <li>Plays offline: on the train, on a flight, anywhere</li>
+    </ul>
+    <div class="cta">
+      <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.kancanada.mahjong&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dlanding">Get it on Google Play <span class="meta">Free, with ads</span></a>
+      <small>Android 7.0+</small>
+    </div>
+  </div>
+  <div class="phone"><img src="/mahjong/img/home.jpg" width="600" height="919"
+         alt="Mahjong Solitaire: Zen Tiles home screen with Play, Daily Challenge, Levels, Free Play and Settings"></div>
+</header>
+
+<section id="how">
+  <div class="section-label">How it plays</div>
+  <h2>Match pairs. Clear the board. Breathe.</h2>
+  <p class="intro">Quick 2-minute boards or the full 144 tiles. Your game is saved automatically, so you can stop and pick up any time.</p>
+  <div class="steps">
+    <div class="step">
+      <div class="phone"><img src="/mahjong/img/play.jpg" width="600" height="919" loading="lazy"
+         alt="A Mahjong Solitaire level in progress with Undo, Hint and Shuffle buttons"></div>
+      <div class="n">01</div>
+      <h3>Play your way</h3>
+      <p>Unlimited undo, plus hints and shuffles when you need them. Earn up to 3 stars a level to unlock new tile colours and backgrounds.</p>
+    </div>
+    <div class="step">
+      <div class="phone"><img src="/mahjong/img/easyread.jpg" width="600" height="919" loading="lazy"
+         alt="A Mahjong Solitaire board in the Easy Read tile set with large numbers, on a dark background"></div>
+      <div class="n">02</div>
+      <h3>Easy on the eyes</h3>
+      <p>Two tile sets: Classic, and Easy Read with large numbers and simple symbols. Optional shading of blocked tiles, light and dark backgrounds, and pinch to zoom.</p>
+    </div>
+    <div class="step">
+      <div class="phone"><img src="/mahjong/img/daily.jpg" width="600" height="919" loading="lazy"
+         alt="Mahjong Solitaire Daily Challenge calendar for November 2026"></div>
+      <div class="n">03</div>
+      <h3>A puzzle every day</h3>
+      <p>A new Daily Challenge every day, with a calendar and a streak to keep.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="split">
+    <div>
+      <div class="section-label">Free Play</div>
+      <h2>Any layout you've reached, any time.</h2>
+      <p>New layouts open up as you play through the levels. Free Play lets you go back to any of them, from small boards to the full 144 tiles.</p>
+      <p>Gentle sounds and a peaceful soundtrack, with sound, music and vibration each easy to turn off.</p>
+    </div>
+    <div class="phone"><img src="/mahjong/img/freeplay.jpg" width="600" height="919" loading="lazy"
+         alt="Mahjong Solitaire Free Play screen with a grid of tile layouts"></div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="section-label">Pricing</div>
+  <h2>Free to play, with ads. Remove them once.</h2>
+  <p class="intro">The whole game is free and shows ads. A one-time purchase removes banner and between-level ads for good.</p>
+  <div class="plans">
+    <div class="plan">
+      <div class="name">Free</div>
+      <div class="amount">$0</div>
+      <div class="sub">With ads</div>
+      <ul>
+        <li>All 600 levels and 40 layouts</li>
+        <li>Daily Challenge and Free Play</li>
+        <li>Both tile sets</li>
+        <li>Plays offline</li>
+      </ul>
+    </div>
+    <div class="plan pro">
+      <div class="name">Remove Ads</div>
+      <div class="amount">US$2.99</div>
+      <div class="sub">One time, for good</div>
+      <ul>
+        <li>No banner or between-level ads</li>
+        <li>2 extra hints every level</li>
+        <li>Optional ads for rewards stay available</li>
+      </ul>
+    </div>
+  </div>
+  <p class="price-note">Prices are set in US dollars; Google Play shows the price in your local currency, and it varies by country. Ads are served by Google AdMob; see the <a href="/mahjong/privacy.html">privacy policy</a> for what that means for your data.</p>
+</section>
+
+</main>
+
+<footer>
+  <div>Mahjong Solitaire: Zen Tiles is made by Kan Canada Trading Corp., British Columbia, Canada · <a href="/">AZAI</a></div>
+  <div class="links">
+    <a href="/">All apps</a>
+    <a href="/mahjong/privacy.html">Privacy</a>
+    <a href="mailto:asoni@kancanada.com">Contact</a>
+  </div>
+</footer>
+
+</body>
+</html>
