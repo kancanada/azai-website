@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paper — Scan, Sign and Write on PDFs on Android, No Subscription</title>
+<meta name="description" content="Paper for Android: scan a paper form with your camera, write on it with your pen, sign it and send a clean PDF. Opens Word, Excel, PowerPoint and ebooks too. No account, no ads, no subscription. Paper never uploads your files.">
+<meta name="keywords" content="scan and sign app, sign PDF android, write on PDF, PDF annotator, S Pen PDF, document scanner, fill PDF form, annotate Word Excel PowerPoint, no subscription PDF app, Android">
+<meta name="author" content="Kan Canada Trading Corp.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://azai.ca/paper/">
+<link rel="icon" type="image/png" href="/paper/favicon.png">
+<link rel="apple-touch-icon" href="/paper/apple-touch-icon.png">
+<meta name="theme-color" content="#F5F0E6">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AZAI">
+<meta property="og:title" content="Paper — Scan it. Sign it. Send it.">
+<meta property="og:description" content="Scan a paper form, write on it with your pen, sign it and send a clean PDF. No account, no ads, no subscription. Paper never uploads your files.">
+<meta property="og:image" content="https://azai.ca/paper/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://azai.ca/paper/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Paper — scan, sign and write on PDFs on Android">
+<meta name="twitter:description" content="Scan it. Sign it. Send it. No subscription. Paper never uploads your files.">
+<meta name="twitter:image" content="https://azai.ca/paper/og.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://azai.ca/paper/#app",
+      "name": "Paper: Document Annotator",
+      "alternateName": "Paper",
+      "description": "Scan a paper form with your camera, write on it with your pen, sign it and send a clean PDF. Opens PDF, Word, Excel, PowerPoint, EPUB and images. No account, no ads, no subscription. Paper never uploads your files.",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Productivity",
+      "operatingSystem": "Android 10 or later",
+      "url": "https://azai.ca/paper/",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.kancanada.paper",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.kancanada.paper",
+      "image": "https://azai.ca/paper/icon.png",
+      "screenshot": [
+        "https://azai.ca/paper/img/library.jpg",
+        "https://azai.ca/paper/img/scan.jpg",
+        "https://azai.ca/paper/img/write.jpg",
+        "https://azai.ca/paper/img/export.jpg",
+        "https://azai.ca/paper/img/ebook.jpg"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Free: scanning, opening files and writing on them, plus your first 5 PDF exports."
+        },
+        {
+          "@type": "Offer",
+          "price": "9.99",
+          "priceCurrency": "USD",
+          "description": "Paper Pro, a one-time purchase: unlimited exports and no footer. No subscription."
+        }
+      ],
+      "featureList": [
+        "Scan with your camera: edges found, pages straightened, shadows cleaned",
+        "Several pages in one scan",
+        "Pen with pressure for S Pen and any stylus",
+        "Highlighter, eraser, text and signature",
+        "Stylus only mode",
+        "Export the whole file or one page as a clean PDF",
+        "Opens PDF, Word (DOCX), Excel (XLSX, XLS, CSV), PowerPoint (PPTX), EPUB without DRM, JPG, PNG, HEIC and plain text",
+        "No account, no ads, no internet access of its own"
+      ],
+      "publisher": { "@type": "Organization", "name": "Kan Canada Trading Corp.", "url": "https://azai.ca/", "email": "asoni@kancanada.com" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "AZAI", "item": "https://azai.ca/" },
+        { "@type": "ListItem", "position": 2, "name": "Paper", "item": "https://azai.ca/paper/" }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@300;400;500;600&display=swap');
+
+  /* ---- Palette: matches the Paper app ---- */
+  :root {
+    --bg:       #F5F0E6;
+    --bg-2:     #FFFDF8;
+    --ink:      #1E1C19;
+    --ink-soft: #5B554C;
+    --ink-faint:#9A8F82;
+    --hairline: #E3D9C7;
+    --accent:   #B8391B;
+    --phone:    #1E1B17;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 400;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--hairline); }
+  a:hover { border-bottom-color: var(--accent); }
+  img { display: block; max-width: 100%; height: auto; }
+
+  nav {
+    display: flex; justify-content: space-between; align-items: center;
+    max-width: 1080px; margin: 0 auto; padding: 24px 40px;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 500; border: 0; font-size: 14px; }
+  .brand img { width: 24px; height: 24px; border-radius: 6px; }
+  .nav-right { font-size: 13px; color: var(--ink-soft); }
+  .nav-right a { color: var(--ink-soft); border: 0; margin-left: 24px; }
+  .nav-right a:hover { color: var(--ink); }
+
+  /* ---- Hero ---- */
+  .hero {
+    max-width: 1080px; margin: 48px auto 96px; padding: 0 40px;
+    display: grid; grid-template-columns: 1fr 300px; gap: 64px; align-items: center;
+  }
+  .eyebrow {
+    font-size: 11px; font-weight: 500; text-transform: uppercase;
+    letter-spacing: 1.6px; color: var(--accent); margin-bottom: 16px;
+  }
+  .hero h1 {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 64px; font-weight: 600; letter-spacing: -1px;
+    line-height: 1.04; margin-bottom: 20px; text-wrap: balance;
+  }
+  .hero h1 em { color: var(--accent); font-style: normal; }
+  .hero .tagline { font-size: 18px; color: var(--ink-soft); max-width: 540px; margin-bottom: 32px; }
+  .checks { list-style: none; margin-bottom: 36px; display: grid; gap: 8px; }
+  .checks li { font-size: 15px; padding-left: 26px; position: relative; }
+  .checks li::before {
+    content: ""; position: absolute; left: 4px; top: 7px;
+    width: 10px; height: 10px; border-radius: 50%; background: var(--accent);
+  }
+  .cta { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 14px 22px; font-size: 14px; font-weight: 500;
+    border: 1px solid var(--hairline); color: var(--ink-soft); border-radius: 999px;
+  }
+  .btn .meta { font-size: 11px; color: var(--ink-faint); margin-left: 6px; }
+  .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .btn.primary .meta { color: #F4CFC6; }
+  .cta small { font-size: 13px; color: var(--ink-soft); }
+
+  .phone {
+    border-radius: 36px; border: 8px solid var(--phone); background: var(--phone);
+    box-shadow: 0 30px 60px rgba(60, 45, 25, 0.22), 0 0 0 1px rgba(0,0,0,0.04); overflow: hidden;
+  }
+  .phone img { border-radius: 28px; }
+
+  /* ---- Sections ---- */
+  section { max-width: 1080px; margin: 0 auto; padding: 72px 40px; border-top: 1px solid var(--hairline); }
+  .section-label {
+    font-size: 11px; font-weight: 500; text-transform: uppercase;
+    letter-spacing: 1.6px; color: var(--accent); margin-bottom: 12px;
+  }
+  section h2 {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 42px; font-weight: 600; letter-spacing: -0.6px; line-height: 1.12;
+    margin-bottom: 16px; max-width: 720px;
+  }
+  section .intro { font-size: 16px; color: var(--ink-soft); max-width: 640px; margin-bottom: 48px; }
+
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+  .step .phone { margin-bottom: 24px; border-width: 6px; border-radius: 30px; }
+  .step .phone img { border-radius: 24px; }
+  .step .n { font-size: 12px; color: var(--accent); font-weight: 500; margin-bottom: 6px; }
+  .step h3 { font-size: 18px; font-weight: 500; margin-bottom: 6px; }
+  .step p { font-size: 14px; color: var(--ink-soft); line-height: 1.6; }
+
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 56px; }
+  .feature h3 { font-size: 17px; font-weight: 500; margin-bottom: 8px; }
+  .feature p { font-size: 14px; color: var(--ink-soft); line-height: 1.6; }
+
+  .split { display: grid; grid-template-columns: 1fr 280px; gap: 64px; align-items: center; }
+  .split p { font-size: 16px; color: var(--ink-soft); margin-bottom: 14px; max-width: 560px; }
+  .split p strong { color: var(--ink); font-weight: 500; }
+
+  .formats { list-style: none; display: grid; gap: 10px; margin: 8px 0 20px; max-width: 560px; }
+  .formats li { font-size: 16px; padding-left: 26px; position: relative; color: var(--ink); }
+  .formats li::before {
+    content: ""; position: absolute; left: 4px; top: 8px;
+    width: 10px; height: 10px; border-radius: 50%; background: var(--accent);
+  }
+  .formats li span { color: var(--ink-soft); }
+
+  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 760px; }
+  .plan { background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 18px; padding: 28px; }
+  .plan.pro { border-color: var(--accent); }
+  .plan .name { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 1.2px; color: var(--ink-soft); }
+  .plan .amount { font-family: 'Source Serif 4', Georgia, serif; font-size: 40px; font-weight: 600; margin: 6px 0 2px; }
+  .plan .sub { font-size: 13px; color: var(--ink-soft); margin-bottom: 16px; }
+  .plan ul { list-style: none; display: grid; gap: 8px; font-size: 14px; }
+  .plan li { padding-left: 20px; position: relative; }
+  .plan li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 600; }
+  .price-note { font-size: 14px; color: var(--ink-soft); margin-top: 20px; max-width: 760px; }
+
+  footer {
+    max-width: 1080px; margin: 0 auto; padding: 48px 40px 64px;
+    border-top: 1px solid var(--hairline);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    font-size: 12px; color: var(--ink-soft);
+  }
+  footer a { color: var(--ink-soft); border: 0; }
+  footer .links a { margin-left: 20px; }
+  footer .links a:hover { color: var(--ink); }
+
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr; gap: 40px; }
+    .hero .phone { max-width: 260px; }
+    .steps, .grid-3 { grid-template-columns: 1fr; gap: 40px; }
+    .step .phone { max-width: 260px; }
+    .split { grid-template-columns: 1fr; gap: 32px; }
+    .split .phone { max-width: 240px; }
+    .plans { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 720px) {
+    .hero h1 { font-size: 44px; }
+    section h2 { font-size: 32px; }
+    nav { padding: 20px 16px; }
+    .nav-right a { margin-left: 16px; }
+    .hero, section, footer { padding-left: 16px; padding-right: 16px; }
+    section { padding-top: 56px; padding-bottom: 56px; }
+    footer .links a { margin-left: 0; margin-right: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <a class="brand" href="/paper/">
+    <img src="/paper/favicon.png" alt="" width="24" height="24">
+    <span>paper</span>
+  </a>
+  <div class="nav-right">
+    <a href="#how">How it works</a>
+    <a href="#pricing">Pricing</a>
+    <a href="/">AZAI</a>
+  </div>
+</nav>
+
+<main>
+
+<header class="hero">
+  <div>
+    <div class="eyebrow">Scan, sign and write on PDFs · Android</div>
+    <h1>Scan it. Sign it. <em>Send it.</em></h1>
+    <p class="tagline">
+      Scan a paper form with your camera, write on it with your pen, sign it
+      and send a clean PDF. Or open a PDF you already have. No subscription.
+    </p>
+    <ul class="checks">
+      <li>Paper never uploads your files</li>
+      <li>A pen with pressure, for S Pen and any stylus</li>
+      <li>No account, no ads</li>
+      <li>5 free exports, then US$9.99 once. No subscription</li>
+    </ul>
+    <div class="cta">
+      <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.kancanada.paper&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dlanding">Get it on Google Play <span class="meta">Free</span></a>
+      <small>Android 10+</small>
+    </div>
+  </div>
+  <div class="phone">
+    <img src="/paper/img/library.jpg" width="600" height="1333"
+         alt="Paper home screen: a recent two-page scan, with Scan and Open a file buttons">
+  </div>
+</header>
+
+<section id="how">
+  <div class="section-label">How it works</div>
+  <h2>From paper form to signed PDF.</h2>
+  <p class="intro">Scan or open a file, write on it, and send it back. Every stroke saves itself.</p>
+  <div class="steps">
+    <div class="step">
+      <div class="phone"><img src="/paper/img/scan.jpg" width="600" height="1333" loading="lazy"
+           alt="A two-page scan open in Paper's editor, with the pen, highlighter, eraser, text and signature tools"></div>
+      <div class="n">01</div>
+      <h3>Scan it</h3>
+      <p>Point your camera at the page. Paper finds the edges, straightens the page and cleans up shadows. Scan several pages at once, or pick photos from your gallery.</p>
+    </div>
+    <div class="step">
+      <div class="phone"><img src="/paper/img/write.jpg" width="600" height="1333" loading="lazy"
+           alt="A spreadsheet page in Paper with a number circled in red ink and a handwritten note"></div>
+      <div class="n">02</div>
+      <h3>Write on it</h3>
+      <p>Write with your pen like it's paper. Highlight, erase, add text and your signature. Pinch to zoom, undo and redo.</p>
+    </div>
+    <div class="step">
+      <div class="phone"><img src="/paper/img/export.jpg" width="600" height="1333" loading="lazy"
+           alt="Paper's export sheet: your marked-up PDF, All pages or This page, and a Share PDF button"></div>
+      <div class="n">03</div>
+      <h3>Send it</h3>
+      <p>Export the whole file or just this page as a clean PDF. Share it straight to email or chat, or save it to Files.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-label">Writing</div>
+  <h2>Write like it's paper.</h2>
+  <p class="intro">Made for people who sign forms, mark up reports and check numbers with a pen in hand.</p>
+  <div class="grid-3">
+    <div class="feature">
+      <h3>A pen that keeps up</h3>
+      <p>Pressure-sensitive ink for S Pen and any stylus, so your writing looks like your writing.</p>
+    </div>
+    <div class="feature">
+      <h3>Stylus only mode</h3>
+      <p>Your palm and fingers move the page; only the pen writes. Rest your hand on the screen.</p>
+    </div>
+    <div class="feature">
+      <h3>Your signature, ready</h3>
+      <p>Draw it once and drop it onto any page.</p>
+    </div>
+    <div class="feature">
+      <h3>Highlighter, eraser, text</h3>
+      <p>Everything you'd do on a printout, without printing it.</p>
+    </div>
+    <div class="feature">
+      <h3>Saves itself</h3>
+      <p>Every stroke is saved as you go. Your original file is never changed.</p>
+    </div>
+    <div class="feature">
+      <h3>A clean PDF back</h3>
+      <p>Your ink is flattened into a normal PDF that opens anywhere.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="split">
+    <div>
+      <div class="section-label">Opens more than PDF</div>
+      <h2>Write on the files you already have.</h2>
+      <ul class="formats">
+        <li>PDF</li>
+        <li>Word <span>(DOCX)</span></li>
+        <li>Excel <span>(XLSX, XLS, CSV)</span></li>
+        <li>PowerPoint <span>(PPTX)</span></li>
+        <li>Your own ebooks <span>(EPUB, without DRM)</span></li>
+        <li>Photos and scans <span>(JPG, PNG, HEIC)</span> and plain text</li>
+      </ul>
+      <p>Paper turns each one into pages you can write on, right on your phone.</p>
+    </div>
+    <div class="phone"><img src="/paper/img/ebook.jpg" width="600" height="1333" loading="lazy"
+         alt="An ebook chapter open in Paper, ready to mark up"></div>
+  </div>
+</section>
+
+<section>
+  <div class="section-label">Privacy</div>
+  <h2>Paper never uploads your files.</h2>
+  <p class="intro">Paper has no internet access of its own, so your files stay on your phone. There's no account, no analytics and no ads. A file leaves your phone only when you share or save it.</p>
+  <p class="intro" style="margin-bottom:0">The first scan needs a connection once, while Google Play downloads the scanner. After that it works offline. Read the full <a href="/paper/privacy.html">privacy policy</a>.</p>
+</section>
+
+<section id="pricing">
+  <div class="section-label">Pricing</div>
+  <h2>Free to scan and write. Pay once to keep exporting.</h2>
+  <p class="intro">No subscription and no ads, in either version.</p>
+  <div class="plans">
+    <div class="plan">
+      <div class="name">Free</div>
+      <div class="amount">$0</div>
+      <div class="sub">Scan, open and write</div>
+      <ul>
+        <li>Scan with your camera</li>
+        <li>Open PDF, Word, Excel, PowerPoint, EPUB and images</li>
+        <li>Pen, highlighter, eraser, text and signature</li>
+        <li>Your first 5 PDF exports</li>
+      </ul>
+    </div>
+    <div class="plan pro">
+      <div class="name">Paper Pro</div>
+      <div class="amount">US$9.99</div>
+      <div class="sub">One time, yours forever</div>
+      <ul>
+        <li>Everything in Free</li>
+        <li>Unlimited exports</li>
+        <li>No footer on your pages</li>
+      </ul>
+    </div>
+  </div>
+  <p class="price-note">Prices are set in US dollars; Google Play shows the price in your local currency.</p>
+</section>
+
+</main>
+
+<footer>
+  <div>Paper is made by Kan Canada Trading Corp., British Columbia, Canada · <a href="/">AZAI</a></div>
+  <div class="links">
+    <a href="/">All apps</a>
+    <a href="/paper/privacy.html">Privacy</a>
+    <a href="mailto:asoni@kancanada.com">Contact</a>
+  </div>
+</footer>
+
+</body>
+</html>
