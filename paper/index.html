@@ -164,6 +164,44 @@
   }
   .phone img { border-radius: 28px; }
 
+
+  /* ---- Hero (exciting) ---- */
+  .hero-wrap { background: var(--accent); color: #FFF7F0; overflow: hidden; }
+  .hero-wrap .hero { max-width: 1180px; margin: 0 auto; padding: 72px 40px 96px; display: grid; grid-template-columns: 1fr 520px; gap: 40px; align-items: center; }
+  .hero-wrap .eyebrow { color: #FFD9CC; }
+  .hero-wrap h1 { font-family: 'Source Serif 4', Georgia, serif; font-size: 104px; line-height: .98; font-weight: 700; letter-spacing: -2.5px; margin-bottom: 28px; }
+  .hero-wrap h1 .circled, .hero-wrap h1 .under { position: relative; display: inline-block; }
+  .hero-wrap h1 svg { position: absolute; overflow: visible; pointer-events: none; }
+  .hero-wrap h1 svg path { fill: none; stroke: #FFF7F0; stroke-linecap: round; stroke-width: 6; stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 1.4s .4s ease-out forwards; }
+  .hero-wrap h1 .circled svg { left: -10%; top: -30%; width: 122%; height: 160%; }
+  .hero-wrap h1 .under svg { left: 0; bottom: -14px; width: 100%; height: 26px; }
+  .hero-wrap h1 .under svg path { animation-delay: 1.3s; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  .hero-wrap .tagline { font-size: 20px; color: #FFE6DD; max-width: 520px; margin-bottom: 24px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 32px; }
+  .chips span { font-size: 14px; font-weight: 500; padding: 8px 14px; border-radius: 999px; background: rgba(255,247,240,.14); border: 1px solid rgba(255,247,240,.35); }
+  .hero-wrap .btn.primary { background: #FFF7F0; color: var(--accent); border-color: #FFF7F0; font-size: 16px; padding: 16px 26px; font-weight: 600; }
+  .hero-wrap .btn.primary .meta { color: var(--accent); opacity: .7; }
+  .hero-wrap .cta small { color: #FFD9CC; }
+  .fan { position: relative; height: 620px; }
+  .fan .phone { position: absolute; width: 250px; top: 40px; border-color: #1E1B17; box-shadow: 0 40px 80px rgba(40,10,0,.45); transition: transform .4s; }
+  .fan .p1 { left: 0; transform: rotate(-11deg) translateY(40px); }
+  .fan .p3 { right: 0; transform: rotate(10deg) translateY(30px); }
+  .fan .p2 { left: 50%; margin-left: -135px; width: 270px; top: 0; transform: rotate(-2deg); z-index: 2; }
+  .fan:hover .p1 { transform: rotate(-14deg) translate(-10px,40px); }
+  .fan:hover .p3 { transform: rotate(13deg) translate(10px,30px); }
+  .doodle { position: absolute; fill: none; stroke: #FFF7F0; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+  .doodle.sig { width: 260px; bottom: -6px; left: 50%; margin-left: -130px; z-index: 3; }
+  .doodle.sig path { stroke-dasharray: 900; stroke-dashoffset: 900; animation: draw 1.6s 1.8s ease-out forwards; }
+  @media (prefers-reduced-motion: reduce) { .hero-wrap h1 svg path, .doodle.sig path { animation: none; stroke-dashoffset: 0; } }
+  @media (max-width: 980px) {
+    .hero-wrap .hero { grid-template-columns: 1fr; padding: 48px 20px 64px; }
+    .hero-wrap h1 { font-size: 64px; letter-spacing: -1.5px; }
+    .fan { height: 460px; max-width: 420px; margin: 0 auto; width: 100%; }
+    .fan .phone { width: 180px; }
+    .fan .p2 { width: 200px; margin-left: -100px; }
+  }
+
   /* ---- Sections ---- */
   section { max-width: 1080px; margin: 0 auto; padding: 72px 40px; border-top: 1px solid var(--hairline); }
   .section-label {
@@ -257,29 +295,25 @@
 
 <main>
 
-<header class="hero">
-  <div>
-    <div class="eyebrow">Scan, sign and write on PDFs · Android</div>
-    <h1>Scan it. Sign it. <em>Send it.</em></h1>
-    <p class="tagline">
-      Scan a paper form with your camera, write on it with your pen, sign it
-      and send a clean PDF. Or open a PDF you already have. No subscription.
-    </p>
-    <ul class="checks">
-      <li>Paper never uploads your files</li>
-      <li>A pen with pressure, for S Pen and any stylus</li>
-      <li>No account, no ads</li>
-      <li>5 free exports, then US$9.99 once. No subscription</li>
-    </ul>
+<header class="hero-wrap">
+ <div class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow">Paper · for Android</div>
+    <h1>Scan it.<br><span class="circled">Sign it.<svg viewBox="0 0 400 140" preserveAspectRatio="none" aria-hidden="true"><path d="M58 46 C120 6 330 2 372 52 C408 96 300 132 190 130 C80 128 8 102 22 66 C34 36 110 22 200 24"/></svg></span><br><span class="under">Send it.<svg viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true"><path d="M6 26 C110 8 260 36 394 14"/></svg></span></h1>
+    <p class="tagline">Turn a paper form into a signed PDF. Write on it with your finger or S Pen, then share it.</p>
+    <div class="chips"><span>No subscription</span><span>No account</span><span>Never uploads your files</span></div>
     <div class="cta">
       <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.kancanada.paper&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dlanding">Get it on Google Play <span class="meta">Free</span></a>
-      <small>Android 10+</small>
+      <small>5 free exports, then US$9.99 once · Android 10+</small>
     </div>
   </div>
-  <div class="phone">
-    <img src="/paper/img/library.jpg" width="600" height="1333"
-         alt="Paper home screen: a recent two-page scan, with Scan and Open a file buttons">
+  <div class="fan" aria-label="Paper screens: writing on a spreadsheet, sharing a marked-up PDF, highlighting an ebook">
+    <div class="phone p1"><img src="/paper/img/ebook.jpg" width="600" height="1333" alt="Highlighting a line in an ebook"></div>
+    <div class="phone p3"><img src="/paper/img/export.jpg" width="600" height="1333" alt="Your marked-up PDF, ready to share"></div>
+    <div class="phone p2"><img src="/paper/img/write.jpg" width="600" height="1333" alt="A budget spreadsheet with a total circled in red pen"></div>
+    <svg class="doodle sig" viewBox="0 0 300 120" aria-hidden="true"><path d="M10 80 C40 20 70 10 70 60 C70 100 100 40 120 36 C140 32 130 86 160 74 C185 64 196 44 220 50 C240 55 250 70 290 62"/></svg>
   </div>
+ </div>
 </header>
 
 <section id="how">
