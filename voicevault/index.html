@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VoiceVault: Walk out knowing exactly what was said</title>
-<meta name="description" content="Record any appointment on your Android phone. Every word, timed, with next steps and dates. Nothing leaves your phone. Free, no subscription.">
+<title>VoiceVault: Voice Recorder with Transcription for Android</title>
+<meta name="description" content="Voice recorder with transcription for Android. Every word timed, every next step with its date. Nothing leaves your phone. Free, no subscription.">
 <link rel="canonical" href="https://azai.ca/voicevault/">
 <link rel="icon" type="image/png" href="icon.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://azai.ca/voicevault/">
-<meta property="og:title" content="VoiceVault: walk out knowing exactly what was said">
-<meta property="og:description" content="Record any appointment. Walk out knowing exactly what was said.">
-<meta property="og:image" content="https://azai.ca/voicevault/og.jpg">
+<meta property="og:title" content="VoiceVault: Voice Recorder">
+<meta property="og:description" content="Voice recorder with transcription. Walk out knowing exactly what was said.">
+<meta property="og:image" content="https://azai.ca/voicevault/og-v7.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <style>
   @font-face { font-family:Geist; src:url(geist.ttf); font-weight:100 900; font-display:swap; }
@@ -54,6 +54,10 @@
     box-shadow:0 40px 90px rgba(0,0,0,.25); }
   .phone img { display:block; width:100%; border-radius:37px; }
 
+  .shot { width:100%; max-width:340px; margin:0 auto; }
+  .shot img { display:block; width:100%; border-radius:28px; box-shadow:0 30px 70px rgba(0,0,0,.18); }
+  section.row .shot { max-width:320px; }
+
   .strip { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; padding-bottom:90px; }
   .strip div { background:#fff; border:1px solid var(--line); border-radius:18px; padding:22px 24px; font-size:15px; color:var(--ink2); }
   .strip b { display:block; color:var(--ink); font-size:17px; margin-bottom:4px; }
@@ -64,10 +68,10 @@
   section.row .phone { max-width:300px; }
 
   .dark { background:#111111; color:#fff; border-radius:36px; margin:60px 0; padding:64px 56px;
-    background:radial-gradient(700px 500px at 0% 0%,#3B2A8C 0%,transparent 70%),radial-gradient(700px 600px at 100% 100%,#123A7A 0%,transparent 70%),#0E0E14; }
+    background:#121214; }
   .dark h2 { font-size:clamp(34px,4.6vw,56px); margin-bottom:18px; }
   .dark em { color:#9A9A93; }
-  .dark .eyebrow { color:#B9A8FF; }
+  .dark .eyebrow { color:#E5392F; }
   .dark .lede { color:#C9C9D6; max-width:620px; }
   .checks { display:grid; grid-template-columns:1fr 1fr; gap:18px 40px; margin-top:40px; }
   .checks > div { display:flex; gap:14px; font-size:17px; }
@@ -108,7 +112,7 @@
     .links a.hide { display:none; }
   }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "VoiceVault: AI Note Taker", "operatingSystem": "Android 13 or newer", "applicationCategory": "BusinessApplication", "url": "https://azai.ca/voicevault/", "downloadUrl": "https://play.google.com/store/apps/details?id=com.azai.voicevault", "description": "Meeting notes, summaries and to-dos, made on your Android phone. No account, no servers. Free.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free. Optional one-time unlock for unlimited use, US$19.99"}, "publisher": {"@type": "Organization", "name": "Kan Canada Trading Corp.", "url": "https://azai.ca/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "VoiceVault: Voice Recorder", "operatingSystem": "Android 10 or newer", "applicationCategory": "BusinessApplication", "url": "https://azai.ca/voicevault/", "downloadUrl": "https://play.google.com/store/apps/details?id=com.azai.voicevault", "description": "Voice recorder with transcription. Every word timed, and every next step with the date they gave, made on your Android phone. No account, no servers. Free.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free. Optional one-time unlock for unlimited use, US$19.99"}, "publisher": {"@type": "Organization", "name": "Kan Canada Trading Corp.", "url": "https://azai.ca/"}}</script>
 </head>
 <body>
 <div class="wrap">
@@ -125,13 +129,13 @@
 
 <header class="hero">
   <div>
-    <div class="eyebrow">VoiceVault</div>
+    <div class="eyebrow">Voice recorder with transcription</div>
     <h1>Walk out knowing <em>exactly what was said.</em></h1>
     <p class="lede">The contractor's price. The lawyer's options. What your manager actually agreed to. The conversations that matter happen face to face, and afterwards you remember half. Put your phone on the table and tap Record: VoiceVault keeps every word, on your phone.</p>
     <a class="play" href="https://play.google.com/store/apps/details?id=com.azai.voicevault&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dlanding"><img src="icon.png" alt=""><span><small>Get it on</small>Google Play</span></a>
     <p class="note">Android · Free · No subscription</p>
   </div>
-  <div class="phone"><img src="img/v200-recap.jpg" alt="Recap of a kitchen quote: prices, the total and next steps with dates"></div>
+  <div class="shot"><img src="img/v7-01-contractor.jpg" alt="A contractor shows options to a couple in their kitchen. VoiceVault notes the decision: the cabinets are $9,850, delivered and installed"></div>
 </header>
 
 <div class="strip">
@@ -146,7 +150,7 @@
     <h2>Every next step, <em>with the date they gave.</em></h2>
     <p class="lede">The numbers that were said and the next steps with their dates, in a few lines. Tap one to hear the moment it came from. VoiceVault reminds you once, on the day it's due.</p>
   </div>
-  <div class="phone"><img src="img/v200-source.jpg" alt="A next step with its due date and the exact words it came from" loading="lazy"></div>
+  <div class="shot"><img src="img/v7-02-one-on-one.jpg" alt="A manager in a one-to-one. VoiceVault lists what others promised, with a to-do due today" loading="lazy"></div>
 </section>
 
 <section class="row flip">
@@ -155,7 +159,7 @@
     <h2>Hear their exact words <em>again.</em></h2>
     <p class="lede">Each line of the transcript has a time. Tap any line to hear that moment again, or search every conversation in seconds.</p>
   </div>
-  <div class="phone"><img src="img/v200-transcript.jpg" alt="A transcript with a time on each line and the prices that were said" loading="lazy"></div>
+  <div class="shot"><img src="img/v7-03-hear-it-again.jpg" alt="At home later with earphones. A next step shows the exact words at 3:46 and a Play from 3:46 button" loading="lazy"></div>
 </section>
 
 
@@ -186,7 +190,7 @@
   <details><summary>Does it work without internet?</summary>
     <p>Yes. After the first setup, when VoiceVault downloads its AI to your phone over Wi-Fi, recording, transcripts and recaps all work in airplane mode.</p></details>
   <details><summary>Which phones does it run on?</summary>
-    <p>Android 13 and newer. Summaries are fastest on recent phones.</p></details>
+    <p>Android 10 and newer. Summaries are fastest on recent phones.</p></details>
   <details><summary>Can it record online meetings?</summary>
     <p>VoiceVault records what your phone's microphone hears, so it's made for meetings in the room and calls on speaker. It doesn't join Zoom or Teams as a bot.</p></details>
   <details><summary>Can people see that I'm recording?</summary>
