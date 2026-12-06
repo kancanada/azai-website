@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Class Day: Student Planner — See What's On, Next and Due. No Account, No Ads</title>
+<meta name="description" content="Class Day shows what's on now, what's next and what's due, with a home-screen widget. Week A and Week B timetables, homework in one tap, reminders that arrive. No account, no ads. Free to use; Pro is a one-time purchase.">
+<meta name="author" content="Kan Canada Trading Corp.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://azai.ca/class-day/">
+<link rel="icon" type="image/png" href="/class-day/favicon.png">
+<link rel="apple-touch-icon" href="/class-day/apple-touch-icon.png">
+<meta name="theme-color" content="#F4F2EE">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AZAI">
+<meta property="og:title" content="Class Day: Student Planner — your school day on one calm screen">
+<meta property="og:description" content="See what's on, next and due at a glance. Home-screen widget, Week A and Week B, homework in one tap. No account, no ads.">
+<meta property="og:image" content="https://azai.ca/class-day/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://azai.ca/class-day/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Class Day: Student Planner — your school day on one calm screen">
+<meta name="twitter:description" content="See what's on, next and due at a glance. No account, no ads.">
+<meta name="twitter:image" content="https://azai.ca/class-day/og.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://azai.ca/class-day/#app",
+      "name": "Class Day: Student Planner",
+      "description": "A student planner for Android. See what's on now, next and due, with a home-screen widget, Week A and Week B timetables, homework in one tap and reminders before class. No account, no ads. Free to use, with a one-time Pro purchase.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Android",
+      "url": "https://azai.ca/class-day/",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.kancanada.classday",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.kancanada.classday",
+      "image": "https://azai.ca/class-day/icon.png",
+      "screenshot": [
+        "https://azai.ca/class-day/img/today.jpg",
+        "https://azai.ca/class-day/img/widget.jpg",
+        "https://azai.ca/class-day/img/homework.jpg",
+        "https://azai.ca/class-day/img/week.jpg",
+        "https://azai.ca/class-day/img/reminders.jpg",
+        "https://azai.ca/class-day/img/backup.jpg"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Free: Today, Week A and Week B, homework and exams, home-screen widget, reminders, unlimited classes, dark mode and backup to a file."
+        },
+        {
+          "@type": "Offer",
+          "price": "4.99",
+          "priceCurrency": "USD",
+          "description": "Class Day Pro, a one-time purchase: week grid and homework widgets, colour themes, more than one timetable, app icon choices and monthly backup to a folder."
+        }
+      ],
+      "featureList": [
+        "What's on now, next and due on one screen",
+        "Home-screen widget",
+        "Week A and Week B timetables",
+        "Homework in one tap",
+        "Reminders before class, homework and exams",
+        "Backup and restore to a file you keep",
+        "No account, no ads, no tracking"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Kan Canada Trading Corp.",
+        "url": "https://azai.ca/",
+        "email": "asoni@kancanada.com"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "AZAI", "item": "https://azai.ca/" },
+        { "@type": "ListItem", "position": 2, "name": "Class Day", "item": "https://azai.ca/class-day/" }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@300;400;500;600&display=swap');
+
+  /* ---- Palette: matches the Class Day app ---- */
+  :root {
+    --bg: #F4F2EE;
+    --bg-2: #FFFFFF;
+    --ink: #1A1D2B;
+    --ink-soft: #5A5F70;
+    --ink-faint: #8E92A0;
+    --hairline: #DDDAD3;
+    --accent: #2B4C8C;
+    --phone: #15171F;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 400;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--hairline); }
+  a:hover { border-bottom-color: var(--accent); }
+  img { display: block; max-width: 100%; height: auto; }
+
+  nav {
+    display: flex; justify-content: space-between; align-items: center;
+    max-width: 1080px; margin: 0 auto; padding: 24px 40px;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 500; border: 0; font-size: 14px; }
+  .brand img { width: 24px; height: 24px; border-radius: 6px; }
+  .nav-right { font-size: 13px; color: var(--ink-soft); }
+  .nav-right a { color: var(--ink-soft); border: 0; margin-left: 24px; }
+  .nav-right a:hover { color: var(--ink); }
+
+  /* ---- Hero ---- */
+  .hero {
+    max-width: 1080px; margin: 48px auto 96px; padding: 0 40px;
+    display: grid; grid-template-columns: 1fr 320px; gap: 64px; align-items: center;
+  }
+  .eyebrow {
+    font-size: 11px; font-weight: 500; text-transform: uppercase;
+    letter-spacing: 1.6px; color: var(--accent); margin-bottom: 16px;
+  }
+  .hero h1 {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 64px; font-weight: 600; letter-spacing: -1px;
+    line-height: 1.04; margin-bottom: 20px; text-wrap: balance;
+  }
+  .hero h1 em { color: var(--accent); font-style: normal; }
+  .hero .tagline { font-size: 18px; color: var(--ink-soft); max-width: 540px; margin-bottom: 32px; }
+  .checks { list-style: none; margin-bottom: 36px; display: grid; gap: 8px; }
+  .checks li { font-size: 15px; padding-left: 26px; position: relative; }
+  .checks li::before {
+    content: ""; position: absolute; left: 4px; top: 7px;
+    width: 10px; height: 10px; border-radius: 50%; background: var(--accent);
+  }
+  .cta { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 14px 22px; font-size: 14px; font-weight: 500;
+    border: 1px solid var(--hairline); color: var(--ink-soft); border-radius: 999px;
+  }
+  .btn .meta { font-size: 11px; color: var(--ink-faint); margin-left: 6px; }
+  .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .btn.primary .meta { color: #CFDAF2; }
+  .cta small { font-size: 13px; color: var(--ink-soft); }
+
+  .phone {
+    border-radius: 36px; border: 8px solid var(--phone); background: var(--phone);
+    box-shadow: 0 30px 60px rgba(60, 45, 25, 0.22), 0 0 0 1px rgba(0,0,0,0.04); overflow: hidden;
+  }
+  .phone img { border-radius: 28px; }
+
+  /* ---- Sections ---- */
+  section { max-width: 1080px; margin: 0 auto; padding: 72px 40px; border-top: 1px solid var(--hairline); }
+  .section-label {
+    font-size: 11px; font-weight: 500; text-transform: uppercase;
+    letter-spacing: 1.6px; color: var(--accent); margin-bottom: 12px;
+  }
+  section h2 {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 42px; font-weight: 600; letter-spacing: -0.6px; line-height: 1.12;
+    margin-bottom: 16px; max-width: 720px;
+  }
+  section .intro { font-size: 16px; color: var(--ink-soft); max-width: 640px; margin-bottom: 48px; }
+
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+  .step .shot { margin-bottom: 24px; }
+  .step .n { font-size: 12px; color: var(--accent); font-weight: 500; margin-bottom: 6px; }
+  .step h3 { font-size: 18px; font-weight: 500; margin-bottom: 6px; }
+  .step p { font-size: 14px; color: var(--ink-soft); line-height: 1.6; }
+
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 56px; }
+  .feature h3 { font-size: 17px; font-weight: 500; margin-bottom: 8px; }
+  .feature p { font-size: 14px; color: var(--ink-soft); line-height: 1.6; }
+
+  .split { display: grid; grid-template-columns: 1fr 280px; gap: 64px; align-items: center; }
+  .split.flip { grid-template-columns: 280px 1fr; }
+  .split p { font-size: 16px; color: var(--ink-soft); margin-bottom: 14px; max-width: 560px; }
+  .split p strong { color: var(--ink); font-weight: 500; }
+
+  .formats { list-style: none; display: grid; gap: 10px; margin: 8px 0 20px; max-width: 560px; }
+  .formats li { font-size: 16px; padding-left: 26px; position: relative; color: var(--ink); }
+  .formats li::before {
+    content: ""; position: absolute; left: 4px; top: 8px;
+    width: 10px; height: 10px; border-radius: 50%; background: var(--accent);
+  }
+  .formats li span { color: var(--ink-soft); }
+
+  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 760px; }
+  .plan { background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 18px; padding: 28px; }
+  .plan.pro { border-color: var(--accent); }
+  .plan .name { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 1.2px; color: var(--ink-soft); }
+  .plan .amount { font-family: 'Source Serif 4', Georgia, serif; font-size: 40px; font-weight: 600; margin: 6px 0 2px; }
+  .plan .sub { font-size: 13px; color: var(--ink-soft); margin-bottom: 16px; }
+  .plan ul { list-style: none; display: grid; gap: 8px; font-size: 14px; }
+  .plan li { padding-left: 20px; position: relative; }
+  .plan li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 600; }
+  .price-note { font-size: 14px; color: var(--ink-soft); margin-top: 20px; max-width: 760px; }
+
+  footer {
+    max-width: 1080px; margin: 0 auto; padding: 48px 40px 64px;
+    border-top: 1px solid var(--hairline);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    font-size: 12px; color: var(--ink-soft);
+  }
+  footer a { color: var(--ink-soft); border: 0; }
+  footer .links a { margin-left: 20px; }
+  footer .links a:hover { color: var(--ink); }
+
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr; gap: 40px; }
+        .steps, .grid-3 { grid-template-columns: 1fr; gap: 40px; }
+    .split { grid-template-columns: 1fr; gap: 32px; }
+    .plans { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 720px) {
+    .hero h1 { font-size: 44px; }
+    section h2 { font-size: 32px; }
+    nav { padding: 20px 16px; }
+    .nav-right a { margin-left: 16px; }
+    .hero, section, footer { padding-left: 16px; padding-right: 16px; }
+    section { padding-top: 56px; padding-bottom: 56px; }
+    footer .links a { margin-left: 0; margin-right: 16px; }
+  }
+
+  .shot { border-radius: 22px; overflow: hidden; box-shadow: 0 24px 48px rgba(30, 40, 80, 0.20), 0 0 0 1px rgba(0,0,0,0.04); background: #2B4C8C; }
+  .shot img { width: 100%; }
+  .plan ul li { line-height: 1.45; }
+  @media (max-width: 860px) {
+    .hero .shot, .split .shot, .step .shot { max-width: 260px; }
+    .split.flip { grid-template-columns: 1fr; }
+    .split.flip .shot { order: 2; }
+  }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <a class="brand" href="/class-day/">
+    <img src="/class-day/favicon.png" alt="" width="24" height="24">
+    <span>class day</span>
+  </a>
+  <div class="nav-right">
+    <a href="#how">How it works</a>
+    <a href="#pricing">Pricing</a>
+    <a href="/">AZAI</a>
+  </div>
+</nav>
+
+<main>
+
+<header class="hero">
+  <div>
+    <div class="eyebrow">Student planner · Android</div>
+    <h1>Your school day, <em>on one calm screen.</em></h1>
+    <p class="tagline">
+      See what's on now, what's next and what's due, at a glance. Put the
+      widget on your home screen and you can see your day without opening
+      the app.
+    </p>
+    <ul class="checks">
+      <li>Set up in two minutes, Week A and Week B included</li>
+      <li>Homework in one tap, with a reminder the evening before</li>
+      <li>No account, no ads, no tracking</li>
+      <li>Free to use. Pay once if you want Pro extras</li>
+    </ul>
+    <div class="cta">
+      <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.kancanada.classday&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dlanding">Get it on Google Play <span class="meta">Free</span></a>
+      <small>Android</small>
+    </div>
+  </div>
+  <div class="shot"><img src="/class-day/img/today.jpg" width="666" height="1333"
+         alt="Class Day Today screen: Chemistry now with 24 minutes left, the day's classes in order, and homework due below"></div>
+</header>
+
+<section id="how">
+  <div class="section-label">How it works</div>
+  <h2>Add your classes. Tap +. Glance at your day.</h2>
+  <p class="intro">No sign-up: open it and add your timetable. Times carry forward as you go, so a full week takes a couple of minutes.</p>
+  <div class="steps">
+    <div class="step">
+      <div class="shot"><img src="/class-day/img/week.jpg" width="666" height="1333" loading="lazy"
+         alt="Class Day week view with a Week A and Week B switch and the whole timetable in colour"></div>
+      <div class="n">01</div>
+      <h3>Set up once</h3>
+      <p>Add your classes and term dates. Week A and Week B timetables work properly, and you can call them Week A / Week B or Week 1 / Week 2. Add days off and the rotation stays right.</p>
+    </div>
+    <div class="step">
+      <div class="shot"><img src="/class-day/img/homework.jpg" width="666" height="1333" loading="lazy"
+         alt="Class Day adding homework to a class in one tap"></div>
+      <div class="n">02</div>
+      <h3>Homework in one tap</h3>
+      <p>Tap + on a class, type what is due and save. It is set to the next time that class meets. Mark it done and it is gone. Exams get their own countdown.</p>
+    </div>
+    <div class="step">
+      <div class="shot"><img src="/class-day/img/widget.jpg" width="666" height="1333" loading="lazy"
+         alt="Class Day home-screen widget showing now, next and due"></div>
+      <div class="n">03</div>
+      <h3>See it without opening the app</h3>
+      <p>The widget shows what is on now, what is next and what is due, right on your home screen.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-label">Free to use</div>
+  <h2>Everything you need for the school day.</h2>
+  <p class="intro">No limit on classes, homework or exams.</p>
+  <div class="grid-3">
+    <div class="feature">
+      <h3>Today</h3>
+      <p>What is on now, what is next and what is due, with the time left in the current class.</p>
+    </div>
+    <div class="feature">
+      <h3>Week</h3>
+      <p>Your whole timetable at a glance, Week A and Week B.</p>
+    </div>
+    <div class="feature">
+      <h3>Tasks</h3>
+      <p>Homework and exams in one list.</p>
+    </div>
+    <div class="feature">
+      <h3>Home-screen widget</h3>
+      <p>Now, next and due without opening the app.</p>
+    </div>
+    <div class="feature">
+      <h3>Reminders</h3>
+      <p>Before class, the evening before homework is due, and the day before an exam.</p>
+    </div>
+    <div class="feature">
+      <h3>Light and dark</h3>
+      <p>Easy on the eyes in class and after dark.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="split">
+    <div>
+      <div class="section-label">Reminders that arrive</div>
+      <h2>A reminder that shows up on time.</h2>
+      <p>Android can hold back alarms to save battery. Class Day has a check screen that shows whether notifications and battery settings are letting your reminders through.</p>
+      <p>Allow on-time reminders in one tap, and send yourself a test to be sure.</p>
+    </div>
+    <div class="shot"><img src="/class-day/img/reminders.jpg" width="666" height="1333" loading="lazy"
+         alt="Class Day reminders and widget check: notifications allowed, on-time alarms allowed, battery not restricted"></div>
+  </div>
+</section>
+
+<section>
+  <div class="split flip">
+    <div class="shot"><img src="/class-day/img/backup.jpg" width="666" height="1333" loading="lazy"
+         alt="Class Day backup screen: back up to a file you keep"></div>
+    <div>
+      <div class="section-label">Nothing to lose</div>
+      <h2>Back up to a file you keep.</h2>
+      <p>Back up to a <strong>.classday</strong> file whenever you like and keep it in Drive, email or Files. Restore it on a new phone in a few taps.</p>
+      <p>Your timetable lives on your phone. There is no sign-up and no server to lose it to.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-label">Privacy</div>
+  <h2>No account. No ads. No tracking.</h2>
+  <p class="intro">Your classes, homework and exams stay on your phone. There is no server and no analytics, and the app does not use the internet. Backup files go only where you send them.</p>
+  <p class="intro" style="margin-bottom:0">Read the full <a href="/class-day/privacy.html">privacy policy</a>.</p>
+</section>
+
+<section id="pricing">
+  <div class="section-label">Pricing</div>
+  <h2>Free to use. Pay once for Pro.</h2>
+  <p class="intro">Pro is one payment, not a subscription. Nothing renews.</p>
+  <div class="plans">
+    <div class="plan">
+      <div class="name">Free</div>
+      <div class="amount">$0</div>
+      <div class="sub">No ads</div>
+      <ul>
+        <li>Today, Week and Tasks</li>
+        <li>Week A and Week B</li>
+        <li>Home-screen widget</li>
+        <li>Reminders and the reminders check</li>
+        <li>Unlimited classes, homework and exams</li>
+        <li>Light and dark mode</li>
+        <li>Backup and restore to a file</li>
+      </ul>
+    </div>
+    <div class="plan pro">
+      <div class="name">Class Day Pro</div>
+      <div class="amount">US$4.99</div>
+      <div class="sub">One time · yours for good</div>
+      <ul>
+        <li>Everything in Free</li>
+        <li>Week grid and homework widgets</li>
+        <li>Colour themes</li>
+        <li>More than one timetable, for a second school or a sibling</li>
+        <li>App icon choices</li>
+        <li>Monthly backup to a folder you pick</li>
+      </ul>
+    </div>
+  </div>
+  <p class="price-note">Try Pro free for 7 days, no card needed. Nothing is deleted if you decide not to buy. Google Play shows the price in your local currency.</p>
+</section>
+
+</main>
+
+<footer>
+  <div>Class Day is made by Kan Canada Trading Corp., British Columbia, Canada · <a href="/">AZAI</a></div>
+  <div class="links">
+    <a href="/">All apps</a>
+    <a href="/class-day/privacy.html">Privacy</a>
+    <a href="mailto:asoni@kancanada.com">Contact</a>
+  </div>
+</footer>
+
+</body>
+</html>
