@@ -3,209 +3,184 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VoiceVault: Voice Recorder with Transcription for Android</title>
-<meta name="description" content="Voice recorder with transcription for Android. Every word timed, every next step with its date. Nothing leaves your phone. Free, no subscription.">
+<title>VoiceVault: Private Voice Recorder with Transcription for Android</title>
+<meta name="description" content="Your meetings never leave your phone. VoiceVault records, transcribes and lists every next step on your Android phone. No account, no servers, nothing to breach. Free.">
 <link rel="canonical" href="https://azai.ca/voicevault/">
 <link rel="icon" type="image/png" href="icon.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://azai.ca/voicevault/">
-<meta property="og:title" content="VoiceVault: Voice Recorder">
-<meta property="og:description" content="Voice recorder with transcription. Walk out knowing exactly what was said.">
-<meta property="og:image" content="https://azai.ca/voicevault/og-v7.jpg">
+<meta property="og:title" content="VoiceVault: your meetings never leave your phone">
+<meta property="og:description" content="Voice recorder with transcription. No account, no servers, nothing to breach.">
+<meta property="og:image" content="https://azai.ca/voicevault/og-private.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <style>
   @font-face { font-family:Geist; src:url(geist.ttf); font-weight:100 900; font-display:swap; }
-  :root {
-    --bg:#FAFAF8; --ink:#111111; --ink2:#55554F; --ink3:#6F6F69;
-    --violet:#8E8E87; --red:#E5392F; --card:#fff; --line:rgba(18,18,20,.08);
-  }
+  :root { --bg:#FAFAF8; --ink:#111111; --ink2:#55554F; --ink3:#6F6F69; --grey:#8E8E87; --red:#D22F26; --line:rgba(18,18,20,.08); }
   * { margin:0; padding:0; box-sizing:border-box; }
   html { scroll-behavior:smooth; }
-  body {
-    font-family:Geist,-apple-system,BlinkMacSystemFont,sans-serif; color:var(--ink); line-height:1.55;
-    -webkit-font-smoothing:antialiased;
-    background:var(--bg);
-  }
+  body { font-family:Geist,-apple-system,BlinkMacSystemFont,sans-serif; color:var(--ink); line-height:1.55; -webkit-font-smoothing:antialiased; background:var(--bg); }
   a { color:inherit; }
   .wrap { max-width:1080px; margin:0 auto; padding:0 24px; }
-  nav { display:flex; justify-content:space-between; align-items:center; padding:22px 0; }
+  nav { display:flex; justify-content:space-between; align-items:center; padding:20px 0; }
   .brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:17px; text-decoration:none; }
   .brand img { width:30px; height:30px; border-radius:8px; }
-  .links { display:flex; gap:22px; font-size:14px; color:var(--ink2); }
-  .links a { text-decoration:none; }
-  .links a:hover { color:var(--ink); }
-
+  .navcta { font-size:14px; font-weight:600; text-decoration:none; border:1px solid var(--ink); border-radius:999px; padding:8px 16px; }
   h1, h2 { font-weight:700; letter-spacing:-.035em; line-height:1.03; }
-  em { font-style:normal; color:var(--violet); }
-  .eyebrow { font-size:13px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--violet); margin-bottom:14px; }
-  .lede { font-size:20px; color:var(--ink2); max-width:520px; }
-
-  .play { display:inline-flex; align-items:center; gap:12px; background:var(--ink); color:#fff; text-decoration:none;
-    border-radius:999px; padding:12px 26px 12px 14px; font-weight:600; font-size:16px; }
+  em { font-style:normal; color:var(--grey); }
+  .dot { color:var(--red); }
+  .eyebrow { display:inline-flex; align-items:center; gap:10px; font-size:13px; font-weight:650; letter-spacing:.14em; text-transform:uppercase; color:var(--ink); margin-bottom:16px; }
+  .eyebrow i { width:10px; height:10px; border-radius:50%; background:var(--red); display:block; }
+  .lede { font-size:20px; color:var(--ink2); max-width:540px; }
+  .play { display:inline-flex; align-items:center; gap:12px; background:var(--ink); color:#fff; text-decoration:none; border-radius:999px; padding:14px 28px 14px 16px; font-weight:600; font-size:17px; }
   .play img { width:34px; height:34px; border-radius:9px; }
   .play small { display:block; font-size:12px; font-weight:400; opacity:.7; }
-  .note { margin-top:14px; font-size:14px; color:var(--ink3); }
-
-  .hero { display:grid; grid-template-columns:1.1fr .9fr; gap:40px; align-items:center; padding:40px 0 80px; }
-  .hero h1 { font-size:clamp(44px,6.4vw,76px); margin-bottom:22px; }
+  .trust { margin-top:16px; font-size:14px; color:var(--ink3); display:flex; gap:18px; flex-wrap:wrap; }
+  .trust span::before { content:"✓ "; color:var(--ink); font-weight:700; }
+  .hero { display:grid; grid-template-columns:1.1fr .9fr; gap:48px; align-items:center; padding:36px 0 72px; }
+  .hero h1 { font-size:clamp(44px,6.6vw,78px); margin-bottom:22px; }
   .hero .lede { margin-bottom:30px; }
-
-  .phone { width:100%; max-width:320px; margin:0 auto; padding:10px; border-radius:46px; background:#121214;
-    box-shadow:0 40px 90px rgba(0,0,0,.25); }
-  .phone img { display:block; width:100%; border-radius:37px; }
-
   .shot { width:100%; max-width:340px; margin:0 auto; }
   .shot img { display:block; width:100%; border-radius:28px; box-shadow:0 30px 70px rgba(0,0,0,.18); }
-  section.row .shot { max-width:320px; }
-
-  .strip { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; padding-bottom:90px; }
-  .strip div { background:#fff; border:1px solid var(--line); border-radius:18px; padding:22px 24px; font-size:15px; color:var(--ink2); }
-  .strip b { display:block; color:var(--ink); font-size:17px; margin-bottom:4px; }
-
-  section.row { display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; padding:60px 0; }
+  .facts { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; padding-bottom:80px; }
+  .facts div { background:#fff; border:1px solid var(--line); border-radius:18px; padding:22px 24px; font-size:15px; color:var(--ink2); }
+  .facts b { display:block; color:var(--ink); font-size:18px; margin-bottom:4px; }
+  .risk { background:#121214; color:#fff; border-radius:36px; padding:64px 56px; margin-bottom:40px; }
+  .risk h2 { font-size:clamp(34px,4.6vw,56px); margin-bottom:18px; }
+  .risk em { color:#9A9A93; }
+  .risk .lede { color:#C9C9D6; max-width:640px; }
+  .riskgrid { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; margin-top:40px; }
+  .riskgrid b { display:block; font-size:18px; margin-bottom:6px; }
+  .riskgrid p { color:#C9C9D6; font-size:15px; }
+  .riskgrid a { color:#fff; }
+  section.row { display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; padding:56px 0; }
   section.row.flip .text { order:2; }
   section.row h2 { font-size:clamp(34px,4.4vw,52px); margin-bottom:18px; }
-  section.row .phone { max-width:300px; }
-
-  .dark { background:#111111; color:#fff; border-radius:36px; margin:60px 0; padding:64px 56px;
-    background:#121214; }
-  .dark h2 { font-size:clamp(34px,4.6vw,56px); margin-bottom:18px; }
-  .dark em { color:#9A9A93; }
-  .dark .eyebrow { color:#E5392F; }
-  .dark .lede { color:#C9C9D6; max-width:620px; }
-  .checks { display:grid; grid-template-columns:1fr 1fr; gap:18px 40px; margin-top:40px; }
-  .checks > div { display:flex; gap:14px; font-size:17px; }
-  .checks span { flex:none; width:28px; height:28px; border-radius:50%; background:var(--violet); display:flex; align-items:center; justify-content:center; font-size:15px; font-weight:700; }
-  .checks small { display:block; color:#C9C9D6; font-size:15px; }
-
-  .price { text-align:center; padding:70px 0 40px; }
-  .price h2 { font-size:clamp(36px,5vw,60px); margin-bottom:16px; }
-  .price .lede { margin:0 auto 40px; }
-  .compare { display:grid; grid-template-columns:1fr 1fr; gap:18px; max-width:760px; margin:0 auto 40px; text-align:left; }
-  .compare div { border-radius:26px; padding:30px 32px; background:rgba(255,255,255,.7); }
-  .compare div.us { background:var(--ink); color:#fff; }
+  section.row .shot { max-width:320px; }
+  .compare { display:grid; grid-template-columns:1fr 1fr; gap:18px; max-width:820px; margin:0 auto; text-align:left; }
+  .compare div { border-radius:26px; padding:30px 32px; background:#fff; border:1px solid var(--line); }
+  .compare div.us { background:var(--ink); color:#fff; border:0; }
   .compare h3 { font-size:13px; letter-spacing:.08em; text-transform:uppercase; opacity:.7; margin-bottom:12px; font-weight:600; }
   .compare p { margin-top:10px; font-size:17px; }
   .compare p::before { content:"✕  "; color:#B4B4C0; font-weight:700; }
   .compare .us p::before { content:"✓  "; color:#7CE3A4; }
-
-  .faq { max-width:760px; margin:0 auto; padding:50px 0 80px; }
+  .center { text-align:center; padding:72px 0 40px; }
+  .center h2 { font-size:clamp(36px,5vw,60px); margin-bottom:16px; }
+  .center .lede { margin:0 auto 36px; }
+  .faq { max-width:760px; margin:0 auto; padding:50px 0 70px; }
   .faq h2 { font-size:36px; margin-bottom:24px; }
   details { border-top:1px solid var(--line); padding:18px 0; }
-  details:last-child { border-bottom:1px solid var(--line); }
+  details:last-of-type { border-bottom:1px solid var(--line); }
   summary { cursor:pointer; font-weight:600; font-size:18px; list-style:none; }
   summary::-webkit-details-marker { display:none; }
   summary::after { content:"+"; float:right; color:var(--ink3); }
   details[open] summary::after { content:"–"; }
   details p { margin-top:10px; color:var(--ink2); }
-
-  .end { text-align:center; padding:40px 0 90px; }
+  .end { text-align:center; padding:30px 0 100px; }
   .end h2 { font-size:clamp(36px,5vw,58px); margin-bottom:28px; }
-  footer { border-top:1px solid var(--line); padding:28px 0 40px; font-size:14px; color:var(--ink3); display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
-
+  footer { border-top:1px solid var(--line); padding:28px 0 110px; font-size:14px; color:var(--ink3); display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+  .sticky { display:none; }
   @media (max-width:800px) {
     .hero, section.row { grid-template-columns:1fr; gap:36px; }
     section.row.flip .text { order:0; }
-    .hero { padding-top:16px; }
-    .strip, .compare, .checks { grid-template-columns:1fr; }
-    .dark { padding:44px 26px; border-radius:28px; }
-    .links a.hide { display:none; }
+    .hero { padding-top:12px; }
+    .facts, .compare, .riskgrid { grid-template-columns:1fr; }
+    .risk { padding:44px 26px; border-radius:28px; }
+    .sticky { display:flex; position:fixed; left:12px; right:12px; bottom:12px; z-index:10; justify-content:center; align-items:center; gap:10px;
+      background:var(--ink); color:#fff; text-decoration:none; border-radius:999px; padding:15px 20px; font-weight:650; font-size:16px; box-shadow:0 12px 30px rgba(0,0,0,.25); }
+    .sticky img { width:26px; height:26px; border-radius:7px; }
   }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "VoiceVault: Voice Recorder", "operatingSystem": "Android 10 or newer", "applicationCategory": "BusinessApplication", "url": "https://azai.ca/voicevault/", "downloadUrl": "https://play.google.com/store/apps/details?id=com.azai.voicevault", "description": "Voice recorder with transcription. Every word timed, and every next step with the date they gave, made on your Android phone. No account, no servers. Free.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free. Optional one-time unlock for unlimited use, US$19.99"}, "publisher": {"@type": "Organization", "name": "Kan Canada Trading Corp.", "url": "https://azai.ca/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "VoiceVault: Voice Recorder", "operatingSystem": "Android 10 or newer", "applicationCategory": "BusinessApplication", "url": "https://azai.ca/voicevault/", "downloadUrl": "https://play.google.com/store/apps/details?id=com.azai.voicevault", "description": "Private voice recorder with transcription. Recorded, transcribed and summarized on your Android phone. No account, no servers.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free. Optional one-time payment for unlimited use, US$19.99"}, "publisher": {"@type": "Organization", "name": "Kan Canada Trading Corp.", "url": "https://azai.ca/"}}</script>
 </head>
 <body>
 <div class="wrap">
 
 <nav>
   <a class="brand" href="/voicevault/"><img src="icon.png" alt="">VoiceVault</a>
-  <div class="links">
-    <a class="hide" href="#private">Privacy</a>
-    <a class="hide" href="#price">Price</a>
-    <a href="#faq">FAQ</a>
-    <a href="guides/">Guides</a>
-  </div>
+  <a class="navcta" href="https://play.google.com/store/apps/details?id=com.azai.voicevault&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dlanding%26utm_content%3Dnav">Get it free</a>
 </nav>
 
 <header class="hero">
   <div>
-    <div class="eyebrow">Voice recorder with transcription</div>
-    <h1>Walk out knowing <em>exactly what was said.</em></h1>
-    <p class="lede">The contractor's price. The lawyer's options. What your manager actually agreed to. The conversations that matter happen face to face, and afterwards you remember half. Put your phone on the table and tap Record: VoiceVault keeps every word, on your phone.</p>
-    <a class="play" href="https://play.google.com/store/apps/details?id=com.azai.voicevault&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dlanding"><img src="icon.png" alt=""><span><small>Get it on</small>Google Play</span></a>
-    <p class="note">Android · Free · No subscription</p>
+    <div class="eyebrow"><i></i>Private voice recorder with transcription</div>
+    <h1>Your meetings never leave your phone<span class="dot">.</span></h1>
+    <p class="lede">The board discussion. The investor meeting. The HR conversation. The lawyer's advice. VoiceVault records them, writes the transcript and lists every next step, all on your Android phone. No account, no servers, nothing to breach.</p>
+    <a class="play" href="https://play.google.com/store/apps/details?id=com.azai.voicevault&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dlanding%26utm_content%3Dhero"><img src="icon.png" alt=""><span><small>Get it free on</small>Google Play</span></a>
+    <div class="trust"><span>Free</span><span>No account</span><span>Works in airplane mode</span></div>
   </div>
-  <div class="shot"><img src="img/v7-01-contractor.jpg" alt="A contractor shows options to a couple in their kitchen. VoiceVault notes the decision: the cabinets are $9,850, delivered and installed"></div>
+  <div class="shot"><img src="img/v7-exec.jpg" alt="An executive in a private meeting. VoiceVault shows: Recordings stay on this phone"></div>
 </header>
 
-<div class="strip">
-  <div><b>Every word, timed</b>Tap any line to hear exactly how it was said.</div>
-  <div><b>No account, no servers</b>We never receive your recordings, so we can't read, share or sell them.</div>
-  <div><b>Yours to keep</b>Recording is never blocked. Pay once for unlimited use. No subscription.</div>
+<div class="facts">
+  <div><b>We never receive your recordings</b>No account and no VoiceVault servers, so there's nothing on our side to leak, sell or hand over.</div>
+  <div><b>Works in airplane mode</b>Recorded, transcribed and summarized on the phone. Turn the network off and try it.</div>
+  <div><b>Never used to train AI</b>No voiceprints kept. Backups go only to your own Google Drive, and only if you turn them on.</div>
 </div>
+
+<section class="risk" id="why">
+  <div class="eyebrow" style="color:#fff"><i></i>Why it matters</div>
+  <h2>Your meeting notes live on <em>someone else's server.</em></h2>
+  <p class="lede">Cloud note takers upload the conversation to transcribe it. That's why the meetings that matter most are the ones companies now keep them out of.</p>
+  <div class="riskgrid">
+    <div><b>Board, HR and legal meetings</b><p>Law firms advise keeping AI note takers out of them, or allowing them only with approval, because a vendor holds the transcript.</p></div>
+    <div><b>Your words, their terms</b><p>Uploaded meetings sit under a vendor's retention and data-use terms, not yours. Read <a href="guides/private-ai-note-taker.html">what to ask before recording a sensitive meeting</a>.</p></div>
+    <div><b>VoiceVault: nothing uploaded</b><p>The recording, transcript and next steps are made on your phone. No third party ever holds them.</p></div>
+  </div>
+</section>
 
 <section class="row">
   <div class="text">
-    <div class="eyebrow">The moment you stop</div>
+    <div class="eyebrow"><i></i>The moment you stop</div>
     <h2>Every next step, <em>with the date they gave.</em></h2>
-    <p class="lede">The numbers that were said and the next steps with their dates, in a few lines. Tap one to hear the moment it came from. VoiceVault reminds you once, on the day it's due.</p>
+    <p class="lede">The decisions and next steps, with the dates and numbers that were said. Tap one to hear the moment it came from. VoiceVault reminds you once, on the day it's due.</p>
   </div>
   <div class="shot"><img src="img/v7-02-one-on-one.jpg" alt="A manager in a one-to-one. VoiceVault lists what others promised, with a to-do due today" loading="lazy"></div>
 </section>
 
 <section class="row flip">
   <div class="text">
-    <div class="eyebrow">Every word</div>
+    <div class="eyebrow"><i></i>Every word</div>
     <h2>Hear their exact words <em>again.</em></h2>
-    <p class="lede">Each line of the transcript has a time. Tap any line to hear that moment again, or search every conversation in seconds.</p>
+    <p class="lede">Each line of the transcript has a time. Tap any line to hear how it was said, or search every conversation in seconds.</p>
   </div>
   <div class="shot"><img src="img/v7-03-hear-it-again.jpg" alt="At home later with earphones. A next step shows the exact words at 3:46 and a Play from 3:46 button" loading="lazy"></div>
 </section>
 
-
-<section class="dark" id="private">
-  <div class="eyebrow">Private by design</div>
-  <h2>Nothing leaves <em>your phone.</em></h2>
-  <p class="lede">VoiceVault sets up its own AI on your phone. No per-use charges, nothing sent to a cloud.</p>
-  <div class="checks">
-    <div><span>✓</span><div>No account and no VoiceVault servers<small>We never receive your recordings, so we can't read, share or sell them.</small></div></div>
-    <div><span>✓</span><div>Recorded, transcribed and summarized on the phone<small>It works in airplane mode.</small></div></div>
-    <div><span>✓</span><div>Never used to train AI<small>No ads. No tracking.</small></div></div>
-    <div><span>✓</span><div>Backups only if you want them<small>To your own Google Drive, and nowhere else.</small></div></div>
+<section class="center" id="compare">
+  <h2>Private by design, <em>not by policy.</em></h2>
+  <p class="lede">A cloud note taker's privacy policy is a promise about what happens on its servers. VoiceVault has no servers, so your meetings never sit on one.</p>
+  <div class="compare">
+    <div><h3>Cloud note takers</h3><p>Audio uploaded to a server</p><p>Account required</p><p>Vendor holds the transcript</p><p>Monthly subscription</p></div>
+    <div class="us"><h3>VoiceVault</h3><p>Made on your phone</p><p>No account</p><p>Only you hold it</p><p>Free; pay once for unlimited</p></div>
   </div>
 </section>
 
-<section class="price" id="price">
-  <div class="eyebrow">Free</div>
-  <h2>Free. <em>No card, no trial.</em></h2>
-  <p class="lede">Transcripts, recaps and next steps, free. Want more? One payment of US$19.99 (or the equivalent shown in Google Play) unlocks unlimited use, export to PDF and Word, and Google Drive backup. No subscription.</p>
-  <div class="compare">
-    <div><h3>Most AI note takers</h3><p>Monthly subscriptions</p><p>Credit card to start</p><p>Your meetings in their cloud</p><p>Account required</p></div>
-    <div class="us"><h3>VoiceVault</h3><p>Free, no card</p><p>Pay once for unlimited use</p><p>Stays on your phone</p><p>No account</p></div>
-  </div>
+<section class="center" id="price">
+  <h2>Free<span class="dot">.</span> <em>No subscription.</em></h2>
+  <p class="lede">Record, transcribe and get your next steps free. One payment unlocks unlimited use, export to PDF and Word, and Google Drive backup. No card to start, nothing to cancel.</p>
+  <a class="play" href="https://play.google.com/store/apps/details?id=com.azai.voicevault&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dlanding%26utm_content%3Dprice"><img src="icon.png" alt=""><span><small>Get it free on</small>Google Play</span></a>
 </section>
 
 <section class="faq" id="faq">
   <h2>Questions</h2>
+  <details><summary>Does anything leave my phone?</summary>
+    <p>No. Recording, transcripts and recaps are made on the phone, and we have no servers to send them to. The only exception is a backup you choose to turn on, which goes to your own Google Drive.</p></details>
   <details><summary>Does it work without internet?</summary>
-    <p>Yes. After the first setup, when VoiceVault downloads its AI to your phone over Wi-Fi, recording, transcripts and recaps all work in airplane mode.</p></details>
+    <p>Yes. After the first setup, when VoiceVault downloads its AI to your phone over Wi-Fi, everything works in airplane mode.</p></details>
   <details><summary>Which phones does it run on?</summary>
-    <p>Android 10 and newer. Summaries are fastest on recent phones.</p></details>
+    <p>Android 10 and newer. Recaps are fastest on recent phones with more memory. There's no iPhone version yet.</p></details>
   <details><summary>Can it record online meetings?</summary>
     <p>VoiceVault records what your phone's microphone hears, so it's made for meetings in the room and calls on speaker. It doesn't join Zoom or Teams as a bot.</p></details>
-  <details><summary>Can people see that I'm recording?</summary>
-    <p>VoiceVault shows a recording notification, and Android shows the microphone indicator. Always tell people when you're recording, and follow the consent rules where you are.</p></details>
+  <details><summary>Do I need to tell people I'm recording?</summary>
+    <p>Yes, where the law requires it, and it's good practice everywhere. VoiceVault shows a recording notification and Android shows the microphone indicator. See our guides for the <a href="guides/record-meeting-us-consent-laws.html">US</a> and <a href="guides/record-meeting-canada-consent.html">Canada</a>.</p></details>
   <details><summary>Is it really free?</summary>
-    <p>Yes. No card and no trial. If you want more, one payment of US$19.99 unlocks unlimited use, export to PDF and Word, and Google Drive backup. There's no subscription, and everything you record stays on your phone.</p></details>
-  <details><summary>Is there an iPhone version?</summary>
-    <p>Not yet. VoiceVault is Android only for now.</p></details>
-  <p style="margin-top:22px;color:var(--ink2)">More in our guides: <a href="guides/otter-alternative-offline.html">an Otter alternative without the cloud</a>, <a href="guides/ai-note-taker-no-subscription.html">AI note takers without a subscription</a>, <a href="guides/transcribe-meeting-android.html">transcribing an in-person meeting on Android</a> and <a href="guides/offline-speech-to-text-android.html">speech-to-text without internet</a>.</p>
+    <p>Yes, with no card and no trial. If you want more, one payment unlocks unlimited use, export to PDF and Word, and Google Drive backup. There's no subscription.</p></details>
 </section>
 
 <section class="end">
-  <h2>Walk out knowing <em>exactly what was said.</em></h2>
-  <a class="play" href="https://play.google.com/store/apps/details?id=com.azai.voicevault&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dlanding"><img src="icon.png" alt=""><span><small>Get it on</small>Google Play</span></a>
-  <p class="note">Android · Free · No subscription</p>
+  <h2>Your meetings never leave your phone<span class="dot">.</span></h2>
+  <a class="play" href="https://play.google.com/store/apps/details?id=com.azai.voicevault&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dlanding%26utm_content%3Dend"><img src="icon.png" alt=""><span><small>Get it free on</small>Google Play</span></a>
+  <div class="trust" style="justify-content:center"><span>Free</span><span>No account</span><span>No subscription</span></div>
 </section>
 
 <footer>
@@ -214,5 +189,6 @@
 </footer>
 
 </div>
+<a class="sticky" href="https://play.google.com/store/apps/details?id=com.azai.voicevault&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dlanding%26utm_content%3Dsticky"><img src="icon.png" alt="">Get VoiceVault free on Google Play</a>
 </body>
 </html>
