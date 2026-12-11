@@ -52,6 +52,15 @@
   .riskgrid b { display:block; font-size:18px; margin-bottom:6px; }
   .riskgrid p { color:#C9C9D6; font-size:15px; }
   .riskgrid a { color:#fff; }
+  .news { margin-top:44px; border-top:1px solid rgba(255,255,255,.14); padding-top:28px; }
+  .news h3 { font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:#9A9A93; font-weight:650; margin-bottom:16px; }
+  .newsgrid { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; }
+  .newsgrid a { display:block; text-decoration:none; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.1); border-radius:16px; padding:18px 20px; }
+  .newsgrid a:hover { background:rgba(255,255,255,.1); }
+  .newsgrid small { display:block; font-size:13px; color:#9A9A93; margin-bottom:6px; }
+  .newsgrid b { display:block; font-size:16px; line-height:1.35; }
+  .newsgrid span { display:block; font-size:14px; color:#C9C9D6; margin-top:6px; }
+  .news p.fine { font-size:13px; color:#9A9A93; margin-top:16px; max-width:760px; }
   section.row { display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; padding:56px 0; }
   section.row.flip .text { order:2; }
   section.row h2 { font-size:clamp(34px,4.4vw,52px); margin-bottom:18px; }
@@ -83,7 +92,7 @@
     .hero, section.row { grid-template-columns:1fr; gap:36px; }
     section.row.flip .text { order:0; }
     .hero { padding-top:12px; }
-    .facts, .compare, .riskgrid { grid-template-columns:1fr; }
+    .facts, .compare, .riskgrid, .newsgrid { grid-template-columns:1fr; }
     .risk { padding:44px 26px; border-radius:28px; }
     .sticky { display:flex; position:fixed; left:12px; right:12px; bottom:12px; z-index:10; justify-content:center; align-items:center; gap:10px;
       background:var(--ink); color:#fff; text-decoration:none; border-radius:999px; padding:15px 20px; font-weight:650; font-size:16px; box-shadow:0 12px 30px rgba(0,0,0,.25); }
@@ -125,6 +134,16 @@
     <div><b>Board, HR and legal meetings</b><p>Law firms advise keeping AI note takers out of them, or allowing them only with approval, because a vendor holds the transcript.</p></div>
     <div><b>Your words, their terms</b><p>Uploaded meetings sit under a vendor's retention and data-use terms, not yours. Read <a href="guides/private-ai-note-taker.html">what to ask before recording a sensitive meeting</a>.</p></div>
     <div><b>VoiceVault: nothing uploaded</b><p>The recording, transcript and next steps are made on your phone. No third party ever holds them.</p></div>
+  </div>
+  <div class="news">
+    <h3>In the news</h3>
+    <div class="newsgrid">
+      <a href="https://storage.courtlistener.com/recap/gov.uscourts.cand.454675/gov.uscourts.cand.454675.68.0.pdf" target="_blank" rel="noopener"><small>U.S. District Court, N.D. California · 13 Aug 2026</small><b>In re Otter.AI Privacy Litigation: court lets core privacy claims proceed</b><span>A proposed class action alleges meetings were recorded without everyone's consent and used to train AI. The order denied dismissal in part; it is not a finding of liability.</span></a>
+      <a href="https://airisk.mit.edu/ai-incidents/1652-granola-ai-notetaker-allegedly-captured-and-transcribed" target="_blank" rel="noopener"><small>MIT AI Incident Tracker · Chamberlain v. Granola, filed 30 Jul 2026</small><b>Granola sued over transcribing a meeting participant without consent</b><span>A proposed class action alleges a participant was captured and transcribed without her knowledge. The claims have not been proven.</span></a>
+      <a href="https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html" target="_blank" rel="noopener"><small>CNBC · 5 Dec 2026</small><b>AI notetakers are spreading at work. The legal risks are growing</b><span>Consent, privacy, biometric and employment-law risks from cloud note takers at work.</span></a>
+      <a href="https://news.bloomberglaw.com/artificial-intelligence/otter-ai-hit-with-bipa-class-suit-over-voice-print-collection" target="_blank" rel="noopener"><small>Bloomberg Law · 26 Aug 2025</small><b>Otter.ai faces an Illinois class suit over voiceprints</b><span>A proposed class action under Illinois' biometric privacy law. The claims are allegations.</span></a>
+    </div>
+    <p class="fine">These are allegations in pending cases. None has been proven, and no company named has been found liable. We link to the public record so you can read it yourself. Names belong to their owners; VoiceVault isn't affiliated with them. VoiceVault never sends your recordings anywhere, and it still matters to tell people when you record.</p>
   </div>
 </section>
 
