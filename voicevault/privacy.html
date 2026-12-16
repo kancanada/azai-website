@@ -73,7 +73,7 @@
 <main>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: 30 September 2026</p>
+<p class="updated">Last updated: 16 December 2026</p>
 
 <h2>The short version</h2>
 <p>
@@ -91,46 +91,31 @@
 
 <h2>What stays on your phone</h2>
 <ul>
-  <li><strong>Audio recordings</strong> you make, saved in Recordings/VoiceVault (or a folder you choose).</li>
-  <li><strong>Transcripts</strong> of those recordings, saved in Documents/VoiceVault (or a folder you choose).</li>
-  <li><strong>Settings</strong>, such as your language and save folder.</li>
+  <li><strong>Audio recordings</strong> you make, saved in Recordings/VoiceVault (Music/VoiceVault before Android 12), or a folder you picked in an earlier version. An app you allow to read your audio files could open them.</li>
+  <li><strong>Transcripts</strong> of those recordings, saved in Documents/VoiceVault, or a folder you picked in an earlier version.</li>
+  <li><strong>Settings</strong>, such as your name for to-dos, and your recaps, kept in the app’s private storage.</li>
 </ul>
-<p>We never receive any of this. Uninstalling the app removes its settings; your saved files stay until you delete them.</p>
+<p>We never receive any of this. Uninstalling the app removes its settings and recaps; your saved recordings and transcripts stay until you delete them.</p>
 
-<h2>How transcription works</h2>
+<h2>How transcription and recaps work</h2>
 <p>
-  VoiceVault turns speech into text using the speech recognition service built into
-  your phone (Speech Services by Google). By default it runs <strong>on-device</strong>:
-  audio is processed on your phone and is not sent over the internet.
-</p>
-<p>
-  Settings include an optional, off-by-default switch, “Fall back to Google online”.
-  If you turn it on and on-device recognition fails, audio is sent to Google’s online
-  speech service while it’s in use, under
-  <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.
-</p>
-
-<h2>On-device AI (optional)</h2>
-<p>
-  Titles, summaries, to-dos, answers to your questions, speaker labels and the optional
-  high-accuracy transcription are produced by AI models that run <strong>on your phone</strong>.
-  Your recordings and transcripts are never sent to us or to any AI service.
+  Transcripts, titles, decisions and next steps are made by AI models that run <strong>on your phone</strong>.
+  Your recordings and transcripts are never sent to us or to any AI service, and VoiceVault has no online
+  transcription.
 </p>
 <ul>
-  <li>The models are not part of the app download. When you choose to download one, VoiceVault fetches the
-      model file once, directly from Hugging Face (huggingface.co), where the open models are published.
-      The request contains only the file being downloaded, never your recordings, transcripts or any personal data.
+  <li>The models arrive after you install the app: the speech model from Google Play or Hugging Face
+      (huggingface.co), and the recap model from Hugging Face. Phones with more memory also fetch a larger speech model.</li>
+  <li>The request contains only the file being downloaded, never your recordings or transcripts.
       Hugging Face receives the technical details any download involves, such as your IP address, under
       <a href="https://huggingface.co/privacy">its privacy policy</a>.</li>
-  <li>The models used include Google’s Gemma 4 E2B (Apache License 2.0) and open speech and speaker models.
-      After the download, everything runs offline.</li>
-  <li>You can remove a downloaded model at any time in Settings.</li>
+  <li>The models are NVIDIA Parakeet for speech and Google’s Gemma 4 for recaps. After the download, everything runs offline.</li>
 </ul>
 
 <h2>Calendar (optional)</h2>
 <p>
-  If you allow calendar access, VoiceVault reads the title and time of the event happening when you record,
-  to name the recording and to remind you to record a meeting that is about to start. Calendar data is read
+  If you allow calendar access, VoiceVault reads the title, time and invited names of the event happening when you record,
+  to name the recording, spell names correctly and remind you to record a meeting that is about to start. Calendar data is read
   on your phone only; it is never uploaded, stored by us or shared. You can turn this off in Settings or
   in your phone’s app permissions.
 </p>
@@ -168,7 +153,7 @@
 <ul>
   <li><strong>Microphone</strong>: to record, only while you are recording.</li>
   <li><strong>Notifications</strong>: to show that recording is in progress, with a Stop button.</li>
-  <li><strong>Internet</strong>: used only to upload to your Google Drive, if you connect it, and to download the optional on-device AI models.</li>
+  <li><strong>Internet</strong>: used to download the on-device AI models, for Google Play (purchases, app updates and ratings), and to upload to your Google Drive if you connect it. Google’s own libraries in the app may send Google technical diagnostics; these never include your recordings.</li>
   <li><strong>Calendar</strong> (optional): to name recordings after the meeting and remind you to record.</li>
 </ul>
 
@@ -177,6 +162,12 @@
   VoiceVault is free. An optional one-time purchase, “VoiceVault Lifetime”, unlocks unlimited use, export and
   Google Drive backup. Google processes the payment; we never see your card or billing details. The app only
   checks with Google Play whether you own the unlock.
+</p>
+<p>
+  The first day after your first recap, the app may offer Pro at a first-day price. The app keeps the time that
+  offer started on your phone only, in the same small settings file that remembers whether you own Pro. It is
+  never sent to us. If you use Android's backup, Google may store that file with your other app backups under
+  your own Google account so the offer does not restart on a new phone; we never receive it.
 </p>
 
 <h2>Children</h2>
