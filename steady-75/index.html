@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Steady 75: 75 Day Challenge Tracker — Do the Work. We Keep Count.</title>
+<meta name="description" content="Steady 75 is a 75 day challenge tracker for Android. Tick off your day, count your water, take your progress photo. Forgot to log? Your streak is safe: nothing resets until you decide. Strict, gentle or your own rules. No account. Free.">
+<meta name="author" content="Kan Canada Trading Corp.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://azai.ca/steady-75/">
+<link rel="icon" type="image/png" href="/steady-75/favicon.png">
+<link rel="apple-touch-icon" href="/steady-75/apple-touch-icon.png">
+<meta name="theme-color" content="#111113">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AZAI">
+<meta property="og:title" content="Steady 75 — Do the work. We keep count.">
+<meta property="og:description" content="The 75 day challenge tracker that never takes a day you earned. Strict, gentle or your own rules. No account. Free.">
+<meta property="og:image" content="https://azai.ca/steady-75/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://azai.ca/steady-75/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Steady 75 — Do the work. We keep count.">
+<meta name="twitter:description" content="The 75 day challenge tracker that never takes a day you earned.">
+<meta name="twitter:image" content="https://azai.ca/steady-75/og.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://azai.ca/steady-75/#app",
+      "name": "75 Day Challenge: Steady 75",
+      "description": "A 75 day challenge tracker for Android. Tick off daily tasks, count water and take a progress photo. A day that isn't fully ticked is never failed automatically: the app asks whether you did it, and nothing resets until you decide. Strict, gentle or custom rules. No account; days and photos stay on the phone.",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Android",
+      "url": "https://azai.ca/steady-75/",
+      "image": "https://azai.ca/steady-75/icon.png",
+      "screenshot": [
+        "https://azai.ca/steady-75/img/today.jpg",
+        "https://azai.ca/steady-75/img/yesterday.jpg",
+        "https://azai.ca/steady-75/img/progress.jpg",
+        "https://azai.ca/steady-75/img/rules.jpg"
+      ],
+      "offers": [
+        { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free with a few ads. Every feature included." },
+        { "@type": "Offer", "price": "2.99", "priceCurrency": "USD", "description": "Remove ads, a one-time purchase. No subscription." }
+      ],
+      "featureList": [
+        "Finish yesterday: tick what you really did before anything resets",
+        "Fix any past day from the calendar",
+        "Choose when your day ends, up to 4 am",
+        "Strict, gentle or custom challenges of 21, 30, 75 or 90 days",
+        "Water counter and daily progress photo",
+        "Then-and-now photo comparison",
+        "Daily reminder and home screen widget",
+        "No account; data stays on the phone"
+      ],
+      "publisher": { "@type": "Organization", "name": "Kan Canada Trading Corp.", "url": "https://azai.ca/", "email": "asoni@kancanada.com" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "AZAI", "item": "https://azai.ca/" },
+        { "@type": "ListItem", "position": 2, "name": "Steady 75", "item": "https://azai.ca/steady-75/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "What happens if I forget to log a day?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Nothing resets. The next time you open Steady 75 it shows the unticked tasks from that day and asks whether you did them. Tick what you really did, or say you missed the day. The decision is always yours." } },
+        { "@type": "Question", "name": "What if I really missed a day?",
+          "acceptedAnswer": { "@type": "Answer", "text": "On a strict challenge you choose: start again at day 1, or keep your days and carry on. On a gentle challenge the day is marked as missed and you keep going. Earlier attempts stay in your history." } },
+        { "@type": "Question", "name": "Can I join if I have already started a 75 day challenge?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Tell Steady 75 which day you are on today and it counts the days before as done." } },
+        { "@type": "Question", "name": "Is Steady 75 free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every feature is free. The app shows a few ads, never while you are ticking your list, and a one-time purchase of US$2.99 removes them for good. There is no subscription." } },
+        { "@type": "Question", "name": "Where are my photos stored?",
+          "acceptedAnswer": { "@type": "Answer", "text": "On your phone, in the app's private storage. There is no account and nothing is uploaded. Nobody sees a photo unless you share it." } }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&display=swap');
+
+  /* ---- Palette: matches the Steady 75 icon ---- */
+  :root {
+    --bg: #111113;
+    --bg-2: #1A1A1D;
+    --ink: #F5F3EE;
+    --ink-soft: #B9B7B1;
+    --ink-faint: #8A8882;
+    --hairline: #2A2A2F;
+    --accent: #F2622E;
+    --accent-deep: #C2410C;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+    font-weight: 400;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--hairline); }
+  a:hover { border-bottom-color: var(--accent); }
+  img { display: block; max-width: 100%; height: auto; }
+  body { overflow-x: hidden; }
+  h1, h2, .manifesto p { overflow-wrap: break-word; }
+
+  nav {
+    display: flex; justify-content: space-between; align-items: center;
+    max-width: 1080px; margin: 0 auto; padding: 24px 40px;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; border: 0; font-size: 14px; letter-spacing: 1px; text-transform: uppercase; }
+  .brand img { width: 26px; height: 26px; border-radius: 7px; }
+  .nav-right { font-size: 13px; color: var(--ink-soft); }
+  .nav-right a { color: var(--ink-soft); border: 0; margin-left: 24px; }
+  .nav-right a:hover { color: var(--ink); }
+
+  /* ---- Hero ---- */
+  .hero {
+    max-width: 1080px; margin: 40px auto 88px; padding: 0 40px;
+    display: grid; grid-template-columns: 1fr 300px; gap: 64px; align-items: center;
+  }
+  .eyebrow {
+    font-size: 12px; font-weight: 800; text-transform: uppercase;
+    letter-spacing: 2px; color: var(--accent); margin-bottom: 18px;
+  }
+  .hero h1 {
+    font-size: 92px; font-weight: 900; letter-spacing: -3.5px;
+    line-height: 0.94; margin-bottom: 26px; text-transform: uppercase; text-wrap: balance;
+  }
+  .hero h1 em { color: var(--accent); font-style: normal; }
+  .hero .tagline { font-size: 20px; color: var(--ink-soft); max-width: 520px; margin-bottom: 34px; }
+  .hero .tagline strong { color: var(--ink); font-weight: 600; }
+  .cta { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 16px 26px; font-size: 14px; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase;
+    border: 2px solid var(--hairline); color: var(--ink-soft); border-radius: 999px;
+  }
+  .btn.primary { background: var(--accent); color: #111113; border-color: var(--accent); }
+  .btn.soon { border-color: var(--accent); color: var(--ink); cursor: default; }
+  .cta small { font-size: 13px; color: var(--ink-faint); }
+
+  /* ---- Manifesto ---- */
+  .manifesto { border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); background: var(--bg-2); }
+  .manifesto .inner { max-width: 1080px; margin: 0 auto; padding: 88px 40px; }
+  .manifesto p {
+    font-size: 54px; font-weight: 900; letter-spacing: -1.8px; line-height: 1.04;
+    text-transform: uppercase; max-width: 900px; text-wrap: balance;
+  }
+  .manifesto p + p { margin-top: 28px; }
+  .manifesto .dim { color: var(--ink-faint); }
+  .manifesto .hot { color: var(--accent); }
+
+  /* ---- Sections ---- */
+  section { max-width: 1080px; margin: 0 auto; padding: 88px 40px; border-top: 1px solid var(--hairline); }
+  section:first-of-type { border-top: 0; }
+  .section-label {
+    font-size: 12px; font-weight: 800; text-transform: uppercase;
+    letter-spacing: 2px; color: var(--accent); margin-bottom: 14px;
+  }
+  section h2 {
+    font-size: 56px; font-weight: 900; letter-spacing: -2px; line-height: 0.98;
+    margin-bottom: 20px; max-width: 760px; text-transform: uppercase; text-wrap: balance;
+  }
+  section .intro { font-size: 17px; color: var(--ink-soft); max-width: 600px; margin-bottom: 48px; }
+
+  .split { display: grid; grid-template-columns: 1fr 280px; gap: 72px; align-items: center; }
+  .split.flip { grid-template-columns: 280px 1fr; }
+  .split p { font-size: 17px; color: var(--ink-soft); margin-bottom: 14px; max-width: 540px; }
+  .split p strong { color: var(--ink); font-weight: 600; }
+  .lines { list-style: none; margin-top: 26px; display: grid; gap: 0; max-width: 540px; }
+  .lines li { font-size: 16px; padding: 14px 0; border-top: 1px solid var(--hairline); color: var(--ink); }
+  .lines li span { color: var(--ink-faint); }
+
+  .modes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .mode { background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 20px; padding: 30px 26px; }
+  .mode h3 { font-size: 30px; font-weight: 900; letter-spacing: -0.8px; text-transform: uppercase; margin-bottom: 4px; }
+  .mode .rule { font-size: 13px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: var(--accent); margin-bottom: 16px; }
+  .mode p { font-size: 15px; color: var(--ink-soft); line-height: 1.6; }
+
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 56px; }
+  .feature h3 { font-size: 17px; font-weight: 800; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.2px; }
+  .feature p { font-size: 15px; color: var(--ink-soft); line-height: 1.6; }
+
+  .price { display: flex; flex-wrap: wrap; gap: 20px; max-width: 760px; }
+  .plan { flex: 1 1 280px; background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 20px; padding: 30px 26px; }
+  .plan.hot { border-color: var(--accent); }
+  .plan .name { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; color: var(--ink-soft); }
+  .plan .amount { font-size: 52px; font-weight: 900; letter-spacing: -2px; margin: 4px 0 2px; }
+  .plan .sub { font-size: 14px; color: var(--ink-soft); }
+
+  .faq { display: grid; gap: 30px; max-width: 760px; }
+  .faq h3 { font-size: 18px; font-weight: 800; margin-bottom: 6px; }
+  .faq p { font-size: 16px; color: var(--ink-soft); line-height: 1.6; }
+
+  .closer { text-align: left; }
+  .closer h2 { font-size: 84px; letter-spacing: -3px; }
+  .closer h2 em { color: var(--accent); font-style: normal; }
+
+  .shot { border-radius: 26px; overflow: hidden; box-shadow: 0 30px 70px rgba(0,0,0,0.6), 0 0 0 1px var(--hairline); background: var(--bg-2); }
+  .shot img { width: 100%; }
+
+  .fine { font-size: 13px; color: var(--ink-faint); max-width: 760px; margin-top: 28px; line-height: 1.6; }
+
+  footer {
+    max-width: 1080px; margin: 0 auto; padding: 48px 40px 64px;
+    border-top: 1px solid var(--hairline);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    font-size: 12px; color: var(--ink-faint);
+  }
+  footer a { color: var(--ink-soft); border: 0; }
+  footer .links a { margin-left: 20px; }
+  footer .links a:hover { color: var(--ink); }
+
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: minmax(0, 1fr); gap: 44px; }
+    .hero h1 { font-size: 72px; letter-spacing: -2.6px; }
+    .modes, .grid-3 { grid-template-columns: 1fr; gap: 20px; }
+    .grid-3 { gap: 32px; }
+    .split, .split.flip { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+    .split.flip .shot { order: 2; }
+    .hero .shot, .split .shot { max-width: 260px; }
+    .manifesto p { font-size: 40px; letter-spacing: -1.2px; }
+    .closer h2 { font-size: 60px; letter-spacing: -2px; }
+  }
+  @media (max-width: 720px) {
+    .hero h1 { font-size: 54px; letter-spacing: -2px; }
+    section h2 { font-size: 38px; letter-spacing: -1.2px; }
+    .manifesto p { font-size: 30px; letter-spacing: -0.8px; }
+    .closer h2 { font-size: 46px; letter-spacing: -1.6px; }
+    nav { padding: 20px 16px; }
+    .nav-right a { margin-left: 16px; }
+    .hero, section, footer, .manifesto .inner { padding-left: 16px; padding-right: 16px; }
+    .hero { margin-top: 20px; margin-bottom: 56px; }
+    section, .manifesto .inner { padding-top: 60px; padding-bottom: 60px; }
+    footer .links a { margin-left: 0; margin-right: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <a class="brand" href="/steady-75/">
+    <img src="/steady-75/favicon.png" alt="" width="26" height="26">
+    <span>Steady 75</span>
+  </a>
+  <div class="nav-right">
+    <a href="#safe">Your streak</a>
+    <a href="#pricing">Pricing</a>
+    <a href="/">AZAI</a>
+  </div>
+</nav>
+
+<main>
+
+<header class="hero">
+  <div>
+    <div class="eyebrow">75 day challenge tracker · Android</div>
+    <h1>Do the work. <em>We keep count.</em></h1>
+    <p class="tagline">
+      Seventy-five days. Every task. Every day. You bring the discipline.
+      <strong>Steady 75 makes sure not one day you earned gets taken away.</strong>
+    </p>
+    <div class="cta">
+      <span class="btn soon">Coming soon to Google Play</span>
+      <small>Free · Android</small>
+    </div>
+  </div>
+  <div class="shot"><img src="/steady-75/img/today.jpg" width="666" height="1480"
+       alt="Steady 75 Today screen: Day 22 of 75, with workout, diet and reading ticked, water at 80 of 128 oz and the progress photo still to add"></div>
+</header>
+
+<div class="manifesto">
+  <div class="inner">
+    <p>Nobody is watching on day 12. <span class="dim">Nobody claps on day 31.</span></p>
+    <p>You show up anyway. <span class="hot">That's the whole point.</span></p>
+  </div>
+</div>
+
+<section id="safe">
+  <div class="split flip">
+    <div class="shot"><img src="/steady-75/img/yesterday.jpg" width="666" height="1480" loading="lazy"
+         alt="Finish yesterday first: Day 22 has 3 tasks unticked, with the buttons I did them all, I missed this day and Decide later, and the line Your 21 days are safe"></div>
+    <div>
+      <div class="section-label">Your streak is safe</div>
+      <h2>You did the work. You fell asleep. It still counts.</h2>
+      <p>Other trackers see an unticked box at midnight and call it a failure. Day 1. Start over.</p>
+      <p><strong>Steady 75 asks you first.</strong> Open the app the next morning and it shows what's unticked. Tick what you really did. Nothing resets until you decide.</p>
+      <ul class="lines">
+        <li>Forgot to log? <span>Finish yesterday in two taps.</span></li>
+        <li>Wrong tick last week? <span>Fix any day from the calendar.</span></li>
+        <li>Night owl? <span>Your day can end as late as 4 am.</span></li>
+        <li>Missed one for real? <span>Your call: start again, or keep your days.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-label">Pick your challenge</div>
+  <h2>Hard is a choice. So is how hard.</h2>
+  <p class="intro">Three ways in. Every list can be edited, and you can start on the day you're already on.</p>
+  <div class="modes">
+    <div class="mode">
+      <h3>Strict</h3>
+      <div class="rule">Miss one, start again</div>
+      <p>Two 45-minute workouts, one outdoors. Water. Your diet, no alcohol. Ten pages. One progress photo. Every single day.</p>
+    </div>
+    <div class="mode">
+      <h3>Gentle</h3>
+      <div class="rule">Miss one, keep going</div>
+      <p>One workout. Water. Eating well. Ten pages. A missed day is a missed day, not the end of the road.</p>
+    </div>
+    <div class="mode">
+      <h3>Your own</h3>
+      <div class="rule">Your rules</div>
+      <p>Your tasks, your length: 21, 30, 75 or 90 days. Build the challenge that scares you just enough.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="split">
+    <div>
+      <div class="section-label">Progress</div>
+      <h2>Watch the days stack up.</h2>
+      <p>One square for every day. Fill them in, one at a time, until the whole board is yours.</p>
+      <p><strong>Days in a row. Days left. How many times you did each task.</strong> And your first photo next to today's, when you need reminding how far you've come.</p>
+    </div>
+    <div class="shot"><img src="/steady-75/img/progress.jpg" width="666" height="1480" loading="lazy"
+         alt="Progress screen: 22 days done, 22 in a row, 52 days left, and a calendar of 75 squares with the first 22 filled in"></div>
+  </div>
+</section>
+
+<section>
+  <div class="section-label">Built for the grind</div>
+  <h2>Nothing in your way.</h2>
+  <p class="intro">Open it, tick it, close it. The app is not the challenge.</p>
+  <div class="grid-3">
+    <div class="feature">
+      <h3>Water, counted</h3>
+      <p>One tap for a glass or a bottle, in litres or ounces, until the target is done.</p>
+    </div>
+    <div class="feature">
+      <h3>Then and now</h3>
+      <p>A photo a day, and your first one beside any later one. Share it when you're ready.</p>
+    </div>
+    <div class="feature">
+      <h3>One reminder</h3>
+      <p>A single nudge in the evening, only while today's list isn't finished.</p>
+    </div>
+    <div class="feature">
+      <h3>On your home screen</h3>
+      <p>A widget with your day number and what's left, so you can't pretend you forgot.</p>
+    </div>
+    <div class="feature">
+      <h3>Already started?</h3>
+      <p>Tell it which day you're on and carry on from there.</p>
+    </div>
+    <div class="feature">
+      <h3>Light and dark</h3>
+      <p>Easy on the eyes at 5 am and at midnight, with support for large text.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-label">Private</div>
+  <h2>Your 75 days. Nobody else's business.</h2>
+  <p class="intro">No account. No sign-up. No feed. Your days and your photos stay on your phone, and nobody sees a photo unless you share it. Save a backup file of your progress whenever you choose.</p>
+  <p class="intro" style="margin-bottom:0">Read the full <a href="/steady-75/privacy.html">privacy policy</a>.</p>
+</section>
+
+<section id="pricing">
+  <div class="section-label">Pricing</div>
+  <h2>Free. All of it.</h2>
+  <p class="intro">No paywall on day 2. No subscription, ever. A few calm ads, never while you're ticking your list.</p>
+  <div class="price">
+    <div class="plan">
+      <div class="name">Steady 75</div>
+      <div class="amount">$0</div>
+      <div class="sub">Every feature. A few ads.</div>
+    </div>
+    <div class="plan hot">
+      <div class="name">Remove ads</div>
+      <div class="amount">US$2.99</div>
+      <div class="sub">Pay once. Gone for good.</div>
+    </div>
+  </div>
+  <p class="fine">Google Play shows the price in your local currency.</p>
+</section>
+
+<section>
+  <div class="section-label">Questions</div>
+  <h2>Before day 1.</h2>
+  <div class="faq">
+    <div>
+      <h3>What happens if I forget to log a day?</h3>
+      <p>Nothing resets. Next time you open the app, it shows that day's unticked tasks and asks whether you did them. Tick what you really did, or say you missed it. The decision is always yours.</p>
+    </div>
+    <div>
+      <h3>What if I really missed a day?</h3>
+      <p>On a strict challenge you choose: start again at day 1, or keep your days and carry on. On a gentle one, the day is marked as missed and you keep going. Earlier attempts stay in your history.</p>
+    </div>
+    <div>
+      <h3>I've already started. Can I join part-way?</h3>
+      <p>Yes. Set the day you're on today, and the days before it count as done.</p>
+    </div>
+    <div>
+      <h3>Is it really free?</h3>
+      <p>Yes. Every feature is free. A one-time purchase removes the ads for good. There is no subscription.</p>
+    </div>
+    <div>
+      <h3>Where do my photos go?</h3>
+      <p>Nowhere. They stay in the app's private storage on your phone. Uninstalling the app deletes them, so share the ones you want to keep first.</p>
+    </div>
+  </div>
+</section>
+
+<section class="closer">
+  <h2>Day 1 is waiting. <em>Go get it.</em></h2>
+  <div class="cta" style="margin-top:12px">
+    <span class="btn soon">Coming soon to Google Play</span>
+    <small>Free · Android</small>
+  </div>
+  <p class="fine">Steady 75 is a checklist, not medical advice. A hard routine isn't right for everyone: check with a doctor before you start. Steady 75 is an independent app and is not affiliated with, endorsed by or connected to any challenge programme or brand.</p>
+</section>
+
+</main>
+
+<footer>
+  <div>Steady 75 is made by Kan Canada Trading Corp., British Columbia, Canada · <a href="/">AZAI</a></div>
+  <div class="links">
+    <a href="/">All apps</a>
+    <a href="/steady-75/privacy.html">Privacy</a>
+    <a href="mailto:asoni@kancanada.com">Contact</a>
+  </div>
+</footer>
+
+</body>
+</html>
