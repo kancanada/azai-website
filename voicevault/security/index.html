@@ -112,7 +112,7 @@
 <li><b>You record.</b> The audio is written to your phone.</li>
 <li><b>The phone transcribes it.</b> The speech model runs on the phone.</li>
 <li><b>The phone writes the recap.</b> Decisions and next steps come from a second model, also on the phone.</li>
-<li><b>It is saved where you can find it.</b> Audio goes to Recordings/VoiceVault (Music/VoiceVault before Android 12) and transcripts to Documents/VoiceVault, or a folder you picked in an earlier version. Your phone's own lock and encryption protect them. An app you allow to read your audio files could open the recordings, so give that permission with care.</li>
+<li><b>It is saved encrypted, inside VoiceVault.</b> Recordings, transcripts and recaps are kept in the app's own storage, encrypted with a key your phone keeps. Other apps can't read them. Recordings made before version 2.2 stay in Recordings/VoiceVault and Documents/VoiceVault until you choose Encrypt and move. Uninstalling VoiceVault deletes what's inside it, so save a copy of anything you need.</li>
 <li><b>It stays there</b> unless you share it, export it or turn on Google Drive backup.</li>
 </ol>
 
@@ -120,7 +120,8 @@
 <table>
 <tr><th>Connection</th><th>When</th><th>Your recordings?</th></tr>
 <tr><td>Hugging Face</td><td>To download the on-device AI models. The large model files are checked against a known fingerprint before use</td><td>Never sent</td></tr>
-<tr><td>Google Play</td><td>For the speech model, purchases, app updates and ratings. Google's own libraries may send Google technical diagnostics</td><td>Never sent</td></tr>
+<tr><td>Google Play</td><td>For the speech model, purchases, app updates and ratings. If you installed from an ad or a shared link, that campaign's name is attached to a purchase</td><td>Never sent</td></tr>
+<tr><td>Android backup</td><td>If you have Android backup on, one setting goes to your own Google account: whether you own Pro</td><td>Never sent</td></tr>
 <tr><td>Google Drive</td><td>Only if you connect it. Copies go to your own Drive, under Google's terms</td><td>Yes, that's the backup</td></tr>
 </table>
 
@@ -128,7 +129,7 @@
 <ol><li>Open VoiceVault on Wi-Fi once and let the AI download finish.</li><li>Turn on airplane mode, and check that Wi-Fi is off.</li><li>Record a meeting and press Stop.</li><li>The transcript, decisions and next steps appear with no connection.</li></ol>
 
 <h2>What we don't claim</h2>
-<ul><li>We hold no security certifications.</li><li>No app is unhackable. Anyone who can unlock your phone can open your recordings.</li><li>Your own duties still apply: telling people you're recording, and keeping or deleting records.</li></ul>
+<ul><li>We hold no security certifications.</li><li>No app is unhackable. Anyone who can unlock your phone can open VoiceVault, unless you turn on its app lock.</li><li>Your own duties still apply: telling people you're recording, and keeping or deleting records.</li></ul>
 <p style="margin-top:28px">More detail is in the <a href="../privacy.html">privacy policy</a>. Questions: <a href="mailto:asoni@kancanada.com">asoni@kancanada.com</a>.</p>
 <p style="margin-top:36px"><a class="play" href="https://play.google.com/store/apps/details?id=com.azai.voicevault&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dsecurity%26utm_content%3Dend"><img src="../icon.png" alt=""><span><small>Get it on</small>Google Play</span></a></p>
 </main>
