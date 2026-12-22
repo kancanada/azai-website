@@ -119,6 +119,7 @@ def head(title, desc, url, ldjson, og_type="article"):
 <style>
 {CSS}
 </style>
+<script src="/consent.js" defer></script>
 </head>
 <body>
 <div class="wrap">

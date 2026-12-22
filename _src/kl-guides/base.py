@@ -108,6 +108,7 @@ def head(title_tag, desc, url, ld, extra_css=""):
 <style>
 {CSS}{extra_css}
 </style>
+<script src="/consent.js" defer></script>
 </head>
 <body>
 <div class="wrap">

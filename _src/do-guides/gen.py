@@ -111,6 +111,7 @@ def head(title, desc, url, ld, ogtype="article"):
 <style>
 {CSS}
 </style>
+<script src="/consent.js" defer></script>
 </head>
 <body>
 <div class="wrap">

@@ -71,6 +71,7 @@ def page(title, description, canonical, body, schema):
 <meta name="twitter:description" content="{html.escape(description)}">
 <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>
 <style>{CSS}</style>
+<script src="/consent.js" defer></script>
 </head>
 <body>
 <div class="wrap">
