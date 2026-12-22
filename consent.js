@@ -2,7 +2,7 @@
    Visitors whose device is set to a European time zone are asked first;
    Google Analytics loads only after they accept. */
 (function () {
-  var ID = 'G-XXXXXXXXXX';
+  var ID = 'G-JVRG0QG1L2';
   var KEY = 'azai-analytics-consent';
   var tz = '';
   try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
