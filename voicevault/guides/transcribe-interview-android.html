@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transcribe an Interview on Android, Privately | VoiceVault</title>
+<meta name="description" content="For journalists, researchers and hiring managers: get consent, record clean audio, check every quote, and keep sensitive interviews off cloud services.">
+<link rel="canonical" href="https://azai.ca/voicevault/guides/transcribe-interview-android.html">
+<link rel="icon" type="image/png" href="../icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="VoiceVault">
+<meta property="og:url" content="https://azai.ca/voicevault/guides/transcribe-interview-android.html">
+<meta property="og:title" content="Transcribe an Interview on Android, Privately | VoiceVault">
+<meta property="og:description" content="For journalists, researchers and hiring managers: get consent, record clean audio, check every quote, and keep sensitive interviews off cloud services.">
+<meta property="og:image" content="https://azai.ca/voicevault/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Transcribe an Interview on Android, Privately | VoiceVault">
+<meta name="twitter:description" content="For journalists, researchers and hiring managers: get consent, record clean audio, check every quote, and keep sensitive interviews off cloud services.">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "How to record and transcribe an interview on Android, privately", "description": "For journalists, researchers and hiring managers: get consent, record clean audio, check every quote, and keep sensitive interviews off cloud services.", "dateModified": "2026-12-22", "datePublished": "2026-12-22", "mainEntityOfPage": "https://azai.ca/voicevault/guides/transcribe-interview-android.html", "image": "https://azai.ca/voicevault/og.jpg", "author": {"@type": "Organization", "name": "Kan Canada Trading Corp."}, "publisher": {"@type": "Organization", "name": "Kan Canada Trading Corp.", "url": "https://azai.ca/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need permission to record an interview?", "acceptedAnswer": {"@type": "Answer", "text": "Tell the person and get their agreement on the recording, even where the law doesn't require it. Some places require everyone's consent. See our guides for the US and Canada. Research studies usually also need the consent your ethics board approved."}}, {"@type": "Question", "name": "Is it safe to use Otter or Rev for interview transcription?", "acceptedAnswer": {"@type": "Answer", "text": "For material that isn't sensitive, many people do. The Freedom of the Press Foundation says it uses Otter for audio it plans to publish anyway. For confidential sources or research data, it's a different matter: Northwestern University tells researchers not to use Otter or Rev with research data."}}, {"@type": "Question", "name": "How accurate is AI transcription for quotes?", "acceptedAnswer": {"@type": "Answer", "text": "Good, but not good enough to quote unchecked. Names, numbers, accents and crosstalk trip every system. Listen to the audio for every line you quote."}}, {"@type": "Question", "name": "Can I transcribe an interview without the internet?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with an app that transcribes on the phone. Google Recorder does this on Pixel phones. VoiceVault downloads its AI once, then records and transcribes in airplane mode on any Android 10 phone."}}, {"@type": "Question", "name": "Can VoiceVault record phone or video interviews?", "acceptedAnswer": {"@type": "Answer", "text": "It records what your phone's microphone hears, so it works for interviews in person and calls on speaker. It doesn't record phone calls directly or join Zoom or Teams."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "VoiceVault", "item": "https://azai.ca/voicevault/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://azai.ca/voicevault/guides/"}, {"@type": "ListItem", "position": 3, "name": "How to record and transcribe an interview on Android, privately", "item": "https://azai.ca/voicevault/guides/transcribe-interview-android.html"}]}]</script>
+<style>
+@font-face{font-family:Geist;src:url(../geist.ttf);font-weight:100 900;font-display:swap}
+:root{--bg:#F4F2FA;--ink:#121214;--ink2:#4A4A57;--ink3:#8A8A98;--violet:#6D4AFF;--line:rgba(18,18,20,.1)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Geist,-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;
+ background:radial-gradient(1000px 700px at 0% 0%,#E4DCFF 0%,transparent 65%),var(--bg) no-repeat}
+a{color:var(--violet)}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;text-decoration:none;color:var(--ink)}
+.brand img{width:30px;height:30px;border-radius:8px}
+nav .links a{color:var(--ink2);text-decoration:none;font-size:14px;margin-left:18px}
+.crumbs{font-size:14px;color:var(--ink3);margin:18px 0 10px}.crumbs a{color:var(--ink3)}
+h1{font-size:clamp(34px,5vw,48px);line-height:1.08;letter-spacing:-.03em;font-weight:700;margin-bottom:14px}
+.meta{font-size:14px;color:var(--ink3);margin-bottom:28px}
+.answer{background:#fff;border-radius:20px;padding:22px 24px;margin:0 0 30px;border-left:4px solid var(--violet)}
+.answer b{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--violet);margin-bottom:6px}
+article h2{font-size:28px;line-height:1.2;letter-spacing:-.02em;margin:42px 0 12px}
+article h3{font-size:20px;margin:28px 0 8px}
+article p,article li{font-size:18px;color:#26262e}
+article p{margin:0 0 16px}
+article ul,article ol{margin:0 0 18px 22px}article li{margin-bottom:8px}
+.table{overflow-x:auto;margin:10px 0 24px;background:#fff;border-radius:16px}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink2)}
+.note{font-size:15px;color:var(--ink2)}
+.disclose{font-size:15px;color:var(--ink2);background:rgba(109,74,255,.07);border-radius:14px;padding:14px 18px;margin:0 0 26px}
+.cta{background:#121214;color:#fff;border-radius:26px;padding:30px;margin:44px 0;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.cta div{flex:1 1 300px}.cta h3{font-size:22px;margin-bottom:6px;color:#fff}.cta p{color:#C9C9D6;font-size:16px;margin:0}
+.cta a{background:#E5392F;color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:14px 26px;white-space:nowrap}
+details{border-top:1px solid var(--line);padding:16px 0}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;font-size:18px}
+details p{margin-top:8px}
+.sources li{font-size:15px}
+.more{display:grid;gap:12px;margin:20px 0 40px}
+.more a{display:block;background:#fff;border-radius:16px;padding:16px 20px;text-decoration:none;color:var(--ink);font-weight:600}
+.more a span{display:block;font-weight:400;color:var(--ink2);font-size:15px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:14px;color:var(--ink3)}footer a{color:var(--ink3)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="brand" href="/voicevault/"><img src="../icon.png" alt="">VoiceVault</a>
+<div class="links"><a href="/voicevault/guides/">Guides</a><a href="/voicevault/">The app</a></div></nav>
+<div class="crumbs"><a href="/voicevault/">VoiceVault</a> › <a href="/voicevault/guides/">Guides</a></div><article><h1>How to record and transcribe an interview on Android, privately</h1><div class="meta">Updated 22 December 2026 · 7 min read</div><div class="answer"><b>Short answer</b>Tell the person you're recording and get their agreement on the recording itself. Put the phone between you, close to them, in a quiet room. For anything sensitive, use a recorder that transcribes on the phone, not a cloud service: the Freedom of the Press Foundation suggests on-device tools for sensitive interviews, and universities such as Northwestern bar consumer cloud apps like Otter for research data. Before you quote anyone, check the words against the audio, because AI transcripts make mistakes.</div><p class="disclose">We make VoiceVault, an on-device recorder for Android mentioned below. The method works with any recorder. This is general information, not legal advice, and your newsroom's, institution's or employer's rules come first.</p><p>Interviews are some of the most sensitive conversations people record: a source who could lose their job, a research participant promised confidentiality, a candidate talking about their last employer. A good transcript saves hours. A careless one can expose someone. Here's how to do it well on an Android phone.</p>
+
+<h2>Before the interview</h2>
+<ul>
+<li><b>Get consent on the recording.</b> Ask "Is it OK if I record this?" after you press record, so their yes is on the tape. Consent laws vary; see our guides for <a href="record-meeting-us-consent-laws.html">the US</a> and <a href="record-meeting-canada-consent.html">Canada</a>. Research interviews also need the consent your ethics board approved.</li>
+<li><b>Decide where the recording will live</b> before you make it. If you promised confidentiality, the transcript can't go to a service you haven't vetted.</li>
+<li><b>Do a test.</b> Record thirty seconds in the room and check the transcript. Echoey rooms and cafés are the usual problem.</li>
+</ul>
+
+<h2>Recording clean audio</h2>
+<ul>
+<li><b>Put the phone between you, closer to them.</b> Their words matter more than your questions.</li>
+<li><b>Lay it flat on something soft,</b> like a notebook, so table bumps and cup clinks don't drown words.</li>
+<li><b>Turn on Do Not Disturb</b> so a notification doesn't interrupt.</li>
+<li><b>Avoid talking over each other.</b> Crosstalk is where every transcript falls apart. Let pauses run.</li>
+<li><b>For calls,</b> put the call on speaker in a quiet room, with consent as above.</li>
+</ul>
+
+<h2>Cloud or on-device transcription?</h2>
+<p>This is the decision that matters most for a sensitive interview. Cloud services upload the audio, transcribe it on their servers and usually keep it in your account. That's fine for some material and wrong for other material.</p>
+<ul>
+<li><b>Journalists:</b> the Freedom of the Press Foundation says cloud tools suit audio that isn't sensitive (it uses Otter for material it plans to publish), and suggests on-device tools, or transcribing by hand, for sensitive interviews.</li>
+<li><b>Researchers:</b> Northwestern University tells researchers not to use Otter or Rev with research data, and allows locally run tools that don't send data to third parties. Check what your own institution allows.</li>
+<li><b>Hiring and HR:</b> interview notes about candidates and employees are personal information. Keep them where your company's policy says they can live.</li>
+</ul>
+<p>Cloud tools can also share more than you meant to. In 2024, a researcher reported that Otter automatically emailed him a transcript of a Zoom call that included hours of the investors' private conversations, as Fortune reported. Read more on <a href="keep-meetings-off-the-cloud.html">why sensitive conversations belong off the cloud</a>.</p>
+
+<h2>On-device options for Android</h2>
+<ul>
+<li><b>Google Recorder (Pixel):</b> free, and transcribes on the phone with no connection.</li>
+<li><b><a href="/voicevault/">VoiceVault</a> (any Android 10 phone):</b> records and transcribes on the phone, with no account and no VoiceVault servers. After a one-time download of its AI models, it works in airplane mode, and recordings are encrypted on the phone. Each transcript line has a time, so you can tap a line to hear exactly how it was said. A one-time Pro unlock adds export to PDF and Word.</li>
+</ul>
+
+<h2>After the interview: check every quote</h2>
+<ol>
+<li><b>Read the transcript once, fast,</b> and mark the passages you might use.</li>
+<li><b>Listen to every line you'll quote.</b> AI transcription is good, but names, numbers, accents and crosstalk trip every system. Fix the words against the audio, not your memory.</li>
+<li><b>Note the time</b> of each quote so an editor, supervisor or colleague can verify it.</li>
+<li><b>Anonymise early</b> if you promised to. Replace names in your working notes before they spread into drafts and email.</li>
+<li><b>Delete what you don't need,</b> when your retention rules say you should. A recording you no longer have can't leak.</li>
+</ol>
+<div class="cta"><div><h3>Every meeting, written up. Right on your phone.</h3><p>VoiceVault for Android: transcripts, summaries and to-dos with no account and no servers. Free, no card, no trial.</p></div><a href="https://play.google.com/store/apps/details?id=com.azai.voicevault&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dguide%26utm_campaign%3Dtranscribe-interview-android">Get it on Google Play</a></div>
+<h2>Questions</h2><details><summary>Do I need permission to record an interview?</summary><p>Tell the person and get their agreement on the recording, even where the law doesn't require it. Some places require everyone's consent. See our guides for the US and Canada. Research studies usually also need the consent your ethics board approved.</p></details><details><summary>Is it safe to use Otter or Rev for interview transcription?</summary><p>For material that isn't sensitive, many people do. The Freedom of the Press Foundation says it uses Otter for audio it plans to publish anyway. For confidential sources or research data, it's a different matter: Northwestern University tells researchers not to use Otter or Rev with research data.</p></details><details><summary>How accurate is AI transcription for quotes?</summary><p>Good, but not good enough to quote unchecked. Names, numbers, accents and crosstalk trip every system. Listen to the audio for every line you quote.</p></details><details><summary>Can I transcribe an interview without the internet?</summary><p>Yes, with an app that transcribes on the phone. Google Recorder does this on Pixel phones. VoiceVault downloads its AI once, then records and transcribes in airplane mode on any Android 10 phone.</p></details><details><summary>Can VoiceVault record phone or video interviews?</summary><p>It records what your phone's microphone hears, so it works for interviews in person and calls on speaker. It doesn't record phone calls directly or join Zoom or Teams.</p></details><h2>Sources</h2><ul class="sources"><li><a href="https://freedom.press/digisec/blog/advice-column-should-i-be-concerned-about-ai-transcription-tools/" rel="nofollow noopener">Freedom of the Press Foundation: Should I be concerned about AI transcription tools? (updated 1 June 2026)</a></li><li><a href="https://it.northwestern.edu/ai/research-with-ai/ai-transcription-of-research-interviews.html" rel="nofollow noopener">Northwestern IT: AI transcription of research interviews</a></li><li><a href="https://fortune.com/2024/10/06/ai-assistants-ratting-out-for-badmouthing-coworkers/" rel="nofollow noopener">Fortune: AI assistants are ratting you out for badmouthing your coworkers (6 October 2024)</a></li><li><a href="https://research.google/blog/the-on-device-machine-learning-behind-recorder/" rel="nofollow noopener">Google Research: The on-device machine learning behind Recorder</a></li></ul><p class="note">Sources were checked on 22 December 2026. Institutional rules change; check your own ethics board, newsroom or HR policy.</p></article><h2 style="font-size:24px;margin-top:40px">More guides</h2><div class="more"><a href="keep-meetings-off-the-cloud.html">It&#x27;s time to keep your meetings off the cloud<span>Cloud AI note takers upload every meeting you record. What has gone wrong, why your phone no longer needs the cloud, and how to keep meetings local.</span></a><a href="otter-alternative-offline.html">An Otter alternative that works without the cloud<span>Otter transcribes in its cloud and needs an account and a connection. When that matters, and Android apps that transcribe meetings on the phone instead.</span></a><a href="ai-note-taker-no-subscription.html">AI note takers without a subscription<span>Otter, Fireflies and Plaud bill monthly because your meetings run on their servers. What that costs over three years, and when paying once makes sense.</span></a><a href="transcribe-meeting-android.html">How to transcribe an in-person meeting on Android<span>Where to put the phone, which app to use and what to do afterwards, so an in-person meeting gives a clean transcript and a usable summary.</span></a><a href="offline-speech-to-text-android.html">Speech-to-text on Android without internet: what actually works<span>Which Android apps really do speech to text offline, from voice typing to full meeting transcripts, and a two-minute test to check any app yourself.</span></a><a href="meeting-minutes-template.html">How to write meeting minutes, with a template<span>A free meeting minutes template to copy, a worked example, and how to write minutes: what to include, what to leave out, and how to get them done for you.</span></a><a href="meeting-action-items.html">How to write action items people actually do<span>Why meeting action items get dropped, the four things each one needs, before-and-after examples, and how to follow up without nagging.</span></a><a href="private-ai-note-taker.html">AI notes for confidential meetings<span>What a cloud AI note taker does with your recordings, what to ask before using one for HR, legal, board or medical meetings, and how on-device apps differ.</span></a><a href="record-meeting-canada-consent.html">Recording a meeting in Canada: what the law says about consent<span>Canada&#x27;s one-party consent rule, when privacy law means telling people, Quebec, recording at work and AI note takers. With sources; not legal advice.</span></a><a href="record-meeting-us-consent-laws.html">Recording a meeting in the US: one-party and all-party consent states<span>Which US states are two-party (all-party) consent states, how federal law works, calls across state lines and AI note takers. Sourced; not legal advice.</span></a><a href="plaud-vs-otter.html">Plaud vs Otter: a recorder or an app for meeting notes?<span>Plaud vs Otter compared: device and plan prices, minute limits, where your audio is processed, phone calls and meeting bots, and a phone-only option.</span></a><a href="plaud-alternative.html">A Plaud alternative without another device<span>Looking for a Plaud alternative? Compare Google Recorder, Samsung Voice Recorder, Otter and VoiceVault, and see when Plaud is still the better buy.</span></a><a href="plaud-note-overview.html">Plaud Note: what it does, what it costs, and alternatives<span>Not a hands-on Plaud Note review: what the recorder does, its price and AI plans, where audio is processed, and alternatives, from Plaud&#x27;s own pages.</span></a><a href="is-otter-ai-safe.html">Is Otter AI safe? Privacy, the lawsuit, and safer settings<span>Is Otter AI safe? What Otter stores and where, its security and AI training policy, the 2025 class action, and settings that make it safer.</span></a><a href="fireflies-alternative.html">Fireflies alternative: which one fits how you meet<span>Looking for a Fireflies alternative? How Fireflies works, what it costs, and the best options for bot-free, in-person and private meetings.</span></a><a href="read-ai-overview.html">Read AI: what it does, what it costs, and alternatives<span>A Read AI review from its own published information: how it joins meetings, plan prices and limits, privacy, and alternatives for in-person meetings.</span></a><a href="voice-recorder-with-transcription.html">The best voice recorder with transcription for Android<span>Voice recorder apps with transcription for Android compared: Google Recorder, Samsung Voice Recorder, Otter and VoiceVault. Cost, limits, cloud vs phone.</span></a><a href="one-on-one-meeting-template.html">One on one meeting template for managers<span>A practical one on one meeting template for managers: agenda, questions to ask, follow-ups, a copy-and-paste version and how to record respectfully.</span></a><a href="how-to-take-meeting-notes.html">How to take meeting notes that people actually use<span>How to take meeting notes: three simple methods, what to capture and skip, what to do right after, and handwriting vs typing vs recording.</span></a><a href="granola-alternative-android.html">A Granola alternative for Android<span>Granola now runs on Android, but it transcribes in the cloud and needs a connection. How it works, what it costs, and on-device alternatives.</span></a><a href="record-lecture-android.html">How to record and transcribe a lecture on Android<span>Check your school&#x27;s rules, place the phone right, and turn a lecture recording into study notes. Free Android apps that transcribe, even with no Wi-Fi.</span></a></div>
+<footer>VoiceVault is made by Kan Canada Trading Corp., British Columbia, Canada · <a href="/voicevault/privacy.html">Privacy policy</a> · <a href="mailto:asoni@kancanada.com">asoni@kancanada.com</a></footer>
+</div>
+</body>
+</html>

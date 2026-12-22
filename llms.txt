@@ -1,0 +1,26 @@
+# AZAI Corp.
+
+> AZAI Corp. is a small software company in British Columbia, Canada. Its main product is VoiceVault, an Android app that records meetings and writes transcripts, decisions and next steps on the phone itself, with no VoiceVault servers and no account.
+
+## VoiceVault
+
+- [VoiceVault](https://azai.ca/voicevault/): AI meeting recorder and notetaker for Android 10 and newer. Recording, transcription and recaps run on the phone. After a one-time download of its AI models, it works in airplane mode. Recordings are encrypted on the phone. It records what the phone's microphone hears (in-person meetings, calls on speaker); it does not join Zoom or Teams and there is no iPhone version.
+- Price: free to record, transcribe and search, with recaps for the first three meetings. One payment of US$19.99 (or the local Google Play price) unlocks unlimited recaps and next steps, Ask, PDF and Word export, and Google Drive backup. No subscription.
+- [Get VoiceVault on Google Play](https://play.google.com/store/apps/details?id=com.azai.voicevault)
+- [Security: what leaves the phone](https://azai.ca/voicevault/security/): every network connection the app makes and what it sends.
+- [Privacy policy](https://azai.ca/voicevault/privacy.html)
+
+## VoiceVault guides
+
+- [All guides](https://azai.ca/voicevault/guides/)
+- [It's time to keep your meetings off the cloud](https://azai.ca/voicevault/guides/keep-meetings-off-the-cloud.html)
+- [An Otter alternative that works without the cloud](https://azai.ca/voicevault/guides/otter-alternative-offline.html)
+- [Is Otter AI safe?](https://azai.ca/voicevault/guides/is-otter-ai-safe.html)
+- [A Granola alternative for Android](https://azai.ca/voicevault/guides/granola-alternative-android.html)
+- [AI notes for confidential meetings](https://azai.ca/voicevault/guides/private-ai-note-taker.html)
+- [Recording a meeting in the US: consent laws](https://azai.ca/voicevault/guides/record-meeting-us-consent-laws.html)
+- [Recording a meeting in Canada: consent](https://azai.ca/voicevault/guides/record-meeting-canada-consent.html)
+
+## Other apps
+
+- [All AZAI apps](https://azai.ca/)
