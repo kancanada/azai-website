@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VoiceVault: Secure AI Notetaker for Android, No Servers</title>
-<meta name="description" content="Your meetings never leave your phone. Record, transcribe and get next steps on Android. No servers, no account, no AI training.">
+<title>VoiceVault: Offline AI Note Taker for Meetings, Android</title>
+<meta name="description" content="Press record. VoiceVault remembers the meeting, writes up the decisions and next steps, and drafts the follow-up. On your Android phone, without internet.">
 <link rel="canonical" href="https://azai.ca/voicevault/">
 <link rel="icon" type="image/png" href="icon.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://azai.ca/voicevault/">
-<meta property="og:title" content="VoiceVault: your meetings never leave your phone">
-<meta property="og:description" content="Voice recorder with transcription. No account, no servers, nothing to breach.">
-<meta property="og:image" content="https://azai.ca/voicevault/og-v8.jpg">
+<meta property="og:title" content="Meeting over. It's off your mind.">
+<meta property="og:description" content="AI meeting notes, no internet needed. VoiceVault remembers it, writes it up and helps you act on it.">
+<meta property="og:image" content="https://azai.ca/voicevault/og-v13.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <style>
   @font-face { font-family:Geist; src:url(geist.ttf); font-weight:100 900; font-display:swap; }
@@ -25,7 +25,7 @@
   .brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:17px; text-decoration:none; }
   .brand img { width:30px; height:30px; border-radius:8px; }
   .navcta { font-size:14px; font-weight:600; text-decoration:none; border:1px solid var(--ink); border-radius:999px; padding:8px 16px; }
-  h1, h2 { font-weight:700; letter-spacing:-.035em; line-height:1.03; }
+  h1, h2 { text-wrap:balance; font-weight:700; letter-spacing:-.035em; line-height:1.03; }
   em { font-style:normal; color:var(--grey); }
   .dot { color:var(--red); }
   .eyebrow { display:inline-flex; align-items:center; gap:10px; font-size:13px; font-weight:650; letter-spacing:.14em; text-transform:uppercase; color:var(--ink); margin-bottom:16px; }
@@ -41,6 +41,13 @@
   .hero .lede { margin-bottom:30px; }
   .shot { width:100%; max-width:340px; margin:0 auto; }
   .shot img { display:block; width:100%; border-radius:28px; box-shadow:0 30px 70px rgba(0,0,0,.18); }
+  .phone { width:100%; max-width:300px; margin:0 auto; background:#111; border-radius:42px; padding:9px; box-shadow:0 30px 70px rgba(0,0,0,.18); }
+  .phone img { display:block; width:100%; height:auto; border-radius:34px; }
+  .relief { text-align:center; padding:88px 0 96px; }
+  .relief h2 { font-size:clamp(38px,5.6vw,68px); max-width:860px; margin:0 auto 20px; }
+  .relief .lede { margin:0 auto; }
+  .points { margin-top:22px; list-style:none; color:var(--ink2); font-size:16px; }
+  .points li { padding:10px 0; border-top:1px solid var(--line); }
   .facts { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; padding-bottom:80px; }
   .facts div { background:#fff; border:1px solid var(--line); border-radius:18px; padding:22px 24px; font-size:15px; color:var(--ink2); }
   .facts b { display:block; color:var(--ink); font-size:18px; margin-bottom:4px; }
@@ -99,7 +106,7 @@
     .sticky img { width:26px; height:26px; border-radius:7px; }
   }
 </style>
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "VoiceVault", "alternateName": "VoiceVault: Secure AI Notetaker", "operatingSystem": "Android 10 or newer", "applicationCategory": "BusinessApplication", "url": "https://azai.ca/voicevault/", "downloadUrl": "https://play.google.com/store/apps/details?id=com.azai.voicevault", "installUrl": "https://play.google.com/store/apps/details?id=com.azai.voicevault", "description": "Record, transcribe and get next steps on your Android phone. No servers, no account, no AI training.", "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free to record, transcribe and search, with recaps for your first three meetings."}, {"@type": "Offer", "price": "19.99", "priceCurrency": "USD", "description": "One payment unlocks unlimited recaps and next steps, Ask, PDF and Word export, and Google Drive backup. No subscription."}], "publisher": {"@type": "Organization", "name": "Kan Canada Trading Corp.", "url": "https://azai.ca/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does anything leave my phone?", "acceptedAnswer": {"@type": "Answer", "text": "No. Recording, transcripts and recaps are made on the phone, and we have no servers to send them to. The only exception is a backup you choose to turn on, which goes to your own Google Drive."}}, {"@type": "Question", "name": "How do I know nothing is uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "Try it. Once the AI has downloaded, turn on airplane mode and record a meeting. The transcript, decisions and next steps still appear. See every connection the app makes."}}, {"@type": "Question", "name": "Does it work without internet?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. After the first setup, when VoiceVault downloads its AI to your phone over Wi-Fi, everything works in airplane mode."}}, {"@type": "Question", "name": "Which phones does it run on?", "acceptedAnswer": {"@type": "Answer", "text": "Android 10 and newer. Recaps are fastest on recent phones with more memory. There's no iPhone version yet."}}, {"@type": "Question", "name": "Can it record online meetings?", "acceptedAnswer": {"@type": "Answer", "text": "VoiceVault records what your phone's microphone hears, so it's made for meetings in the room and calls on speaker. It doesn't join Zoom or Teams as a bot."}}, {"@type": "Question", "name": "Do I need to tell people I'm recording?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, where the law requires it, and it's good practice everywhere. VoiceVault shows a recording notification and Android shows the microphone indicator. See our guides for the US and Canada."}}, {"@type": "Question", "name": "Is it really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with no card and no trial. Recording, transcripts and search are free, and so are recaps for your first three meetings. If you want more, one payment of US$19.99 unlocks unlimited recaps, Ask, export to PDF and Word, and Google Drive backup. There's no subscription."}}]}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "VoiceVault Offline Note Taker", "operatingSystem": "Android 10 or newer", "applicationCategory": "BusinessApplication", "url": "https://azai.ca/voicevault/", "downloadUrl": "https://play.google.com/store/apps/details?id=com.azai.voicevault", "installUrl": "https://play.google.com/store/apps/details?id=com.azai.voicevault", "description": "Offline AI note taker and meeting recorder. It keeps the whole conversation, writes up the decisions, next steps and dates, and drafts the follow-up, on your Android phone.", "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free to record, transcribe and search, with recaps and follow-ups for your first three meetings."}, {"@type": "Offer", "price": "19.99", "priceCurrency": "USD", "description": "One payment unlocks unlimited recaps and next steps, Ask, PDF and Word export, meeting reminders, and Google Drive backup. No subscription."}], "publisher": {"@type": "Organization", "name": "Kan Canada Trading Corp.", "url": "https://azai.ca/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does anything leave my phone?", "acceptedAnswer": {"@type": "Answer", "text": "Only what you choose to send. Recordings, transcripts and recaps are made on the phone, and we have no servers to receive them. Google Drive backup is off until you turn it on, and it goes to your own Drive. An AI app such as ChatGPT or Claude reads it only if you connect one."}}, {"@type": "Question", "name": "How do I know nothing is uploaded?", "acceptedAnswer": {"@type": "Answer", "text": "Try it. Once the AI has downloaded, turn on airplane mode and record a meeting. The transcript, decisions and next steps still appear. See every connection the app makes."}}, {"@type": "Question", "name": "Does it work without internet?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. After the first setup, when VoiceVault downloads its AI to your phone over Wi-Fi, everything works in airplane mode."}}, {"@type": "Question", "name": "Which phones does it run on?", "acceptedAnswer": {"@type": "Answer", "text": "Android 10 and newer. Recaps are fastest on recent phones with more memory. There's no iPhone version yet."}}, {"@type": "Question", "name": "Can it record online meetings?", "acceptedAnswer": {"@type": "Answer", "text": "VoiceVault records what your phone's microphone hears, so it's made for meetings in the room and calls on speaker. It doesn't join Zoom or Teams as a bot."}}, {"@type": "Question", "name": "Do I need to tell people I'm recording?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, where the law requires it, and it's good practice everywhere. VoiceVault shows a recording notification and Android shows the microphone indicator. See our guides for the US and Canada."}}, {"@type": "Question", "name": "Is it really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with no card and no trial. Recording, transcripts and search are free, and so are recaps for your first three meetings. If you want more, one payment of US$19.99 unlocks unlimited recaps, Ask, export to PDF and Word, and Google Drive backup. There's no subscription."}}]}]</script>
 <script src="/consent.js" defer></script>
 </head>
 <body>
@@ -112,20 +119,89 @@
 
 <header class="hero">
   <div>
-    <div class="eyebrow"><i></i>Secure AI notetaker for Android</div>
-    <h1>Your meetings never leave your phone<span class="dot">.</span></h1>
-    <p class="lede">Record, transcribe and get next steps on your Android phone. No servers, no account, no AI training.</p>
+    <div class="eyebrow"><i></i>AI meeting notes, no internet needed</div>
+    <h1>Meeting over.<br>It's off your mind<span class="dot">.</span></h1>
+    <p class="lede">For people whose week is full of meetings. Press record, and VoiceVault remembers what was said, writes it up and helps you act on it.</p>
     <a class="play" href="https://play.google.com/store/apps/details?id=com.azai.voicevault&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dlanding%26utm_content%3Dhero"><img src="icon.png" alt=""><span><small>Get it on</small>Google Play</span></a>
-    <div class="trust"><span>Free to start on Android</span><a href="security/">See how it stays private →</a></div>
+    <div class="trust"><span>Free to start on Android</span><span>No account</span><span>Works in airplane mode</span></div>
   </div>
-  <div class="shot"><img src="img/v8-01-no-servers.jpg" alt="No servers. No account. No AI training. An executive in a private meeting, with VoiceVault recording"></div>
+  <div class="phone"><img src="img/v13-overview.jpg" width="720" height="1602" alt="A finished recap in VoiceVault, with an overview, the topics and the decisions"></div>
 </header>
 
-<div class="facts">
-  <div><b>No VoiceVault servers</b>We never receive your recordings, so there's nothing on our side to hack or sell.</div>
-  <div><b>Never trains AI</b>Your words don't train any model, ours or anyone else's.</div>
-  <div><b>Works in airplane mode</b>After a one-time AI download, everything runs on the phone.</div>
-</div>
+<section class="center" id="how" style="padding:24px 0 32px">
+  <h2>Every meeting leaves you <em>with three jobs.</em></h2>
+  <p class="lede">Remembering what was said, writing it up, and acting on it. VoiceVault takes all three.</p>
+</section>
+
+<section class="row">
+  <div class="text">
+    <div class="eyebrow"><i></i>Remembering</div>
+    <h2>It keeps the <em>whole conversation.</em></h2>
+    <p class="lede">Search any word and hear that moment again.</p>
+    <ul class="points">
+      <li>Ask what was said, and get the answer with the lines it came from</li>
+      <li>Tap any line of the transcript to replay it</li>
+      <li>Keeps recording with the screen off, and carries on after a phone call</li>
+    </ul>
+  </div>
+  <div class="phone"><img src="img/v13-ask.jpg" width="720" height="1602" alt="Two questions about a meeting, each answered with the quoted line and its time" loading="lazy"></div>
+</section>
+
+<section class="row flip">
+  <div class="text">
+    <div class="eyebrow"><i></i>Documenting</div>
+    <h2>It writes up the decisions, <em>the next steps and the dates.</em></h2>
+    <p class="lede">Meeting minutes you can read in a minute, with who does what and by when.</p>
+    <ul class="points">
+      <li>Every line of the recap plays the moment it was said</li>
+      <li>Written in the language of the meeting</li>
+      <li>Share it as text, PDF or Word</li>
+    </ul>
+  </div>
+  <div class="phone"><img src="img/v13-actions.jpg" width="720" height="1602" alt="Decisions and next steps from a meeting, each with an owner and a date" loading="lazy"></div>
+</section>
+
+<section class="row">
+  <div class="text">
+    <div class="eyebrow"><i></i>Acting</div>
+    <h2>It drafts the follow‑up <em>for you.</em></h2>
+    <p class="lede">What was agreed, who does what and by when. Change what you like, then send it from your own email or chat app.</p>
+  </div>
+  <div class="phone"><img src="img/v13-followup.jpg" width="720" height="1602" alt="A follow-up message written from the meeting's recap, ready to edit and send" loading="lazy"></div>
+</section>
+
+<section class="row flip">
+  <div class="text">
+    <div class="eyebrow"><i></i>Acting</div>
+    <h2>What you owe, <em>in one place.</em></h2>
+    <p class="lede">Your next steps and what you're waiting on, from every meeting. VoiceVault reminds you of yours on the day they're due.</p>
+  </div>
+  <div class="phone"><img src="img/v13-home.jpg" width="720" height="1602" alt="The home screen, listing what you owe and what you are waiting on from others" loading="lazy"></div>
+</section>
+
+<section class="relief">
+  <h2>Your head is free <em>for the next thing</em><span class="dot">.</span></h2>
+  <p class="lede">When the meeting ends, the action items are defined and documented. It's off your mind.</p>
+</section>
+
+<section class="row">
+  <div class="text">
+    <div class="eyebrow"><i></i>Your AI</div>
+    <h2>Connects with <em>ChatGPT and Claude.</em></h2>
+    <p class="lede">Turn on Google Drive backup, connect that Drive to your AI, and ask it about any meeting. The steps are in Settings.</p>
+  </div>
+  <div class="phone"><img src="img/v13-connect.jpg" width="720" height="1238" alt="The Connect ChatGPT and Claude steps in VoiceVault's settings" loading="lazy"></div>
+</section>
+
+<section class="row flip">
+  <div class="text">
+    <div class="eyebrow"><i></i>Private by design</div>
+    <h2>Fingerprint lock. <em>Every meeting encrypted.</em></h2>
+    <p class="lede">Speech to text and AI notes run on your phone. There are no VoiceVault servers and no account, so we hold no copy for anyone to hack, sell or train AI on.</p>
+    <p style="margin-top:18px"><a href="security/">See every connection the app makes →</a></p>
+  </div>
+  <div class="phone"><img src="img/v13-lock.jpg" width="720" height="1602" alt="VoiceVault locked, waiting for a fingerprint" loading="lazy"></div>
+</section>
 
 <section class="risk" id="why">
   <div class="eyebrow" style="color:#fff"><i></i>Why it matters</div>
@@ -134,7 +210,7 @@
   <div class="riskgrid">
     <div><b>Board, HR and legal meetings</b><p>Law firms advise keeping AI note takers out of them, or allowing them only with approval, because a vendor holds the transcript.</p></div>
     <div><b>Your words, their terms</b><p>Uploaded meetings sit under a vendor's retention and data-use terms, not yours. Read <a href="guides/private-ai-note-taker.html">what to ask before recording a sensitive meeting</a>.</p></div>
-    <div><b>VoiceVault: nothing uploaded</b><p>The recording, transcript and next steps are made on your phone. We never receive them.</p></div>
+    <div><b>VoiceVault: made on your phone</b><p>The recording, transcript and next steps stay there unless you share them. We never receive them.</p></div>
   </div>
   <div class="news">
     <h3>In the news</h3>
@@ -148,42 +224,6 @@
   </div>
 </section>
 
-<section class="row">
-  <div class="text">
-    <div class="eyebrow"><i></i>The moment you stop</div>
-    <h2>Every next step, <em>with the date they gave.</em></h2>
-    <p class="lede">The decisions and next steps, with the dates and numbers that were said. Every line plays the moment it came from. VoiceVault reminds you of yours on the day they're due.</p>
-  </div>
-  <div class="shot"><img src="img/v9-02-plays-its-moment.jpg" alt="A recap where every line has a button that plays the moment it was said" loading="lazy"></div>
-</section>
-
-<section class="row flip">
-  <div class="text">
-    <div class="eyebrow"><i></i>Every word</div>
-    <h2>Hear their exact words <em>again.</em></h2>
-    <p class="lede">Each line of the transcript has a time. Tap any line to hear how it was said, or search every conversation in seconds.</p>
-  </div>
-  <div class="shot"><img src="img/v9-04-find-any-word.jpg" alt="Searching a meeting's transcript, with a time on every line" loading="lazy"></div>
-</section>
-
-<section class="row">
-  <div class="text">
-    <div class="eyebrow"><i></i>Ask</div>
-    <h2>Ask your meeting <em>a question.</em></h2>
-    <p class="lede">Ask what was decided, or who owns what. The answer comes from that recording, on your phone, with the lines it used.</p>
-  </div>
-  <div class="shot"><img src="img/v9-03-ask.jpg" alt="A question about a meeting, answered with the quoted line and its time" loading="lazy"></div>
-</section>
-
-<section class="row flip">
-  <div class="text">
-    <div class="eyebrow"><i></i>Nothing hidden</div>
-    <h2>See what leaves <em>your phone.</em></h2>
-    <p class="lede">One screen lists every connection the app makes and what each one sends. Recordings are encrypted on your phone, and you can add an app lock.</p>
-  </div>
-  <div class="shot"><img src="img/v9-05-what-leaves.jpg" alt="The What leaves this phone screen, listing each connection and what is sent" loading="lazy"></div>
-</section>
-
 <section class="center" id="compare">
   <h2>Where your meeting <em>lives.</em></h2>
   <p class="lede">Private by design, not by policy.</p>
@@ -194,24 +234,24 @@
 </section>
 
 <section class="center" id="who">
-  <h2>For conversations <em>that stay in the room.</em></h2>
+  <h2>Made for weeks <em>full of meetings.</em></h2>
   <div class="facts" style="text-align:left;padding:28px 0 0">
-    <div><b>Founders and boards</b>Board, investor and fundraising meetings.</div>
-    <div><b>HR and managers</b>Performance talks, exits and one-to-ones.</div>
-    <div><b>Legal and client work</b>Client calls, site meetings and interviews.</div>
+    <div><b>Managers and founders</b>One-on-ones, stand-ups, board meetings and performance talks.</div>
+    <div><b>Consultants, lawyers and advisers</b>Client calls and meetings that can't leave the room.</div>
+    <div><b>Contractors and field teams</b>Site walk-throughs, with no signal.</div>
   </div>
 </section>
 
 <section class="center" id="price">
   <h2>Free<span class="dot">.</span> <em>No subscription.</em></h2>
-  <p class="lede">Free to record, transcribe and search, with recaps for your first three meetings. One payment of US$19.99, or the price Google Play shows in your country, unlocks unlimited recaps and next steps, Ask, PDF and Word export, and Google Drive backup.</p>
+  <p class="lede">Free to record, transcribe and search, with recaps and follow-ups for your first three meetings. One payment of US$19.99, or the price Google Play shows in your country, unlocks unlimited recaps and next steps, Ask, PDF and Word export, meeting reminders, and Google Drive backup, which connects ChatGPT and Claude.</p>
   <a class="play" href="https://play.google.com/store/apps/details?id=com.azai.voicevault&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dlanding%26utm_content%3Dprice"><img src="icon.png" alt=""><span><small>Get it on</small>Google Play</span></a>
 </section>
 
 <section class="faq" id="faq">
   <h2>Questions</h2>
   <details><summary>Does anything leave my phone?</summary>
-    <p>No. Recording, transcripts and recaps are made on the phone, and we have no servers to send them to. The only exception is a backup you choose to turn on, which goes to your own Google Drive.</p></details>
+    <p>Only what you choose to send. Recordings, transcripts and recaps are made on the phone, and we have no servers to receive them. Google Drive backup is off until you turn it on, and it goes to your own Drive. An AI app such as ChatGPT or Claude reads it only if you connect one.</p></details>
   <details><summary>How do I know nothing is uploaded?</summary>
     <p>Try it. Once the AI has downloaded, turn on airplane mode and record a meeting. The transcript, decisions and next steps still appear. <a href="security/">See every connection the app makes</a>.</p></details>
   <details><summary>Does it work without internet?</summary>
@@ -227,7 +267,7 @@
 </section>
 
 <section class="end">
-  <h2>Your meetings never leave your phone<span class="dot">.</span></h2>
+  <h2>Be in the meeting. <em>Not in your notes</em><span class="dot">.</span></h2>
   <a class="play" href="https://play.google.com/store/apps/details?id=com.azai.voicevault&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dlanding%26utm_content%3Dend"><img src="icon.png" alt=""><span><small>Get it on</small>Google Play</span></a>
   <div class="trust" style="justify-content:center"><span>Free</span><span>No account</span><span>No subscription</span></div>
 </section>
