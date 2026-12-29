@@ -11,7 +11,7 @@ def git(*a, ok=False):
 if git("status", "--porcelain"): sys.exit("STOPPED: the folder has uncommitted changes")
 git("fetch", "origin", "master"); git("rebase", "origin/master")
 today = datetime.date.today().isoformat()
-if not dry and f"Guides: {today}" in git("log", "--format=%s", "-20"): sys.exit("Already released today; nothing done")
+if not dry and "--again" not in sys.argv and f"Guides: {today}" in git("log", "--format=%s", "-20"): sys.exit("Already released today; nothing done")
 hp = os.path.join(HERE, "held.txt"); lines = open(hp).read().splitlines()
 batch = [l.strip() for l in lines if l.strip() and not l.startswith("#")][:n]
 if not batch: sys.exit("ALL RELEASED: nothing left in the queue")
