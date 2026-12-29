@@ -192,6 +192,7 @@
       position: relative;
     }
     .hero-screen {
+      height: auto;
       width: 300px;
       border-radius: 24px;
       box-shadow: 0 24px 80px rgba(0,0,0,0.12);
@@ -290,6 +291,7 @@
     .check svg { width: 12px; height: 12px; }
     .feature-visual { display: flex; justify-content: center; }
     .feature-screen {
+      height: auto;
       width: 320px;
       border-radius: 20px;
       box-shadow: 0 16px 60px rgba(0,0,0,0.1);
@@ -446,7 +448,7 @@
       .hero-sub { margin: 0 auto 32px; }
       .hero-actions { justify-content: center; }
       .hero-proof { justify-content: center; }
-      .hero-screen { width: 240px; }
+      .hero-screen { width: 240px; height: auto; }
       .value-strip { padding: 40px 24px; }
       .value-strip-inner { grid-template-columns: repeat(2, 1fr); gap: 16px; }
       .feature-section {
@@ -458,7 +460,7 @@
       .feature-section.reversed .feature-text { order: 1; }
       .feature-section.reversed .feature-visual { order: 2; }
       .feature-text p { margin: 0 auto 24px; }
-      .feature-screen { width: 260px; }
+      .feature-screen { width: 260px; height: auto; }
       .picks-grid { grid-template-columns: 1fr; }
       .final-cta { padding: 60px 24px; }
       .final-cta h2 { font-size: 1.8rem; }
@@ -476,7 +478,7 @@
 <body>
   <nav>
     <a href="/" class="nav-logo">
-      <img src="logo.png" alt="AZAI Oracle">
+      <img width="128" height="128" src="logo.png" alt="AZAI Oracle">
       <span>AZAI <em>Oracle</em></span>
     </a>
     <div class="nav-links">
@@ -515,7 +517,7 @@
       </div>
     </div>
     <div class="hero-visual">
-      <img src="screen_stock.png" alt="AAPL intrinsic value analysis showing current price vs fair value" class="hero-screen">
+      <img width="1080" height="2400" src="screen_stock.png" alt="AAPL intrinsic value analysis showing current price vs fair value" class="hero-screen">
     </div>
   </section>
 
@@ -554,7 +556,7 @@
       </ul>
     </div>
     <div class="feature-visual">
-      <img src="screen_stock.png" alt="Stock valuation screen showing intrinsic value" class="feature-screen">
+      <img width="1080" height="2400" src="screen_stock.png" alt="Stock valuation screen showing intrinsic value" class="feature-screen">
     </div>
   </section>
 
@@ -573,7 +575,7 @@
       </ul>
     </div>
     <div class="feature-visual">
-      <img src="screen_ai.png" alt="AI-powered analysis with detailed commentary" class="feature-screen">
+      <img width="1080" height="2400" src="screen_ai.png" alt="AI-powered analysis with detailed commentary" class="feature-screen">
     </div>
   </section>
 
@@ -592,7 +594,7 @@
       </ul>
     </div>
     <div class="feature-visual">
-      <img src="screen_etf.png" alt="ETF composite scoring with verdict" class="feature-screen">
+      <img width="1080" height="2400" src="screen_etf.png" alt="ETF composite scoring with verdict" class="feature-screen">
     </div>
   </section>
 
