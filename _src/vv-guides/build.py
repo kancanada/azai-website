@@ -65,7 +65,7 @@ def page(title, description, canonical, body, schema):
 <meta property="og:url" content="{canonical}">
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(description)}">
-<meta property="og:image" content="https://azai.ca/voicevault/og.jpg">
+<meta property="og:image" content="https://azai.ca/voicevault/og-v13.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{html.escape(title)}">
 <meta name="twitter:description" content="{html.escape(description)}">
@@ -95,8 +95,8 @@ guides = sorted((load(os.path.join(HERE, f)) for f in os.listdir(HERE) if f.ends
 os.makedirs(OUT, exist_ok=True)
 
 def cta(slug):
-    return (f'<div class="cta"><div><h3>Every meeting, written up. Right on your phone.</h3>'
-            f'<p>VoiceVault for Android: transcripts, summaries and to-dos with no account and no servers. Free, no card, no trial.</p></div>'
+    return (f'<div class="cta"><div><h3>Meeting over. It\'s off your mind.</h3>'
+            f'<p>Press record, and VoiceVault remembers what was said, writes it up and drafts the follow-up, on your phone. Free to start, no account.</p></div>'
             f'<a href="{PLAY.format(slug=slug)}">Get it on Google Play</a></div>')
 
 for g in guides:
@@ -116,7 +116,7 @@ for g in guides:
             + (f'<h2>Sources</h2><ul class="sources">{sources}</ul><p class="note">{g.get("note", "Prices and features were checked on 31 October 2026 and change often; check each provider before you buy.")}</p>' if sources else "")
             + f'</article><h2 style="font-size:24px;margin-top:40px">More guides</h2><div class="more">{others}</div>')
     schema = [{"@context": "https://schema.org", "@type": "Article", "headline": g["h1"], "description": g["description"],
-               "dateModified": g.get("updated", UPDATED), "datePublished": g.get("updated", UPDATED), "mainEntityOfPage": url, "image": "https://azai.ca/voicevault/og.jpg",
+               "dateModified": g.get("updated", UPDATED), "datePublished": g.get("published", g.get("updated", UPDATED)), "mainEntityOfPage": url, "image": "https://azai.ca/voicevault/og-v13.jpg",
                "author": {"@type": "Organization", "name": "Kan Canada Trading Corp."},
                "publisher": {"@type": "Organization", "name": "Kan Canada Trading Corp.", "url": "https://azai.ca/"}},
               {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
@@ -129,9 +129,9 @@ for g in guides:
 
 items = "".join(f'<a href="{g["slug"]}.html">{html.escape(g["h1"])}<span>{html.escape(g["description"])}</span></a>' for g in guides)
 index_body = (f'<div class="crumbs"><a href="/voicevault/">VoiceVault</a> › Guides</div><article><h1>Meeting notes guides</h1>'
-              f'<p>Practical guides to recording, transcribing and writing up meetings on Android, from the team that makes VoiceVault. '
+              f'<p>For people whose week is full of meetings: how to remember what was said, write it up and act on it. From the team that makes VoiceVault. '
               f'Where we compare other apps, we say where they\'re the better choice.</p></article><div class="more">{items}</div>{cta("guides-index")}')
 open(os.path.join(OUT, "index.html"), "w").write(page("Meeting notes guides for Android | VoiceVault",
-     "Guides to recording, transcribing and writing up meetings on Android: offline transcription, Otter and Fireflies alternatives, and more.",
+     "How to record a meeting, write it up and follow it up on Android, with templates, consent rules and honest comparisons of AI note takers.",
      SITE, index_body, {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Meeting notes guides", "url": SITE}))
 print("built", len(guides), "guides")
