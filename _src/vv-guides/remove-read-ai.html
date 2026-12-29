@@ -1,17 +1,142 @@
 <!--{
-"order": 100,
-"topic": "Comparing apps",
-"updated": "2026-12-28",
-"title": "How to Remove Read AI: Teams, Zoom, Meet | VoiceVault",
-"h1": "How to remove Read AI from Teams, Zoom, Meet and Outlook",
-"description": "Get Read AI out of a live meeting, stop it returning, and block it for a whole organization. Includes the Google Meet case where chat commands fail.",
-"answer": "In the meeting, click Read's opt-out link in the chat, or type \"Opt out\" if there's no link. Read leaves and deletes what it captured. To stop it returning, whoever's account brought it must turn off auto-join and disconnect their calendar. Microsoft 365 admins can block detected bots in Teams. Read's built-in Google Meet recording ignores chat commands and has its own steps below.",
-"disclose": "We make VoiceVault, an Android meeting recorder mentioned once near the end. We aren't connected with Read AI and haven't tested it hands-on. The steps come from Read's, Microsoft's and Google's published help, plus university IT pages.",
-"note": "Every step was checked on 28 December 2026 against the pages listed. Menus move, and work accounts may hide some options.",
-"related": ["stop-otter-joining-meetings", "read-ai-overview", "read-ai-vs-trint", "record-meeting-us-consent-laws", "how-to-ask-permission-to-record"],
-"faq": [["Can I ask Read to delete a report I don't own?", "Yes, you can ask. Read's security page says you can request deletion of a report through its Account and Privacy Center, even if someone else owns it. The same page says the data belongs to the account holder, so ask them too."], ["Can Read delete someone else's account for me?", "No. Read says it can't delete an account because a third party asked. Speak to the person, or to the IT team that manages their work account."], ["Does Read join Teams chat calls or Webex?", "Read's help lists both as unsupported. If you see a note taker there, it's a different product, or someone is recording on their own device."], ["Is Read AI a virus?", "No. It's a commercial meeting service. It can feel like one because the University of Washington told staff it had surprised people by appearing in meetings and could share summaries automatically, and blocked its link to the university's Zoom and Teams."]],
-"sources": [["Read help: how to turn off Read AI", "https://support.read.ai/hc/en-us/articles/41296196476051-How-to-Turn-Off-Read-AI"], ["Read help: admitting and removing Read (updated 1 Dec 2026)", "https://support.read.ai/hc/en-us/articles/47039983705235-Admitting-and-Removing-Read-from-a-Meeting"], ["Read help: how to stop or opt out", "https://support.read.ai/hc/en-us/articles/52118782802579-How-to-Stop-or-Opt-Out-of-a-Read-AI-Recording"], ["Read help: how Read works with Zoom (updated 17 Dec 2026)", "https://support.read.ai/hc/en-us/articles/48409575283347-How-Read-Works-with-Zoom-Meetings"], ["Read help: advance notice and opt-out", "https://support.read.ai/hc/en-us/articles/55230546830995-Advance-Notice-and-Opt-Out-of-Meeting-Recording"], ["Read help: auto-join options", "https://support.read.ai/hc/en-us/articles/15107064280851-I-don-t-want-Read-to-join-all-my-meetings-what-are-my-options"], ["Read help: why Read still joins", "https://support.read.ai/hc/en-us/articles/25485837396115-Why-is-Read-still-joining-my-meetings-after-I-told-it-to-stop-or-if-I-deleted-my-account"], ["Read help: who invited Read", "https://support.read.ai/hc/en-us/articles/23541568219027-How-do-I-see-who-invited-or-added-Read-to-my-meetings"], ["Read help: deactivate your account", "https://support.read.ai/hc/en-us/articles/27135769469971-How-do-I-deactivate-my-Read-account"], ["Read help: delete your account", "https://support.read.ai/hc/en-us/articles/12616698040339-How-do-I-delete-my-account"], ["Read help: security questions", "https://support.read.ai/hc/en-us/articles/25702259763091-Security-Privacy-Overview"], ["Read help: sign-in blocked by your organization", "https://support.read.ai/hc/en-us/articles/57202167036435-Why-is-Read-blocked-when-I-sign-in"], ["Read help: what Read can and can't join", "https://support.read.ai/hc/en-us/articles/23181372301587-What-meeting-platforms-does-Read-support"], ["Microsoft Learn: manage external bots in Teams meetings", "https://learn.microsoft.com/en-us/microsoftteams/manage-external-bots"], ["Microsoft Learn: manage apps in the Teams admin center", "https://learn.microsoft.com/en-us/microsoftteams/manage-apps"], ["Microsoft Learn: disable user sign-in for an application", "https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/disable-user-sign-in-portal"], ["Microsoft Q&A: can't get rid of the Read AI add-on", "https://learn.microsoft.com/en-us/answers/questions/4413868/cannot-get-rid-of-read-ai-addon-in-teams"], ["Microsoft: remove an app in Teams", "https://support.microsoft.com/en-us/teams/apps-service/remove-an-app-in-microsoft-teams"], ["Microsoft: use add-ins in Outlook", "https://support.microsoft.com/en-us/outlook/getstarted/use-add-ins-in-outlook"], ["Google Meet: add or remove people", "https://support.google.com/meet/answer/9303164"], ["Google: manage third-party access to your account", "https://support.google.com/accounts/answer/13533235"], ["Google Workspace: external apps recording Meet", "https://knowledge.workspace.google.com/admin/support/troubleshooting/external-apps-are-recording-meet-meetings"], ["University of Pittsburgh: remove Read AI", "https://services.pitt.edu/TDClient/33/Portal/KB/ArticleDet?ID=1861"], ["University of Washington: Read AI deactivation", "https://it.uw.edu/guides/security-authentication/read-ai-deactivation/"], ["UW-Madison: Read AI and unexpected accounts", "https://kb.wisc.edu/138719"]],
-"minutes": 7
+ "order": 100,
+ "topic": "Comparing apps",
+ "updated": "2026-12-28",
+ "title": "How to Remove Read AI: Teams, Zoom, Meet | VoiceVault",
+ "h1": "How to remove Read AI from Teams, Zoom, Meet and Outlook",
+ "description": "Get Read AI out of a live meeting, stop it returning, and block it for a whole organization. Includes the Google Meet case where chat commands fail.",
+ "answer": "In the meeting, click Read's opt-out link in the chat, or type \"Opt out\" if there's no link. Read leaves and deletes what it captured. To stop it returning, whoever's account brought it must turn off auto-join and disconnect their calendar. Microsoft 365 admins can block detected bots in Teams. Read's built-in Google Meet recording ignores chat commands and has its own steps below.",
+ "disclose": "We make VoiceVault, an Android meeting recorder mentioned once near the end. We aren't connected with Read AI and haven't tested it hands-on. The steps come from Read's, Microsoft's and Google's published help, plus university IT pages.",
+ "note": "Every step was checked on 28 December 2026 against the pages listed. Menus move, and work accounts may hide some options.",
+ "related": [
+  "stop-otter-joining-meetings",
+  "read-ai-overview",
+  "read-ai-vs-trint",
+  "record-meeting-us-consent-laws",
+  "how-to-ask-permission-to-record"
+ ],
+ "faq": [
+  [
+   "Can I ask Read to delete a report I don't own?",
+   "Yes, you can ask. Read's security page says you can request deletion of a report through its Account and Privacy Center, even if someone else owns it. The same page says the data belongs to the account holder, so ask them too."
+  ],
+  [
+   "Can Read delete someone else's account for me?",
+   "No. Read says it can't delete an account because a third party asked. Speak to the person, or to the IT team that manages their work account."
+  ],
+  [
+   "Does Read join Teams chat calls or Webex?",
+   "Read's help lists both as unsupported. If you see a note taker there, it's a different product, or someone is recording on their own device."
+  ],
+  [
+   "Is Read AI a virus?",
+   "No. It's a commercial meeting service. It can feel like one because the University of Washington told staff it had surprised people by appearing in meetings and could share summaries automatically, and blocked its link to the university's Zoom and Teams."
+  ]
+ ],
+ "sources": [
+  [
+   "Read help: how to turn off Read AI",
+   "https://support.read.ai/hc/en-us/articles/41296196476051-How-to-Turn-Off-Read-AI"
+  ],
+  [
+   "Read help: admitting and removing Read (updated 1 Dec 2026)",
+   "https://support.read.ai/hc/en-us/articles/47039983705235-Admitting-and-Removing-Read-from-a-Meeting"
+  ],
+  [
+   "Read help: how to stop or opt out",
+   "https://support.read.ai/hc/en-us/articles/52118782802579-How-to-Stop-or-Opt-Out-of-a-Read-AI-Recording"
+  ],
+  [
+   "Read help: how Read works with Zoom (updated 17 Dec 2026)",
+   "https://support.read.ai/hc/en-us/articles/48409575283347-How-Read-Works-with-Zoom-Meetings"
+  ],
+  [
+   "Read help: advance notice and opt-out",
+   "https://support.read.ai/hc/en-us/articles/55230546830995-Advance-Notice-and-Opt-Out-of-Meeting-Recording"
+  ],
+  [
+   "Read help: auto-join options",
+   "https://support.read.ai/hc/en-us/articles/15107064280851-I-don-t-want-Read-to-join-all-my-meetings-what-are-my-options"
+  ],
+  [
+   "Read help: why Read still joins",
+   "https://support.read.ai/hc/en-us/articles/25485837396115-Why-is-Read-still-joining-my-meetings-after-I-told-it-to-stop-or-if-I-deleted-my-account"
+  ],
+  [
+   "Read help: who invited Read",
+   "https://support.read.ai/hc/en-us/articles/23541568219027-How-do-I-see-who-invited-or-added-Read-to-my-meetings"
+  ],
+  [
+   "Read help: deactivate your account",
+   "https://support.read.ai/hc/en-us/articles/27135769469971-How-do-I-deactivate-my-Read-account"
+  ],
+  [
+   "Read help: delete your account",
+   "https://support.read.ai/hc/en-us/articles/12616698040339-How-do-I-delete-my-account"
+  ],
+  [
+   "Read help: security questions",
+   "https://support.read.ai/hc/en-us/articles/25702259763091-Security-Privacy-Overview"
+  ],
+  [
+   "Read help: sign-in blocked by your organization",
+   "https://support.read.ai/hc/en-us/articles/57202167036435-Why-is-Read-blocked-when-I-sign-in"
+  ],
+  [
+   "Read help: what Read can and can't join",
+   "https://support.read.ai/hc/en-us/articles/23181372301587-What-meeting-platforms-does-Read-support"
+  ],
+  [
+   "Microsoft Learn: manage external bots in Teams meetings",
+   "https://learn.microsoft.com/en-us/microsoftteams/manage-external-bots"
+  ],
+  [
+   "Microsoft Learn: manage apps in the Teams admin center",
+   "https://learn.microsoft.com/en-us/microsoftteams/manage-apps"
+  ],
+  [
+   "Microsoft Learn: disable user sign-in for an application",
+   "https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/disable-user-sign-in-portal"
+  ],
+  [
+   "Microsoft Q&A: can't get rid of the Read AI add-on",
+   "https://learn.microsoft.com/en-us/answers/questions/4413868/cannot-get-rid-of-read-ai-addon-in-teams"
+  ],
+  [
+   "Microsoft: remove an app in Teams",
+   "https://support.microsoft.com/en-us/teams/apps-service/remove-an-app-in-microsoft-teams"
+  ],
+  [
+   "Microsoft: use add-ins in Outlook",
+   "https://support.microsoft.com/en-us/outlook/getstarted/use-add-ins-in-outlook"
+  ],
+  [
+   "Google Meet: add or remove people",
+   "https://support.google.com/meet/answer/9303164"
+  ],
+  [
+   "Google: manage third-party access to your account",
+   "https://support.google.com/accounts/answer/13533235"
+  ],
+  [
+   "Google Workspace: external apps recording Meet",
+   "https://knowledge.workspace.google.com/admin/support/troubleshooting/external-apps-are-recording-meet-meetings"
+  ],
+  [
+   "University of Pittsburgh: remove Read AI",
+   "https://services.pitt.edu/TDClient/33/Portal/KB/ArticleDet?ID=1861"
+  ],
+  [
+   "University of Washington: Read AI deactivation",
+   "https://it.uw.edu/guides/security-authentication/read-ai-deactivation/"
+  ],
+  [
+   "UW-Madison: Read AI and unexpected accounts",
+   "https://kb.wisc.edu/138719"
+  ]
+ ],
+ "minutes": 7,
+ "published": "2026-12-28"
 }-->
 <p>Two questions decide which steps will work. Is Read in the call as a participant, or recording some other way? And whose account brought it? Removing Read from one meeting never changes the account that sent it, which is why it turns up again next week.</p>
 

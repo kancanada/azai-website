@@ -1,17 +1,106 @@
 <!--{
-"order": 100,
-"topic": "Comparing apps",
-"updated": "2026-12-28",
-"title": "Stop Otter AI From Joining Meetings | VoiceVault",
-"h1": "How to stop Otter AI from joining your meetings",
-"description": "Turn off Otter auto-join on web and phone, remove a Notetaker from Zoom, Teams or Meet, and see what a host can do about other people's Otter.",
-"answer": "If it's your Otter, set auto-join to \"Meetings I manually select\" on the web, or Manual in the phone app, then check events you switched on by hand, because those keep their own setting. If it's somebody else's, type \"stop otter\" in the meeting chat. Anyone can do that, without an Otter account, and it removes every Otter Notetaker in the call.",
-"disclose": "We make VoiceVault, an Android meeting recorder mentioned once near the end. We aren't connected with Otter and haven't tested it hands-on. The steps come from Otter's help center and from Microsoft's, Google's and a university's published guidance.",
-"note": "Every step was checked on 28 December 2026. App versions differ, so if a phone menu doesn't match, use the web steps.",
-"related": ["remove-read-ai", "is-otter-ai-safe", "otter-alternative-offline", "fireflies-vs-otter", "record-meeting-us-consent-laws"],
-"faq": [["Can Otter join secretly?", "Otter says its Notetaker can't join anonymously and always shows as a guest participant. The desktop app is different, since it records without a separate participant."], ["Does deleting the phone app stop Otter?", "No. Otter says removing the mobile app doesn't delete your account. Your calendar link and auto-join choice live in the account, so change those first."], ["Is Otter safe to have in a meeting?", "That depends on what's being said and who agreed to it. We go through its data handling, and the lawsuit's allegations, in <a href=\"is-otter-ai-safe.html\">is Otter AI safe?</a>"], ["Will Otter leave on its own?", "On the free Basic plan the Notetaker leaves after about 30 minutes, once a short grace period ends. Don't count on that in a sensitive meeting."]],
-"sources": [["Otter help: stop Notetaker joining automatically", "https://help.otter.ai/hc/en-us/articles/12906714508823-Stop-Otter-Notetaker-from-automatically-joining-your-meetings"], ["Otter help: remove Notetaker from a meeting", "https://help.otter.ai/hc/en-us/articles/14288936562199-Remove-Otter-Notetaker-from-your-meeting-Zoom-Google-Meet-or-Microsoft-Teams"], ["Otter help: disconnect your calendar", "https://help.otter.ai/hc/en-us/articles/12905677109655-Disconnect-your-calendar-Google-Microsoft-Apple-Calendar"], ["Otter help: automatic sharing", "https://help.otter.ai/hc/en-us/articles/26768881676823-Otter-is-still-automatically-sharing-conversations-after-I-turned-off-the-settings"], ["Otter help: delete your account", "https://help.otter.ai/hc/en-us/articles/360047870454-Delete-your-Otter-account"], ["Otter help: Notetaker overview", "https://help.otter.ai/hc/en-us/articles/4425393298327-Otter-Notetaker-Overview"], ["Otter help: Zoom meetings that require sign-in", "https://help.otter.ai/hc/en-us/articles/45163325141911-Why-can-t-Otter-Notetaker-join-my-Zoom-meeting-that-requires-sign-in"], ["Otter help: block by meeting title keywords", "https://help.otter.ai/hc/en-us/articles/40395809941015-Block-Otter-Notetaker-from-joining-meetings-based-on-meeting-title-keywords"], ["Otter help: manage Notetaker for a workspace", "https://help.otter.ai/hc/en-us/articles/13352888993815-Manage-Otter-Notetaker-for-your-workspace"], ["Otter help: Notetaker deduplication", "https://help.otter.ai/hc/en-us/articles/22769249550103-Otter-Notetaker-Deduplication"], ["Otter help: Basic plan limits", "https://help.otter.ai/hc/en-us/articles/360047538094-Understand-usage-limits-on-the-Basic-free-plan"], ["Microsoft Learn: manage external bots in Teams meetings", "https://learn.microsoft.com/en-us/microsoftteams/manage-external-bots"], ["Google Meet: add or remove people", "https://support.google.com/meet/answer/9303164"], ["Google Workspace: external apps recording Meet", "https://knowledge.workspace.google.com/admin/support/troubleshooting/external-apps-are-recording-meet-meetings"], ["Google: manage third-party access to your account", "https://support.google.com/accounts/answer/13533235"], ["University of Colorado: protect Zoom meetings from AI bots", "https://oit.colorado.edu/services/conferencing-services/web-conferencing-zoom/help/protect-zoom-meetings-ai-bots"]],
-"minutes": 6
+ "order": 100,
+ "topic": "Comparing apps",
+ "updated": "2026-12-28",
+ "title": "Stop Otter AI From Joining Meetings | VoiceVault",
+ "h1": "How to stop Otter AI from joining your meetings",
+ "description": "Turn off Otter auto-join on web and phone, remove a Notetaker from Zoom, Teams or Meet, and see what a host can do about other people's Otter.",
+ "answer": "If it's your Otter, set auto-join to \"Meetings I manually select\" on the web, or Manual in the phone app, then check events you switched on by hand, because those keep their own setting. If it's somebody else's, type \"stop otter\" in the meeting chat. Anyone can do that, without an Otter account, and it removes every Otter Notetaker in the call.",
+ "disclose": "We make VoiceVault, an Android meeting recorder mentioned once near the end. We aren't connected with Otter and haven't tested it hands-on. The steps come from Otter's help center and from Microsoft's, Google's and a university's published guidance.",
+ "note": "Every step was checked on 28 December 2026. App versions differ, so if a phone menu doesn't match, use the web steps.",
+ "related": [
+  "remove-read-ai",
+  "is-otter-ai-safe",
+  "otter-alternative-offline",
+  "fireflies-vs-otter",
+  "record-meeting-us-consent-laws"
+ ],
+ "faq": [
+  [
+   "Can Otter join secretly?",
+   "Otter says its Notetaker can't join anonymously and always shows as a guest participant. The desktop app is different, since it records without a separate participant."
+  ],
+  [
+   "Does deleting the phone app stop Otter?",
+   "No. Otter says removing the mobile app doesn't delete your account. Your calendar link and auto-join choice live in the account, so change those first."
+  ],
+  [
+   "Is Otter safe to have in a meeting?",
+   "That depends on what's being said and who agreed to it. We go through its data handling, and the lawsuit's allegations, in <a href=\"is-otter-ai-safe.html\">is Otter AI safe?</a>"
+  ],
+  [
+   "Will Otter leave on its own?",
+   "On the free Basic plan the Notetaker leaves after about 30 minutes, once a short grace period ends. Don't count on that in a sensitive meeting."
+  ]
+ ],
+ "sources": [
+  [
+   "Otter help: stop Notetaker joining automatically",
+   "https://help.otter.ai/hc/en-us/articles/12906714508823-Stop-Otter-Notetaker-from-automatically-joining-your-meetings"
+  ],
+  [
+   "Otter help: remove Notetaker from a meeting",
+   "https://help.otter.ai/hc/en-us/articles/14288936562199-Remove-Otter-Notetaker-from-your-meeting-Zoom-Google-Meet-or-Microsoft-Teams"
+  ],
+  [
+   "Otter help: disconnect your calendar",
+   "https://help.otter.ai/hc/en-us/articles/12905677109655-Disconnect-your-calendar-Google-Microsoft-Apple-Calendar"
+  ],
+  [
+   "Otter help: automatic sharing",
+   "https://help.otter.ai/hc/en-us/articles/26768881676823-Otter-is-still-automatically-sharing-conversations-after-I-turned-off-the-settings"
+  ],
+  [
+   "Otter help: delete your account",
+   "https://help.otter.ai/hc/en-us/articles/360047870454-Delete-your-Otter-account"
+  ],
+  [
+   "Otter help: Notetaker overview",
+   "https://help.otter.ai/hc/en-us/articles/4425393298327-Otter-Notetaker-Overview"
+  ],
+  [
+   "Otter help: Zoom meetings that require sign-in",
+   "https://help.otter.ai/hc/en-us/articles/45163325141911-Why-can-t-Otter-Notetaker-join-my-Zoom-meeting-that-requires-sign-in"
+  ],
+  [
+   "Otter help: block by meeting title keywords",
+   "https://help.otter.ai/hc/en-us/articles/40395809941015-Block-Otter-Notetaker-from-joining-meetings-based-on-meeting-title-keywords"
+  ],
+  [
+   "Otter help: manage Notetaker for a workspace",
+   "https://help.otter.ai/hc/en-us/articles/13352888993815-Manage-Otter-Notetaker-for-your-workspace"
+  ],
+  [
+   "Otter help: Notetaker deduplication",
+   "https://help.otter.ai/hc/en-us/articles/22769249550103-Otter-Notetaker-Deduplication"
+  ],
+  [
+   "Otter help: Basic plan limits",
+   "https://help.otter.ai/hc/en-us/articles/360047538094-Understand-usage-limits-on-the-Basic-free-plan"
+  ],
+  [
+   "Microsoft Learn: manage external bots in Teams meetings",
+   "https://learn.microsoft.com/en-us/microsoftteams/manage-external-bots"
+  ],
+  [
+   "Google Meet: add or remove people",
+   "https://support.google.com/meet/answer/9303164"
+  ],
+  [
+   "Google Workspace: external apps recording Meet",
+   "https://knowledge.workspace.google.com/admin/support/troubleshooting/external-apps-are-recording-meet-meetings"
+  ],
+  [
+   "Google: manage third-party access to your account",
+   "https://support.google.com/accounts/answer/13533235"
+  ],
+  [
+   "University of Colorado: protect Zoom meetings from AI bots",
+   "https://oit.colorado.edu/services/conferencing-services/web-conferencing-zoom/help/protect-zoom-meetings-ai-bots"
+  ]
+ ],
+ "minutes": 6,
+ "published": "2026-12-28"
 }-->
 <p>There are two versions of this problem. Your own Otter keeps turning up because of a setting you chose months ago. Or somebody else's keeps turning up, and none of your settings touch it. Each has its own fix.</p>
 
