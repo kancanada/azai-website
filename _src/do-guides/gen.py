@@ -53,7 +53,7 @@ th{font-size:11px;font-weight:500;letter-spacing:1.2px;text-transform:uppercase;
 .arcana p{margin:0 0 8px}.arcana p:last-child{margin:0}
 .arcana .q{font-style:italic;color:var(--ink-soft)}
 .cta{background:var(--phone);border:1px solid var(--hairline);border-radius:26px;padding:30px;margin:46px 0;display:flex;gap:22px;align-items:center;flex-wrap:wrap;clear:both}
-.cta div{flex:1 1 300px}.cta h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:500;margin:0 0 6px;color:var(--ink)}.cta p{color:var(--ink-soft);font-size:15px;margin:0}
+.cta div{flex:1 1 300px}article .cta h2,.cta h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:500;margin:0 0 6px;color:var(--ink)}.cta p{color:var(--ink-soft);font-size:15px;margin:0}
 .cta a{background:var(--gold);color:var(--bg);border:0;font-weight:600;font-size:15px;border-radius:999px;padding:14px 24px;white-space:nowrap}
 details{border-top:1px solid var(--hairline);padding:16px 0}details:last-of-type{border-bottom:1px solid var(--hairline)}
 summary{cursor:pointer;font-weight:500;font-size:17px;list-style:none}
@@ -126,7 +126,7 @@ FOOT = """<footer>Daily Oracle is made by Kan Canada Trading Corp., British Colu
 """
 
 def cta(campaign, h, p):
-    return (f'<div class="cta"><div><h3>{h}</h3><p>{p}</p></div>'
+    return (f'<div class="cta"><div><h2>{h}</h2><p>{p}</p></div>'
             f'<a href="{PLAY}&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dguide%26utm_campaign%3D{campaign}">Get it on Google Play</a></div>')
 
 CTA_H = "One card, one line, and the real moon."

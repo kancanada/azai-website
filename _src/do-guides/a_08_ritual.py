@@ -1,9 +1,9 @@
 A = dict(
 order=8,
 slug="one-minute-morning-ritual",
-title="A One-Minute Morning Ritual You'll Actually Keep | Daily Oracle",
+title="A One-Minute Morning Ritual You'll Actually Keep",
 h1="A one-minute morning ritual you'll actually keep",
-desc="A one-minute morning ritual in four 15-second steps: look outside, draw a card, read one line, choose one small action. How to anchor it, and what to do when you miss a day.",
+desc="A one-minute morning ritual in four steps: look outside, draw a card, read one line, choose one small action. Plus what to do when you miss a day.",
 answer="Keep it to four steps of about 15 seconds each: look outside (or at the moon), draw one card, read one line worth thinking about, and choose one small action for the day. Attach it to something you already do every morning, like starting the kettle, and keep it the same each day. If you miss a day, just do it the next morning; one missed day doesn't undo the habit.",
 disclose="We make Daily Oracle, a free Android app (with ads) built around exactly this one-minute ritual; we mention it near the end. Everything here also works with a paper deck, a book and a sticky note.",
 body="""<p>Most morning routines fail because they're too big. An hour of journaling, meditation, exercise and reading sounds wonderful on a Sunday night and impossible on a Tuesday morning when you've slept badly. A one-minute ritual is different: it's small enough to do on your worst day, which is exactly what makes it stick. Here's a ritual that takes about sixty seconds, why it works, and how to make it last.</p>

@@ -13,8 +13,8 @@ S_KL = ("Kakeibo Ledger on Google Play", "https://play.google.com/store/apps/det
 GUIDES.append(dict(
 slug="what-is-kakeibo",
 h1="What is kakeibo? How to use the Japanese budgeting method",
-title="What Is Kakeibo? How to Use the Japanese Budget Method | Kakeibo Ledger",
-desc="What kakeibo is, where it comes from (Hani Motoko, 1904), and how to use the method for your first month: the plan, the four categories and the month-end questions.",
+title="What Is Kakeibo? How to Use the Japanese Budget Method",
+desc="What kakeibo is, where it comes from (Hani Motoko, 1904), and how to use it for your first month: the plan, four categories and month-end questions.",
 answer=("Kakeibo (家計簿, &ldquo;household ledger&rdquo;) is a Japanese way of budgeting by writing every expense down yourself. "
         "The household account book it&#x27;s named after was devised in 1904 by Hani Motoko, a journalist and magazine publisher. "
         "As it&#x27;s usually taught in English today, you start each month by noting your income, fixed costs and savings goal; "
@@ -121,8 +121,8 @@ source_note="Facts were checked on 15 November 2026. The worked example is illus
 GUIDES.append(dict(
 slug="kakeibo-template",
 h1="Free kakeibo template: print it or copy and paste",
-title="Free Kakeibo Template: Printable and Copy-Paste | Kakeibo Ledger",
-desc="A free kakeibo template you can print or copy: a monthly plan, a daily ledger with the four categories, weekly totals and the month-end reflection, with a worked example.",
+title="Free Kakeibo Template: Printable and Copy-Paste",
+desc="A free kakeibo template to print or copy: a monthly plan, a daily ledger with the four categories, weekly totals and the month-end reflection.",
 answer=("This page is the template. Print it (the button below prints just the worksheets) or copy the plain-text version into a notes app or document. "
         "It has four parts: a monthly plan (income, fixed costs, savings goal, spending money), a daily ledger with columns for needs, wants, culture and unexpected, "
         "weekly totals, and the four month-end questions. There&#x27;s also a spreadsheet layout with formulas."),

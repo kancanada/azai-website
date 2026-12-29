@@ -1,9 +1,9 @@
 A = dict(
 order=5,
 slug="tarot-journaling-prompts",
-title="Tarot Journaling Prompts: 60 Questions for Any Card | Daily Oracle",
+title="Tarot Journaling Prompts: 60 Questions for Any Card",
 h1="Tarot journaling prompts: 60 questions for any card",
-desc="Tarot journaling prompts for any card, each suit, the court cards, hard cards, moon phases and monthly reviews, plus a simple page layout that takes five minutes.",
+desc="Tarot journaling prompts for any card, each suit, court cards, hard cards, moon phases and monthly reviews, plus a page layout that takes five minutes.",
 answer="Write the date and the card, describe what you see in the picture, then answer one question in a sentence or two. Good all-purpose prompts are “Where in my life does this scene look familiar?”, “What is this card asking me to notice today?” and “What would I do differently if I took this card seriously?”. Below are 60 prompts: ten for any card, five for each suit, and prompts for court cards, the Major Arcana, hard cards, reversals, new and full moons and monthly reviews.",
 disclose="We make Daily Oracle, a free Android app (with ads) that gives each day's card its own journaling question; we mention it near the end. All the prompts below work with any deck and a notebook.",
 body="""<p>Tarot and journaling are a natural pair. A tarot card gives you an image you didn't choose, and a journal gives you somewhere to work out what it has to do with your life. Used together, they're less about what the card “means” and more about what you notice when you look at it. Here's a simple way to set up a tarot journal, and 60 prompts to use when you're staring at a blank page.</p>

@@ -1,7 +1,7 @@
 A = dict(
 order=3,
 slug="rider-waite-smith-deck",
-title="Rider-Waite-Smith Tarot: History and Public Domain | Daily Oracle",
+title="Rider-Waite-Smith Tarot: History and Public Domain",
 h1="The Rider-Waite-Smith tarot: its history, its artist, and its public-domain status",
 desc="The history of the Rider-Waite-Smith tarot: A. E. Waite, Pamela Colman Smith, the 1909 Rider edition, what made it new, and whether the deck is public domain.",
 answer="The Rider-Waite-Smith deck was published in London in December 1909 by William Rider &amp; Son. The occultist A. E. Waite planned it, and the artist Pamela Colman Smith drew all 78 cards, including scenes on every numbered card, which made it the template for most tarot decks since. The original 1909 artwork is in the public domain in the United States and in countries with a copyright term of the author's life plus 70 years or less, such as the UK; later recoloured editions and the “Rider-Waite” trademark are a separate matter.",

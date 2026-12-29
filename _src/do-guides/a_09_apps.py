@@ -1,9 +1,9 @@
 A = dict(
 order=9,
 slug="tarot-card-of-the-day-apps-android",
-title="Best Tarot Card of the Day Apps for Android (2026) | Daily Oracle",
+title="Best Tarot Card of the Day Apps for Android (2026)",
 h1="The best tarot card of the day apps for Android",
-desc="Tarot card of the day apps for Android compared: Labyrinthos, Galaxy Tarot, Tarot! by The Fool's Dog and Daily Oracle. Price, ads, decks, journals and who each suits.",
+desc="Tarot card of the day apps for Android compared: Labyrinthos, Galaxy Tarot, Tarot! and Daily Oracle. Price, ads, decks, journals and who each suits.",
 answer="For learning tarot, Labyrinthos Tarot Cards is the most complete free option: ad-free, with lessons, journals and many spreads, paid for by optional purchases. For the original Pamela Colman Smith art and Waite's own guidebook, Tarot! by The Fool's Dog costs $3.99 with no ads. Galaxy Tarot is a long-running free app with ads. Daily Oracle, which we make, is the narrowest: a one-minute daily card from the 1909 deck with a Stoic quote and the real moon, free with ads and no account.",
 disclose="We make Daily Oracle, one of the four apps compared here. We've tried to be fair: where another app is the better choice, we say so. Details about the other apps come from their Google Play listings, checked on 15 November 2026.",
 body="""<p>Search Google Play for “tarot” and you'll find hundreds of apps, from beautifully made learning tools to thin wrappers around a random number generator and a lot of ads. If what you want is a <b>card of the day</b> (one card each morning to reflect on) the choice gets easier. Here are four Android apps worth considering, what each costs, and who each one suits.</p>

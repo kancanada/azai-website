@@ -13,8 +13,8 @@ S_PLAY_DS = ("Google Play Help: the Data safety section", "https://support.googl
 GUIDES.append(dict(
 slug="no-spend-challenge",
 h1="How to do a no-spend month (and learn something from it)",
-title="No-Spend Month Challenge: Rules, Plan and What to Track | Kakeibo Ledger",
-desc="How to run a no-spend month or week: setting rules that fit your life, preparing, handling social plans, what to track, and what to do with the money afterwards.",
+title="No-Spend Month Challenge: Rules, Plan and What to Track",
+desc="How to run a no-spend month or week: rules that fit your life, preparing, social plans, what to track, and what to do with the money afterwards.",
 answer=("A no-spend month means buying only what you&#x27;ve agreed in advance is essential (usually bills, groceries, transport and medicine) and nothing else for a set period. "
         "It works best with written rules made before you start, a short list of allowed exceptions, a plan for social invitations, and a daily record of what you did spend. "
         "Start with a weekend or a week if a month feels like too much, and decide in advance where the money you don&#x27;t spend will go."),
@@ -114,8 +114,8 @@ source_note="Checked on 15 November 2026. This guide is general information, not
 GUIDES.append(dict(
 slug="budget-app-without-bank-linking",
 h1="Budget apps that don't link to your bank (Android, 2026)",
-title="Budget Apps That Don't Link to Your Bank: Private Android Options | Kakeibo Ledger",
-desc="Budget apps that work without linking your bank account, compared for Android: what each costs, what its Data safety label says, where your data lives, and how to check.",
+title="Budget Apps That Don't Link to Your Bank, for Android",
+desc="Budget apps for Android that work without linking your bank account: what each costs, what its Data safety label says, and where your data lives.",
 answer=("Several good budget apps work without a bank connection. On Android: Kakeibo Ledger (kakeibo method, no internet permission, free with a one-time Pro), Cashew (free, open source, data on your device), Goodbudget (envelopes; free plan with manual entry, data synced through its servers), Money Manager (detailed ledger, ads in the free version) and YNAB with unlinked accounts (subscription). "
         "The trade-off is the same for all of them: you enter spending yourself. To judge privacy, check the Data safety label, whether an account is required, and whether the app uses the internet at all."),
 disclose=("We make Kakeibo Ledger, one of the apps compared here. We haven&#x27;t tested every app below; details come from each app&#x27;s own Google Play listing and website on 15 November 2026, linked under Sources. "
@@ -199,8 +199,8 @@ sources=[S_KL, S_CASHEW, S_CASHEW_GH, S_GB, S_GB_PLAY, S_MM, S_YNAB_PRICE, S_YNA
 GUIDES.append(dict(
 slug="track-expenses-by-hand",
 h1="How to track expenses by hand (and keep doing it)",
-title="How to Track Expenses Manually: A Simple Routine | Kakeibo Ledger",
-desc="How to track your expenses by hand without giving up in week two: what to record, where to record it, a daily and weekly routine, handling cards, cash, refunds and shared costs.",
+title="How to Track Expenses Manually: A Simple Routine",
+desc="How to track expenses by hand without giving up in week two: what to record, where, a daily and weekly routine, and handling cards, cash and refunds.",
 answer=("Record every purchase the same day with three things: the amount, a category and a few words about what it was. "
         "Keep the ledger wherever you pay (a pocket notebook or your phone), use a handful of categories rather than dozens, "
         "check your bank and card statements once a week for anything you missed, and total it up at month end. "
@@ -295,8 +295,8 @@ source_note="Checked on 15 November 2026. This guide is general information, not
 GUIDES.append(dict(
 slug="monthly-budget-reflection-questions",
 h1="Monthly budget reflection: questions to ask, with a template",
-title="Monthly Budget Review Questions and Reflection Template | Kakeibo Ledger",
-desc="A monthly budget reflection you can do in 20 minutes: the four kakeibo questions, follow-up questions by category, a worked example and a copy-and-paste template.",
+title="Monthly Budget Review Questions and Reflection Template",
+desc="A monthly budget reflection in 20 minutes: the four kakeibo questions, follow-up questions by category, a worked example and a template to copy.",
 answer=("Start with kakeibo&#x27;s four questions: How much did I have? How much did I want to save? How much did I spend? How can I improve? "
         "Then ask a few follow-ups: which category went over and why, what spending I&#x27;d happily repeat, what I regret, and what&#x27;s coming next month. "
         "Finish with one specific change, written where you&#x27;ll see it when you plan next month. Twenty minutes is enough."),
@@ -420,8 +420,8 @@ source_note="Checked on 15 November 2026. The example is illustrative, not finan
 GUIDES.append(dict(
 slug="best-kakeibo-apps-android",
 h1="The best kakeibo apps for Android in 2026",
-title="Best Kakeibo Apps for Android (2026): Compared Honestly | Kakeibo Ledger",
-desc="Kakeibo apps for Android compared: which follow the real method, what they cost, what their Data safety labels say, and which one fits you. Including when ours isn't the best pick.",
+title="Best Kakeibo Apps for Android (2026): Compared Honestly",
+desc="Kakeibo apps for Android compared: which follow the real method, what they cost, what their Data safety labels say, and which one fits you.",
 answer=("If you want the full kakeibo method on Android, four apps stand out. Kakeibo Ledger (ours) is free with a one-time US$7.99 Pro and has no internet permission. "
         "Kakeibo: Budget Planner by Halil Apps has the most free features, including widgets, CSV export and a no-spend calendar, with an optional Pro subscription. "
         "Kakeibo: Budget &amp; Expense Log is a one-off US$2.99 purchase with stats and a payday start. "

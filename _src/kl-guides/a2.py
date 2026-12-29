@@ -14,8 +14,8 @@ S_CASHEW_GH = ("Cashew source code on GitHub", "https://github.com/jameskokoska/
 GUIDES.append(dict(
 slug="kakeibo-categories",
 h1="The four kakeibo categories, with examples",
-title="The 4 Kakeibo Categories Explained, With Examples | Kakeibo Ledger",
-desc="Needs, wants, culture and unexpected: what goes in each kakeibo category, 40 everyday examples, the grey areas (phone, gym, gifts, takeaway) and a simple rule for deciding.",
+title="The 4 Kakeibo Categories Explained, With Examples",
+desc="Needs, wants, culture and unexpected: what goes in each kakeibo category, 40 everyday examples, the grey areas and a simple rule for deciding.",
 answer=("Kakeibo sorts day-to-day spending into four boxes. <b>Needs</b> are things you&#x27;d pay for in any month: groceries, transport, medicine, basic toiletries. "
         "<b>Wants</b> are optional: eating out, takeaway coffee, clothes you don&#x27;t strictly need, entertainment. "
         "<b>Culture</b> is spending that grows your mind: books, courses, museums, concerts, hobbies. "
@@ -136,7 +136,7 @@ source_note="Checked on 15 November 2026. Category suggestions are general guida
 GUIDES.append(dict(
 slug="kakeibo-vs-50-30-20",
 h1="Kakeibo vs the 50/30/20 rule: which budget fits you?",
-title="Kakeibo vs the 50/30/20 Rule: Which Budget Fits You? | Kakeibo Ledger",
+title="Kakeibo vs the 50/30/20 Rule: Which Budget Fits You?",
 desc="Kakeibo vs the 50/30/20 rule compared: where each comes from, how they split your money, a worked example, who each suits, and how to combine them.",
 answer=("The 50/30/20 rule, popularized by Elizabeth Warren and Amelia Warren Tyagi in <i>All Your Worth</i> (2005), is a target: about 50% of after-tax income on needs, 30% on wants and 20% on savings and debt. "
         "Kakeibo is a routine: plan the month with savings taken out first, write every expense in four categories, and reflect at month end. "
@@ -221,8 +221,8 @@ source_note="Checked on 15 November 2026. The examples are illustrative and not 
 GUIDES.append(dict(
 slug="ynab-alternative-no-bank",
 h1="Kakeibo vs YNAB: a YNAB alternative without bank linking",
-title="Kakeibo vs YNAB: A YNAB Alternative Without Bank Linking | Kakeibo Ledger",
-desc="Looking for a YNAB alternative that doesn't link to your bank? How YNAB and kakeibo differ, what each costs, when YNAB is still better, and other no-bank options.",
+title="Kakeibo vs YNAB: A YNAB Alternative Without Bank Linking",
+desc="Looking for a YNAB alternative that doesn't link to your bank? How YNAB and kakeibo differ, what each costs, and when YNAB is still better.",
 answer=("YNAB doesn&#x27;t actually require bank linking: you can use it with unlinked accounts and enter transactions yourself. What it does require is a subscription (US$14.99 a month or US$109 a year on 15 November 2026, after a 34-day free trial) and an account, with your data in YNAB&#x27;s cloud. "
         "Kakeibo is a lighter alternative: a monthly plan, four spending categories and a month-end reflection, done on paper or in an app. "
         "Pick YNAB if you manage several accounts, debts or a shared household budget; pick kakeibo if you mainly want to see and change where your spending goes."),

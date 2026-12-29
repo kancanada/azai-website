@@ -55,7 +55,7 @@ tr:last-child td{border-bottom:0}
 .disclose{font-size:15px;color:var(--ink2);background:rgba(60,143,110,.09);border-radius:14px;padding:14px 18px;margin:0 0 26px}
 .template{background:var(--card);border:1px dashed var(--faint);border-radius:16px;padding:18px 20px;margin:10px 0 24px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;line-height:1.6;white-space:pre-wrap;overflow-x:auto;color:#262626}
 .cta{background:var(--phone);color:#fff;border-radius:26px;padding:30px;margin:44px 0;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
-.cta div{flex:1 1 300px}.cta h3{font-size:21px;font-weight:500;margin-bottom:6px;color:#fff}.cta p{color:#C4C6C9;font-size:15.5px;margin:0}
+.cta div{flex:1 1 300px}article .cta h2,.cta h2{font-size:21px;font-weight:500;margin-bottom:6px;color:#fff}.cta p{color:#C4C6C9;font-size:15.5px;margin:0}
 .cta a{background:var(--accent2);color:var(--phone);text-decoration:none;font-weight:600;border-radius:999px;padding:14px 26px;white-space:nowrap}
 .cta a:hover{background:#fff}
 details{border-top:1px solid var(--line);padding:16px 0}details:last-of-type{border-bottom:1px solid var(--line)}
@@ -136,7 +136,7 @@ FOOT = """<footer>Flip to Focus is made by Kan Canada Trading Corp., British Col
 
 
 def cta(slug, h3, p):
-    return f'<div class="cta"><div><h3>{h3}</h3><p>{p}</p></div><a href="{PLAY}{slug}">Get it on Google Play</a></div>'
+    return f'<div class="cta"><div><h2>{h3}</h2><p>{p}</p></div><a href="{PLAY}{slug}">Get it on Google Play</a></div>'
 
 
 DEFAULT_CTA = ("Phone face down. Timer running.",
@@ -155,7 +155,7 @@ def more_list(arts, exclude=None):
 def build_article(a, arts):
     slug = a["slug"]
     url = f"{BASE}{slug}.html"
-    title = f'{a["title"]} | Flip to Focus'
+    title = f'{a["title"]} | Flip to Focus' if len(a["title"]) <= 44 else a["title"]
     faq_ld = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": strip_tags(ans)}} for q, ans in a["faq"]]
     ld = [
         {"@context": "https://schema.org", "@type": "Article", "headline": a["h1"], "description": a["desc"],

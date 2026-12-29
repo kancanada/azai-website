@@ -30,7 +30,7 @@ def block(g):
 A = dict(
 order=7,
 slug="stoic-quotes-daily-reflection",
-title="Stoic Quotes for Daily Reflection, with Sources | Daily Oracle",
+title="Stoic Quotes for Daily Reflection, with Sources",
 h1="Stoic quotes for daily reflection, with sources",
 desc="22 Stoic quotes from Marcus Aurelius, Epictetus and Seneca, quoted word for word from public-domain translations, with exact references and how to use them.",
 answer="The three great Stoic writers, Marcus Aurelius, Epictetus and Seneca, all wrote short, practical lines meant to be reread daily. Below are 22 of the best, quoted word for word from public-domain translations (George Long for Marcus and Epictetus, Richard M. Gummere for Seneca), each with its book and section so you can check it. Seneca's own advice is the best way to use them: read widely, then pick one thought and digest it that day.",

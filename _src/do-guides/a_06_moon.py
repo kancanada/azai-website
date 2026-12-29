@@ -1,9 +1,9 @@
 A = dict(
 order=6,
 slug="moon-phases-and-moon-signs",
-title="Moon Phases Explained, and What a Moon Sign Is | Daily Oracle",
+title="Moon Phases Explained, and What a Moon Sign Is",
 h1="Moon phases explained, and what a moon sign is",
-desc="The eight moon phases explained with NASA's figures: why they happen, the 29.5-day cycle, illumination and moon age, plus what a moon sign is and how it's worked out.",
+desc="The eight moon phases explained with NASA's figures: why they happen, the 29.5-day cycle, moon age, and what a moon sign is and how it's worked out.",
 answer="The Moon has no light of its own: the Sun always lights half of it, and as the Moon orbits Earth we see more or less of that lit half. That gives eight named phases, from new moon to full moon and back, in a cycle of about 29.5 days. A “moon sign” is an astrological idea, not an astronomical one: it's the zodiac sign the Moon is passing through, using twelve 30-degree slices of the sky. The Moon moves through a sign in about two and a half days.",
 disclose="We make Daily Oracle, a free Android app (with ads) that shows the moon phase and moon sign for your date; we mention it near the end. The astronomy here comes from NASA and the U.S. Naval Observatory; moon signs are astrology, which has no scientific basis.",
 body="""<p>The Moon is the easiest thing in the night sky to watch change. Over a month it grows from nothing to a full bright disc and shrinks back again, and people have organised calendars, festivals and farming around that rhythm for thousands of years. Here's what's actually happening, what the numbers in a moon app mean, and what people mean when they talk about the Moon being “in Leo”.</p>

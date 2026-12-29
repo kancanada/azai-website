@@ -46,7 +46,7 @@ th{font-size:11px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;
 .dot.needs{background:var(--needs)}.dot.wants{background:var(--wants)}.dot.culture{background:var(--culture)}.dot.unexp{background:var(--unexp)}
 pre{background:var(--bg-2);border:1px solid var(--hairline);border-radius:14px;padding:18px 20px;overflow-x:auto;font-size:14px;line-height:1.55;margin:10px 0 24px;white-space:pre}
 .cta{background:var(--dark);color:#fff;border-radius:22px;padding:30px;margin:44px 0;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
-.cta div{flex:1 1 300px}.cta h3{font-family:'Source Serif 4',Georgia,serif;font-size:24px;font-weight:600;margin-bottom:6px;color:#fff}.cta p{color:#D8CFC2;font-size:15px;margin:0}
+.cta div{flex:1 1 300px}article .cta h2,.cta h2{font-family:'Source Serif 4',Georgia,serif;font-size:24px;font-weight:600;margin-bottom:6px;color:#fff}.cta p{color:#D8CFC2;font-size:15px;margin:0}
 .cta a{background:var(--accent);color:#fff;border:0;font-weight:500;font-size:15px;border-radius:999px;padding:14px 24px;white-space:nowrap}
 .cta a:hover{color:#fff;background:#A93A25}
 details{border-top:1px solid var(--hairline);padding:16px 0}details:last-of-type{border-bottom:1px solid var(--hairline)}
@@ -127,7 +127,7 @@ CTA_P = ("Kakeibo Ledger for Android: the four boxes and the month-end questions
          "no account and no ads. Free, or pay once for Pro.")
 
 def cta(campaign, h=CTA_H, p=CTA_P):
-    return f'<div class="cta"><div><h3>{esc(h)}</h3><p>{esc(p)}</p></div><a href="{play(campaign)}">Get it on Google Play</a></div>'
+    return f'<div class="cta"><div><h2>{esc(h)}</h2><p>{esc(p)}</p></div><a href="{play(campaign)}">Get it on Google Play</a></div>'
 
 def more_list(exclude=None):
     items = "".join(
@@ -172,8 +172,7 @@ def render(g):
 def render_index():
     url = BASE
     title = "Kakeibo and budgeting guides | Kakeibo Ledger"
-    desc = ("Plain-English guides to kakeibo, the Japanese budgeting method: templates, the four categories, "
-            "reflection questions, no-spend months and budget apps that don't link to your bank.")
+    desc = "Plain-English guides to kakeibo, the Japanese budgeting method: templates, the four categories, reflection questions and no-spend months."
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Kakeibo and budgeting guides", "url": url,
            "publisher": PUB},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
