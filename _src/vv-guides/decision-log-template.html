@@ -3,96 +3,138 @@
  "topic": "Follow-ups and action items",
  "updated": "2026-12-28",
  "title": "Decision Log Template With Examples | VoiceVault",
- "h1": "Decision log template",
- "description": "What to record in a decision log, which decisions deserve an entry, a copyable template and worked examples.",
- "minutes": 4,
- "answer": "A decision log is a running list of what was decided, when, by whom and why. Each entry needs an ID, date, decision, decider, reason, options rejected and a review trigger. Log choices that are costly to reverse or likely to be questioned later. Never edit an old entry; add a new one that replaces it.",
- "disclose": "We make VoiceVault, a meeting recorder for Android. The template works in any document or sheet.",
- "note": "Checked on 28 December 2026: the descriptions of architecture decision records and the DACI template against the linked pages.",
+ "h1": "Decision log template, with examples",
+ "description": "Copy a decision log template for Excel, Word, Notion or Confluence, with three worked examples, a real council record and Nygard's ADR format.",
+ "minutes": 6,
+ "answer": "Copy one entry per decision: ID, date, decision, who decided, why, options turned down, downsides, when to revisit, and status. Write it the same day, while nobody knows how it turned out. When you change your mind, add a new entry that replaces the old one instead of editing it.",
+ "disclose": "We make VoiceVault, a meeting recorder for Android. The template needs nothing from us.",
+ "note": "Sources were opened and checked on 28 December 2026. The 1975 study was read as an abstract. The council regulations were read in the latest version on legislation.gov.uk, which listed no outstanding changes.",
  "related": [
-  "meeting-recap-email",
   "project-meeting-minutes",
-  "action-items-template",
   "meeting-minutes-vs-meeting-notes",
-  "meeting-summary-template"
+  "action-items-template",
+  "meeting-recap-email",
+  "committee-meeting-minutes"
  ],
  "faq": [
   [
-   "What is the difference between a decision log and minutes?",
-   "Minutes record one meeting. A decision log collects the choices from many meetings, emails and hallway talks in one place."
+   "What is a decision log?",
+   "A running list of the choices a team has made, with the date, who decided, the reason and what was turned down. It sits apart from the minutes, so you can find one decision without reading every meeting."
   ],
   [
-   "Who keeps the decision log?",
-   "One named person, often the project lead. Anyone should be able to propose an entry, but one keeper stops it splitting into versions."
+   "Is a decision register the same as a decision log?",
+   "Usually, yes. \"Register\" is more common in formal project and council settings. A decision record is normally one entry, written at more length."
   ],
   [
-   "How long should an entry be?",
-   "A few lines. If the reasoning needs pages, write a separate document and link it from the entry."
+   "What's a decision journal?",
+   "A private version for your own judgment. You write what you expect to happen and how likely you think it is, then compare later. <a href=\"https://fs.blog/decision-journal/\">Farnam Street's decision journal</a> is a well-known layout. A log is for the team; a journal is for you."
   ],
   [
-   "Should rejected ideas go in the log?",
-   "Yes, briefly, under options considered. It saves the next person from proposing the same thing with no idea it was weighed."
+   "Is there a free decision log template for Excel?",
+   "Yes: copy the header row on this page into cell A1 and format it as a table. Add a drop-down for Status and you have all you need."
+  ],
+  [
+   "What's the difference between a decision log and a RAID log?",
+   "A RAID log covers risks, assumptions, issues and dependencies (some teams use the D for decisions). If yours has a decisions tab, use it and add the columns above."
   ]
  ],
  "sources": [
+  [
+   "Nygard (2011): Documenting Architecture Decisions",
+   "https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions"
+  ],
   [
    "Martin Fowler: Architecture Decision Record",
    "https://www.martinfowler.com/bliki/ArchitectureDecisionRecord.html"
   ],
   [
-   "Atlassian: DACI decision documentation template",
-   "https://www.atlassian.com/software/confluence/templates/decision"
+   "UK government: Architectural decision record framework",
+   "https://www.gov.uk/government/publications/architectural-decision-record-framework/architectural-decision-record-framework"
+  ],
+  [
+   "England: 2012 Regulations on council executive decisions, regulation 12",
+   "https://www.legislation.gov.uk/uksi/2012/2089/regulation/12"
+  ],
+  [
+   "England: 2012 Regulations on council executive decisions, regulation 13",
+   "https://www.legislation.gov.uk/uksi/2012/2089/regulation/13"
+  ],
+  [
+   "Bury Council: cabinet decision, council tax support scheme",
+   "https://councildecisions.bury.gov.uk/ieDecisionDetails.aspx?Id=4269"
+  ],
+  [
+   "Fischhoff (1975): Hindsight is not equal to foresight",
+   "https://pubmed.ncbi.nlm.nih.gov/12897366/"
+  ],
+  [
+   "Outcome bias replication (2023), PubMed Central",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12372742/"
+  ],
+  [
+   "Farnam Street: Decision journal",
+   "https://fs.blog/decision-journal/"
   ]
  ]
 }-->
-<p>Three months in, someone asks why you chose the more expensive supplier, and nobody is sure. The minutes are spread over twelve files. A decision log puts the answer in one row.</p>
+<p>Three months in, someone asks why you chose the dearer supplier, and nobody is sure. The minutes are spread over twelve files. A decision log puts the answer in one row.</p>
 <h2>The template</h2>
-<blockquote class="copy">ID: D-[number]<br>Date: [date]<br>Decision: [one sentence, starting "We will..."]<br>Decided by: [person or body]<br>Why: [two or three lines, including the facts known then]<br>Options not chosen: [option, and why not]<br>Affects: [teams, budget, dates]<br>Revisit if: [a date or a change that would reopen this]<br>Status: Current / Replaced by D-[number]</blockquote>
-<p>For a spreadsheet, make each line a column. If that feels heavy, keep ID, date, decision, decider, why and status.</p>
-<h2>What earns an entry</h2>
+<blockquote class="copy">ID: D-[number]<br>Date: [date]<br>Decision: [one sentence, starting "We will..."]<br>Decided by: [person or body]<br>Why: [two or three lines, using only what you knew that day]<br>Options turned down: [each option, and why not]<br>Downsides we accept: [what this costs or makes harder]<br>Revisit if: [a date, or a change that would reopen this]<br>Status: Proposed / Current / Replaced by D-[number]</blockquote>
+<p>For Excel, Google Sheets, Notion or a Confluence table, copy this row instead. In Word, paste the block above once per decision, newest first.</p>
+<div class="table"><table>
+<tr><th>ID</th><th>Date</th><th>Decision</th><th>Decided by</th><th>Why</th><th>Options turned down</th><th>Downsides</th><th>Revisit if</th><th>Status</th></tr>
+</table></div>
+<p>If nine columns feel heavy, cut Downsides and Revisit if. Keep the options you turned down, for the reason below.</p>
+<h2>What a legal version has to contain</h2>
+<p>Decision records aren't only a project management habit. In England, when a council's executive makes a decision at a meeting, the law requires <a href="https://www.legislation.gov.uk/uksi/2012/2089/regulation/12">a written statement of the decision and its date, the reasons, and the alternatives considered and rejected</a>, plus any conflicts of interest declared. <a href="https://www.legislation.gov.uk/uksi/2012/2089/regulation/13">Decisions made by one member alone</a> need the same. If you want a minimum, that's a fair one to copy.</p>
+<p>A real one shows which field earns its place. In November 2025, Bury Council's cabinet chose <a href="https://councildecisions.bury.gov.uk/ieDecisionDetails.aspx?Id=4269">which council tax support option to put out to consultation</a>. The reason given is one line: it was the most viable option on the analysis done. The decision text adds that it benefits 88% of claimants, but the rejected options show what was being traded off. One would have saved £6.8 million but left 99% of claimants with severe losses. Another saved £3.4 million and removed support for many families with children. Read those two lines and you understand the choice.</p>
+<h2>Three worked examples</h2>
+<p>All invented.</p>
+<h3>A nonprofit choosing software</h3>
+<blockquote class="copy">ID: D-004<br>Date: 12 January<br>Decision: We will stay on the current donor spreadsheet until June.<br>Decided by: Director<br>Why: Moving now would land on top of the spring appeal.<br>Options turned down: Switch now (no staff time). Pay a contractor (quote was over budget).<br>Downsides we accept: Reports stay manual for five months.<br>Revisit if: 1 June, or the sheet passes 3,000 donors.<br>Status: Current</blockquote>
+<h3>A renovation</h3>
+<blockquote class="copy">ID: D-011<br>Date: 3 February<br>Decision: We will use vinyl plank in the hallway, not oak.<br>Decided by: The owners<br>Why: Oak has a seven-week lead time, and the dog scratches floors.<br>Options turned down: Oak (timing). Tile (cold underfoot, cost of levelling).<br>Downsides we accept: It can't be sanded and refinished later.<br>Revisit if: Closed. Material ordered.<br>Status: Current</blockquote>
+<h3>A software team changing its mind</h3>
+<blockquote class="copy">ID: D-019<br>Date: 8 March<br>Decision: We will send receipts by email, not text.<br>Decided by: Product lead<br>Why: Text costs rose, and support saw complaints about wrong numbers.<br>Options turned down: Keep both (two things to maintain).<br>Downsides we accept: The signup form needs an email field.<br>Revisit if: More than one customer in ten has no email.<br>Status: Current. Replaces D-007</blockquote>
+<h2>The Michael Nygard decision record template</h2>
+<p>Software teams know this as an architecture decision record, or ADR. The version most people mean is from <a href="https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions">Michael Nygard's 2011 post</a>. It has five parts:</p>
 <ul>
-<li>It costs real money or time to reverse.</li>
+<li><b>Title:</b> a short phrase with a number that's never reused.</li>
+<li><b>Context:</b> the forces at play, stated neutrally.</li>
+<li><b>Decision:</b> a full sentence in the active voice, starting "We will".</li>
+<li><b>Status:</b> proposed, accepted, deprecated or superseded.</li>
+<li><b>Consequences:</b> everything that follows, good and bad.</li>
+</ul>
+<p>He keeps each one to a page or two. His argument is that a newcomer who can't find the reason has two poor choices: accept the decision blindly or change it blindly. He was reporting early use on his own projects, not a trial.</p>
+<p>Later versions add fields. Martin Fowler suggests <a href="https://www.martinfowler.com/bliki/ArchitectureDecisionRecord.html">recording how confident you were, and what would make you look again</a>. The UK government's <a href="https://www.gov.uk/government/publications/architectural-decision-record-framework/architectural-decision-record-framework">ADR framework</a> adds the people consulted.</p>
+<h2>What earns an entry</h2>
+<p>There's no official threshold, so these are our tests. Log it if any one is true:</p>
+<ul>
+<li>Undoing it would cost real money or time.</li>
 <li>People disagreed.</li>
 <li>Someone outside the room will ask why.</li>
 <li>It changes scope, price, date, supplier or policy.</li>
 <li>You decided <b>not</b> to do something that will be suggested again.</li>
 </ul>
-<p>Leave out daily choices such as who takes which shift swap. A log with 400 trivial rows stops being read.</p>
-<h2>Three worked examples</h2>
-<p>All invented.</p>
-<h3>A nonprofit choosing software</h3>
-<blockquote class="copy">ID: D-004<br>Date: 12 January<br>Decision: We will stay on the current donor spreadsheet until June.<br>Decided by: Director<br>Why: Migration would land on top of the spring appeal.<br>Options not chosen: Switch now (no staff time).<br>Affects: Fundraising reports stay manual.<br>Revisit if: 1 June, or the sheet passes 3,000 donors.<br>Status: Current</blockquote>
-<h3>A renovation project</h3>
-<blockquote class="copy">ID: D-011<br>Date: 3 February<br>Decision: We will use vinyl plank in the hallway, not oak.<br>Decided by: Owners, Mr. and Ms. Haddad<br>Why: Oak had a 7-week lead time and the dog scratches floors.<br>Options not chosen: Oak (timing); tile (cold, cost of levelling).<br>Affects: Saves about 1,100; no change to handover date.<br>Revisit if: Nothing. Ordered.<br>Status: Current</blockquote>
-<h3>A software team reversing itself</h3>
-<blockquote class="copy">ID: D-019<br>Date: 8 March<br>Decision: We will send receipts by email, not text.<br>Decided by: Product lead<br>Why: Text cost rose and support saw wrong-number complaints.<br>Options not chosen: Keep both (two things to maintain).<br>Affects: Signup form needs an email field.<br>Revisit if: Many customers lack email.<br>Status: Current; replaces D-007</blockquote>
-<h2>Two ideas worth borrowing</h2>
-<p>Software teams keep Architecture Decision Records, a short note per decision. Martin Fowler's <a href="https://www.martinfowler.com/bliki/ArchitectureDecisionRecord.html">description of them</a> advises that an accepted record isn't rewritten: you write a new one that supersedes it and link the two. That works for any log, because it preserves what you believed at the time.</p>
-<p>For a big choice still being argued, Atlassian's <a href="https://www.atlassian.com/software/confluence/templates/decision">DACI template</a> names a driver, approver, contributors and people to inform, and lays out the options. Use it to reach the decision, then copy the outcome into your log.</p>
+<p>Leave out who swaps which shift. A log with 400 trivial rows stops being read.</p>
+<h2>Write it that day, before you know how it went</h2>
+<p>The strongest reason to write early is what happens to memory afterward. In Baruch Fischhoff's 1975 experiments, <a href="https://pubmed.ncbi.nlm.nih.gov/12897366/">people told how something turned out rated that outcome as more likely all along</a>, and mostly didn't notice they were doing it.</p>
+<p>We also judge the decision by its result. In a <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12372742/">2023 study with 692 people online</a>, repeating a classic experiment, the same medical decision was rated better when the patient did well. People who said results shouldn't count still did it.</p>
+<p>So a "Why" filled in six months later can easily turn into a story about the outcome. We found no study testing whether a decision log prevents this. What a dated entry does give you is something to check your memory against.</p>
+<!--CTA-->
+<h2>Never edit an old decision. Replace it</h2>
+<p>When you change course, add a new entry and mark the old one "Replaced by D-019". Nygard and <a href="https://www.martinfowler.com/bliki/ArchitectureDecisionRecord.html">Fowler</a> both say this. You lose the most useful part of the history if you overwrite it: what you believed at the time. Fixing a typo is fine. The government framework linked above is looser, and tells teams to update records as things change. For a project log, we'd side with replacing.</p>
 <h2>From meeting talk to log entry</h2>
-<p>What people say is rarely entry-shaped. Suppose the meeting ends with: "Right, let's just keep the Saturday opening for now and see how spring goes, the numbers aren't terrible." The entry turns that into something testable:</p>
-<blockquote class="copy">Decision: We will keep Saturday opening through 30 April.<br>Why: Takings cover staff cost but not much more; spring is usually busier.<br>Options not chosen: Close Saturdays now.<br>Revisit if: 30 April, or two months in a row below staff cost.</blockquote>
-<p>"For now" became a date. "See how it goes" became a number to watch. Read it back to the room before anyone leaves, because this is where people discover they heard different things.</p>
-<h2>Words that signal a non-decision</h2>
+<p>People rarely speak in entries. Suppose the meeting ends with: "Right, let's just keep the Saturday opening for now and see how spring goes, the numbers aren't terrible."</p>
+<blockquote class="copy">Decision: We will keep Saturday opening through 30 April.<br>Why: Takings cover staff cost, but not much more. Spring is usually busier.<br>Options turned down: Close Saturdays now.<br>Revisit if: 30 April, or two months in a row below staff cost.</blockquote>
+<p>"For now" became a date, and "see how it goes" became a number. Read it back before anyone leaves. Watch for these, too:</p>
 <ul>
-<li>"We're leaning towards" means it is still open.</li>
+<li>"We're leaning towards" means it's still open.</li>
 <li>"In principle" means someone has a condition. Write it down.</li>
 <li>"Assuming finance agrees" means finance decides. Log it after they do.</li>
-<li>"Let's try it" needs an end date and a measure of success.</li>
 </ul>
-<!--CTA-->
 <h2>Starting late on a running project</h2>
-<p>Don't try to rebuild months of history. Start today, then add the few older choices people still ask about, marked "recorded after the fact". Where the reason is lost, write "not recorded". An invented reason is worse than a gap, since readers will trust it.</p>
-<h2>Who gets to decide</h2>
-<p>Fill in "Decided by" with care. "The team" is fine when the team really had the authority and agreed. Where one person can overrule the rest, name them. It tells a later reader who can reopen the question, and it shows up the cases where a group talked but nobody with the authority was present. In that case the honest entry is an action: take this to the person who can say yes, by a date.</p>
-<p>Read the log from the top when a new person joins. If they can follow why the project looks the way it does in ten minutes, the entries are about the right size. If they keep asking what a line means, the Why field is too thin, so fill it out while someone still remembers.</p>
-<h2>Keeping it alive</h2>
-<ul>
-<li>End meetings by asking, "Anything for the log?"</li>
-<li>Write the entry that day, while the reasons are fresh.</li>
-<li>Link the log in your <a href="meeting-recap-email.html">recap emails</a>.</li>
-<li>Send tasks that follow from a decision to the <a href="action-items-template.html">action list</a>. A decision isn't a to-do.</li>
-<li>Check "revisit if" dates monthly.</li>
-</ul>
-<h2>Recovering the why</h2>
-<p>The decision is usually remembered; the reasons fade first. When a meeting is recorded with everyone's knowledge, VoiceVault keeps the whole discussion on your Android phone and writes up the decisions, each linked to the moment it was made. Replay that stretch and you can fill in Why and Options from what was said, not from a tidied memory. It hears the room or a speakerphone, and doesn't join video calls.</p>
+<p>Don't rebuild months of history. Start today, then add the few older choices people still ask about, marked "recorded after the fact". Where the reason is lost, write "not recorded". An invented reason is worse than a gap, because readers will trust it.</p>
+<p>After that, end each meeting with "Anything for the log?" and send any tasks that follow to your <a href="action-items-template.html">action list</a>. Link the log in your <a href="meeting-recap-email.html">recap email</a> so people know it exists.</p>
+<h2>Getting the why back</h2>
+<p>The argument that led to a decision is the hardest part to write from memory. When a meeting is recorded with everyone's agreement, VoiceVault keeps the whole discussion on your Android phone and writes up the decisions, each one linked to the moment it was made. Replay that stretch and fill in Why and Options turned down from what was said. It hears the room or a speakerphone, doesn't join video calls, and won't tell you who was talking. For those, use your meeting app's transcript.</p>

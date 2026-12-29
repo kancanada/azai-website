@@ -3,124 +3,168 @@
  "topic": "Transcribing",
  "updated": "2026-12-28",
  "title": "Transcribe Spanish Audio to Text | VoiceVault",
- "h1": "How to transcribe Spanish audio to text",
- "description": "Transcribing Spanish: accents and dialects, voseo and usted, numbers and surnames that go wrong, and why transcribing is not translating.",
- "minutes": 4,
- "answer": "Use a tool that lets you pick Spanish, ideally a regional variant close to your speakers. Get a transcript in Spanish first, check names, numbers and forms of address against the audio, and only then translate if you need English. Accent matters less than clear, close recording and people not talking over each other.",
- "disclose": "We make VoiceVault, which transcribes Spanish on Android but does not translate. Details about other tools come from their own help pages.",
- "note": "Language support was checked on 28 December 2026. Usage notes on voseo and number writing draw on the Real Academia Española's dictionary of doubts.",
+ "h1": "How to transcribe Spanish audio, and get it into English",
+ "description": "Turn Spanish audio into Spanish text, then English. Tools and limits, error rates by country, and the dialect words software quietly rewrites.",
+ "answer": "Transcribe in Spanish first, check it, then translate the text into English. Word for Microsoft 365, the Gemini app, ChatGPT on paid plans and many phone recorders can write Spanish down. For someone speaking live, Google Translate's Transcribe shows English as they talk. Expect more mistakes with some accents, and with Spanish and English mixed.",
+ "disclose": "We make VoiceVault, an Android app that transcribes Spanish and doesn't translate. We have not tested the other tools here.",
+ "note": "Product steps and languages were read on 28 December 2026. Error rates come from the linked studies, each with its own recordings and scoring.",
  "related": [
-  "whatsapp-voice-message-to-text",
+  "word-transcribe-audio",
   "transcribe-french-audio",
+  "whatsapp-voice-message-to-text",
   "transcribe-interview-android",
-  "interview-transcription-format",
-  "transcribe-german-audio"
+  "offline-speech-to-text-android"
  ],
  "faq": [
   [
-   "Should I choose Spain or Latin American Spanish?",
-   "Pick the variant closest to the main speaker when the tool offers one. If it only offers Spanish, that is fine; check regional words by hand."
+   "Can I translate Spanish audio to English free?",
+   "For live speech, Google Translate's Transcribe. For a file of up to 10 minutes, Gemini: ask for the Spanish transcript first, then the English. For something longer, make the Spanish text with any tool you have, and paste it into a translator."
   ],
   [
-   "Can a transcript be written in English directly?",
-   "Some tools will translate as they go, but you then can't tell a hearing mistake from a translation mistake. Keep the Spanish transcript."
+   "Can Google Translate take an audio file?",
+   "Its help page for <a href=\"https://support.google.com/translate/answer/9724492?hl=en\">Transcribe</a> describes speech picked up by the microphone, not an upload. You could play the file aloud near the phone, at some cost in accuracy."
   ],
   [
-   "What happens when speakers mix Spanish and English?",
-   "Expect errors at the switches, especially with product names and short English phrases. Listen to those parts again."
+   "Do I need a different setting for Mexico and Spain?",
+   "Choose the closest one if the tool offers it, but don't expect much. In a <a href=\"https://www.mdpi.com/2076-3417/14/11/4734\">2024 study</a> of read sentences, Alexa's Spain and Mexico settings performed about alike, while its US Spanish setting did worse."
   ],
   [
-   "Should fillers like 'o sea' and 'pues' stay in?",
-   "Keep them in a verbatim transcript. In a clean one, remove them unless they change the meaning or show hesitation that matters."
+   "Is an automatic transcript enough for a court or an immigration case?",
+   "Don't assume so. Ask the office that will receive it what it accepts; many ask for a certified human translation. Use the automatic text to find your way around the recording."
   ]
  ],
  "sources": [
   [
-   "RAE, Diccionario panhispánico de dudas: voseo",
-   "https://www.rae.es/dpd/voseo"
+   "Microsoft Support: transcribe your recordings",
+   "https://support.microsoft.com/en-us/word/transcribe-your-recordings"
   ],
   [
-   "RAE, Diccionario panhispánico de dudas: números",
-   "https://www.rae.es/dpd/números"
+   "Gemini Apps Help: attach and analyze files (Android)",
+   "https://support.google.com/gemini/answer/14903178?co=GENIE.Platform%3DAndroid"
   ],
   [
-   "WhatsApp Help Center: voice message transcripts (Android)",
-   "https://faq.whatsapp.com/241617298315321/?cms_platform=android"
+   "OpenAI Help: uploading files, audio and videos to ChatGPT",
+   "https://help.openai.com/en/articles/8555545-file-uploads-faq"
   ],
   [
-   "Samsung: Voice Recorder with Galaxy AI",
-   "https://www.samsung.com/us/support/answer/ANS10000942/"
+   "Google Translate Help: Transcribe",
+   "https://support.google.com/translate/answer/9724492?hl=en"
   ],
   [
    "Pixel Phone Help: create, edit and manage transcriptions",
    "https://support.google.com/pixelphone/answer/16267698?hl=en"
   ],
   [
-   "Microsoft Support: transcribe your recordings",
-   "https://support.microsoft.com/en-us/word/transcribe-your-recordings"
+   "Samsung: Voice Recorder with Galaxy AI",
+   "https://www.samsung.com/us/support/answer/ANS10000942/"
+  ],
+  [
+   "WhatsApp Help Center: voice message transcripts (Android)",
+   "https://faq.whatsapp.com/241617298315321/?cms_platform=android"
+  ],
+  [
+   "Nieto et al., Interspeech 2026: dialect bias across Spanish and French varieties",
+   "https://www.isca-archive.org/interspeech_2026/nieto26_interspeech.pdf"
+  ],
+  [
+   "Jimenez and Kern 2026: YouTube's Spanish captions by dialect",
+   "https://arxiv.org/html/2602.24002v1"
+  ],
+  [
+   "Bonilla 2026: Whisper on rural Spanish recordings",
+   "https://aclanthology.org/2026.nlpcss-1.8.pdf"
+  ],
+  [
+   "ServiceNow 2026: benchmark on mixed-language speech",
+   "https://huggingface.co/blog/ServiceNow-AI/code-switching"
+  ],
+  [
+   "BBVA and Fundéu: milmillonario, not billonario",
+   "https://www.bbva.com/es/fundeu-bbva-recomienda-milmillonario-mejor-billonario/"
+  ],
+  [
+   "The Objective: the RAE on decimal comma or point",
+   "https://theobjective.com/sociedad/2025-09-01/coma-punto-signo-correcto-escribir-decimales/"
+  ],
+  [
+   "Applied Sciences 2024: Alexa and Whisper on Spanish accents",
+   "https://www.mdpi.com/2076-3417/14/11/4734"
   ]
- ]
+ ],
+ "minutes": 5
 }
 -->
-<p>A call with a supplier in Guadalajara, a family interview from Buenos Aires, a team meeting in Madrid: all Spanish, and they don't come out of transcription software equally well. Here's what to set, and what to check.</p>
+<p>There are two jobs here, and mixing them up causes most of the trouble. Transcribing turns Spanish speech into Spanish text. Translating turns that text into English. Do them in that order and you can check each one. Ask for English straight from the audio, and a misheard word becomes a fluent, wrong sentence with nothing to compare it to.</p>
 
-<h2>Set it up</h2>
+<h2>Spanish audio to English text, in three steps</h2>
 <ol>
-<li>Choose Spanish before processing, with a region if offered. Samsung lists Spanish for Spain, Mexico and the US; Pixel Recorder lists Spanish and Latin American Spanish on Pixel 6 and later for live transcription; Word supports several Spanish variants.</li>
-<li>Write down names and terms you expect.</li>
-<li>Note who is from where, so you know which habits to listen for.</li>
+<li><b>Get the Spanish text</b> with one of the tools below. Set the language to Spanish yourself where you can.</li>
+<li><b>Check the risky words</b> against the sound: names, numbers, dates and "no".</li>
+<li><b>Translate the text.</b> Keep the Spanish beside it. If you use an AI assistant, this request is a sensible start:</li>
 </ol>
+<blockquote class="copy">Translate this Spanish transcript into English, line by line.<br>Keep the Spanish line above each English line.<br>The speaker is from [country]. If a word is regional or has two meanings, say so in brackets.<br>Don't smooth over anything unclear. Mark it [check].</blockquote>
 
-<h2>Where Spanish transcripts go wrong</h2>
 <div class="table"><table>
-<tr><th>Feature</th><th>What you might see</th><th>Check</th></tr>
-<tr><td>Seseo (s, z and c sound alike in the Americas and parts of Spain)</td><td>casa / caza, coser / cocer</td><td>Does the word make sense here?</td></tr>
-<tr><td>Dropped or softened s (Caribbean, Andalusian and others)</td><td>Plurals lost: "lo pedido" for "los pedidos"</td><td>Singular or plural, especially for quantities</td></tr>
-<tr><td>Voseo (River Plate, much of Central America)</td><td>"vos tenés" rewritten as "vos tienes" or "tú tienes"</td><td>Keep the speaker's forms in quotes</td></tr>
-<tr><td>Question or statement</td><td>"Lo mandamos hoy" missing its ¿?</td><td>Listen to the tone: it may be a question, not a promise</td></tr>
-<tr><td>Accent marks</td><td>esta / está, como / cómo</td><td>Read the sentence aloud</td></tr>
+<tr><th>Tool</th><th>Spanish audio</th><th>Know before you start</th></tr>
+<tr><td>Word for Microsoft 365</td><td><a href="https://support.microsoft.com/en-us/word/transcribe-your-recordings">21 country versions</a>, from Argentina to Venezuela</td><td>5 hours of uploads a month; <a href="word-transcribe-audio.html">who has the button</a></td></tr>
+<tr><td>Gemini app</td><td>Upload the file and ask</td><td><a href="https://support.google.com/gemini/answer/14903178?co=GENIE.Platform%3DAndroid">10 minutes of audio</a>, or 3 hours with Google AI Pro or Ultra</td></tr>
+<tr><td>ChatGPT, paid</td><td>Upload the file and ask</td><td><a href="https://help.openai.com/en/articles/8555545-file-uploads-faq">6 minutes a recording</a> in Chat with GPT-6 at Instant</td></tr>
+<tr><td>Google Translate app</td><td><a href="https://support.google.com/translate/answer/9724492?hl=en">Transcribe</a> translates speech as it's spoken</td><td>Live speech, not files</td></tr>
+<tr><td>Pixel Recorder</td><td><a href="https://support.google.com/pixelphone/answer/16267698?hl=en">Live Spanish on Pixel 6 and later</a></td><td>Its own recordings</td></tr>
+<tr><td>Samsung Voice Recorder</td><td><a href="https://www.samsung.com/us/support/answer/ANS10000942/">Spanish for Spain, Mexico and the US</a>, with translation</td><td>Supported Galaxy models</td></tr>
+<tr><td>WhatsApp voice messages</td><td>Spanish is one of <a href="https://faq.whatsapp.com/241617298315321/?cms_platform=android">four languages on Android</a></td><td>Text in Spanish only</td></tr>
 </table></div>
 
-<h3>Formal and informal address</h3>
-<p>Whether someone says <i>usted</i>, <i>tú</i> or <i>vos</i> carries information, and it differs by country and office. A transcript must keep what was said. When you write the follow-up, mirror the register the other person used with you. If they stayed with <i>usted</i> throughout, don't open your email with "Hola, ¿cómo estás?".</p>
+<h2>How accurate is it? It depends on who is speaking</h2>
+<p>A team from Stanford and Google <a href="https://www.isca-archive.org/interspeech_2026/nieto26_interspeech.pdf">compared speech tools on Spanish podcasts</a> at Interspeech 2026, using ten hours of audio from 34 speakers in five countries. People checked every transcript and kept regional wording. These are the shares of words each tool got wrong:</p>
+<div class="table"><table>
+<tr><th>Speakers</th><th>Otter: men / women</th><th>GPT-4o Transcribe: men / women</th><th>Whisper v3: men / women</th></tr>
+<tr><td>Dominican Republic</td><td>4.9% / 8.2%</td><td>4.0% / 5.6%</td><td>2.6% / 4.0%</td></tr>
+<tr><td>Argentina</td><td>7.7% / 4.5%</td><td>7.8% / 3.2%</td><td>4.8% / 1.9%</td></tr>
+<tr><td>Mexico</td><td>10.6% / 8.2%</td><td>11.1% / 5.9%</td><td>7.5% / 4.7%</td></tr>
+<tr><td>Spain</td><td>9.3% / 8.4%</td><td>14.3% / 9.4%</td><td>6.1% / 5.3%</td></tr>
+<tr><td>Chile</td><td>17.2% / 7.7%</td><td>16.0% / 9.6%</td><td>9.1% / 5.6%</td></tr>
+</table></div>
+<p>Two cautions. These were well-recorded podcasts with one voice at a time, so a noisy kitchen will do worse. And with only a few speakers for each country, one person can move a number.</p>
+<p>Nor is there a fixed ranking of accents. A <a href="https://arxiv.org/html/2602.24002v1">2026 study of YouTube's captions</a> found Argentine Spanish the hardest, at 24%, and Puerto Rican women the easiest, at 16%. It used other recordings, mostly read sentences, and stricter scoring that counted capital letters. What the two agree on is that the speaker's country changes the result. Test a minute of your own recording before you trust an hour.</p>
+<p>Old field recordings are harder still: on archive interviews with <a href="https://aclanthology.org/2026.nlpcss-1.8.pdf">elderly rural speakers across Spain</a>, averaging 73 years old, Whisper got 31% of words wrong. Don't put that down to age alone, because it got 29% wrong for the interviewers on the same recordings. Some of the "mistakes" are spelling too: the archive writes "comprao" and "pa" where the software writes "comprado" and "para".</p>
 
-<h3>Numbers, money and names</h3>
+<h2>What the software changes without telling you</h2>
+<p>That spelling point matters more than it looks. Some tools don't mishear dialect; they correct it. The podcast study shows how Whisper did it:</p>
+<div class="table"><table>
+<tr><th>Said</th><th>Often written</th><th>Why you'd care</th></tr>
+<tr><td>"tenís" (Chile)</td><td>"tenés" or similar</td><td>Reads like another country's Spanish</td></tr>
+<tr><td>"tenés", "podés" (Argentina)</td><td>"tienes", "puedes"</td><td>The quote is no longer what they said</td></tr>
+<tr><td>"cachai", "weón" (Chile)</td><td>A wrong word, or none</td><td>Tone and meaning go missing</td></tr>
+<tr><td>"pues", as a filler</td><td>Nothing</td><td>Fine in notes, not in a verbatim quote</td></tr>
+</table></div>
+<p>For meeting notes, that tidying is harmless. For an interview, research or a dispute, put the regional forms back by ear and note that you did. Our guide to <a href="interview-transcription-format.html">interview transcript formats</a> covers how to mark such edits.</p>
+
+<h3>Spanish mixed with English</h3>
+<p>"Mándame el invoice antes del Friday" is an ordinary way to talk in a bilingual office, and awkward for software. In a <a href="https://huggingface.co/blog/ServiceNow-AI/code-switching">company benchmark using synthetic voices</a>, Whisper's turbo version, left to detect the language itself, tended to translate mixed speech into English instead of writing down what was said. So set the language to Spanish, then check every English word, name and brand.</p>
+
+<h2>Check these before you translate</h2>
 <ul>
-<li><b>Billón</b> in Spanish is a million million, not the English billion, which is <i>mil millones</i>. Check any large figure before translating.</li>
-<li>The decimal mark differs: comma in Spain and much of South America, point in Mexico and some other countries. "2,500" can be read two ways, so write the currency and context.</li>
-<li>"Sesenta" and "setenta" can be hard to tell apart on noisy audio. Replay them.</li>
-<li>Many people use two surnames. "María Fernández Ruiz" is normally Sra. Fernández, not Sra. Ruiz. Don't let a transcript split one person into two.</li>
+<li><b>Sesenta and setenta.</b> 60 and 70 differ by one consonant. Replay both.</li>
+<li><b>Billón.</b> In standard Spanish it's a million million. Spain's language advisers at Fundéu <a href="https://www.bbva.com/es/fundeu-bbva-recomienda-milmillonario-mejor-billonario/">recommend "milmillonario"</a>, not "billonario", for what Americans call a billionaire. An English "billion" is "mil millones".</li>
+<li><b>1.500 or 1,500.</b> The decimal sign varies by country, as a <a href="https://theobjective.com/sociedad/2025-09-01/coma-punto-signo-correcto-escribir-decimales/">news report of the Royal Spanish Academy's guidance</a> sets out: usually a comma in Spain, Argentina, Chile and Colombia, and a point in Mexico and Central America. Write the amount in words if money depends on it.</li>
+<li><b>Accents that change meaning.</b> "Pago" is I pay; "pagó" is he, she or you paid.</li>
+<li><b>Ahora and ahorita.</b> Depending on the country, "ahorita" can mean this second or some time later. Ask for a clock time.</li>
 </ul>
 
-<h3>Words that shift by country</h3>
-<p>A correct transcript can still be misunderstood by a reader from elsewhere. <i>Coger</i> is an everyday verb in Spain and vulgar in much of Latin America. <i>Ordenador</i> in Spain is <i>computadora</i> or <i>computador</i> across the Americas. <i>Carro</i>, <i>coche</i> and <i>auto</i> all mean car. Leave each as spoken, and don't "correct" a regional word into the one your tool or your own habit prefers. If software swaps in a standard word where a local one was said, change it back.</p>
-
-<h2>Transcribe first, translate second</h2>
-<p>Transcribing writes down the Spanish. Translating turns it into another language. Do them as separate steps and keep both. When a sentence in the English looks odd, you can check whether the Spanish was misheard or mistranslated. Words like <i>ahorita</i> (which in Mexico can mean anything from right now to eventually) need a human who knows the speaker.</p>
-
-<h2>Verbatim or tidy?</h2>
-<p>For interviews and anything you may quote, keep contractions and spoken forms such as <i>pa'</i> for <i>para</i> and <i>na'</i> for <i>nada</i>, and keep the speaker's grammar. For meeting notes, write standard spelling and drop the fillers. Say which you did at the top of the document. Never "fix" voseo or a regional verb form inside quotation marks, and never translate a quote and present it as the person's own words without saying it is a translation.</p>
-
 <!--CTA-->
-<h2>Doing it on your phone</h2>
-<p>VoiceVault, our Android app (10 and newer), transcribes Spanish speech on the phone, from a recording or an imported M4A, MP3, WAV, FLAC or Opus file. Its recap is written in Spanish too, so the documenting job is done in the language of the meeting: decisions, next steps and dates, each line playable. It does not translate, and it does not label speakers. Recording and transcribing are free, with recaps for your first three meetings.</p>
+<h2>For Spanish meetings on an Android phone</h2>
+<p>VoiceVault, our app, is for meetings you'd rather take part in than write down. It records on an Android 10 or newer phone and writes the transcript there, in Spanish. The recap of decisions, next steps and dates comes in Spanish too, and so does the draft follow-up you edit and send. Tap a line to hear whether it was "sesenta" or "setenta". Recording and transcribing are free, with recaps for your first three meetings. It does not translate, so for English text you'd share the Spanish and use a translator.</p>
 
-<h2>Worked example</h2>
-<p>A made-up line from a supplier call, as first transcribed:</p>
-<blockquote class="copy">Le mandamos lo pedido el jueves, son sesenta caja.</blockquote>
-<p>Replay shows two problems. The speaker drops final s sounds, and the number was "setenta". The corrected line:</p>
-<blockquote class="copy">Le mandamos los pedidos el jueves, son setenta cajas.</blockquote>
-<p>And the translation, done afterwards: "We'll send you the orders on Thursday, it's seventy boxes." Then confirm in writing:</p>
-<blockquote class="copy">Estimado señor Ortega:<br>Para confirmar: el jueves envían los pedidos, un total de 70 (setenta) cajas. ¿Es correcto?<br>Un saludo,<br>[Su nombre]</blockquote>
-<p>Writing the number in figures and words, and asking, settles it in one reply.</p>
-<p>Voice notes are a common source of Spanish audio; <a href="whatsapp-voice-message-to-text.html">WhatsApp can transcribe those itself</a>. For quoting interviewees, pick a style from <a href="interview-transcription-format.html">our transcript format guide</a>.</p>
-<h2>A ten minute check for one hour of audio</h2>
+<h2>Worked example: an order by phone message</h2>
+<p>Made-up case. Ortega, a supplier, leaves a message. The software writes:</p>
+<blockquote class="copy">sí mira al final son setenta cajas no sesenta y el pago lo hacemos el martes trece si te parece</blockquote>
 <ol>
-<li>Search digits and number words and replay each one.</li>
-<li>Search "no", "nunca" and "tampoco" around any commitment.</li>
-<li>Fix names against the invite list, keeping both surnames where given.</li>
-<li>Re-add question marks where the speaker was asking.</li>
-<li>Mark unclear passages as [inaudible] with the time, rather than guessing.</li>
+<li>Replay "setenta cajas no sesenta". It's 70, correcting an earlier 60.</li>
+<li>Check the calendar. If the 13th isn't a Tuesday, ask which one Ortega meant.</li>
+<li>Add punctuation, because it carries the meaning: "Son setenta cajas, no sesenta."</li>
+<li>Translate: "In the end it's 70 boxes, not 60, and we'll make the payment on Tuesday the 13th, if that suits you."</li>
+<li>Reply in Spanish with the figures: "Confirmo: 70 cajas, pago el martes 13. ¿Correcto?"</li>
 </ol>
-<p>Before recording anyone, tell them in the language they're comfortable with: "¿Les parece bien si grabo para tomar notas?" Wait for the answer, and stop if someone objects.</p>
-<p>If the transcript will be shared, note which Spanish was spoken and who checked it. A colleague from the same country as the speaker will catch in minutes what another reader, however fluent, may pass over: a local place name, a nickname, or a polite phrase that actually meant no.</p>
+<p>The last step beats any amount of proofreading. The person who said it checks it for you. If you're recording a conversation yourself, ask everyone first, in the language they're most comfortable in.</p>
+<p>Working in French as well? See <a href="transcribe-french-audio.html">transcribing French audio</a>.</p>

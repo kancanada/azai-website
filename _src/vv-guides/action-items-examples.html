@@ -4,39 +4,63 @@
  "updated": "2026-12-28",
  "title": "Action Items Examples: 40 Weak to Strong | VoiceVault",
  "h1": "Action items examples, weak to strong",
- "description": "40 action items rewritten from vague to clear, grouped by department: operations, sales, marketing, finance, HR, IT, product and projects.",
- "minutes": 4,
- "answer": "A strong action item says what will exist when it's done. \"Look at supplier prices\" becomes \"Compare three packaging quotes on one sheet\", with one named owner and a date. Below are 40 rewrites by department. Borrow the verb and the finish line, then add your own person and day.",
+ "description": "40 vague action items rewritten so you can tell when they're done, by department, plus sprint retrospective examples and the test behind them.",
+ "minutes": 7,
+ "answer": "A strong action item says what will exist when it's done. \"Look at supplier prices\" becomes \"Priya compares three packaging quotes on one sheet by January 19\". Below are 40 rewrites by department, plus stronger versions of common retrospective actions. Borrow the verb and the finish line, then add your own person and day.",
  "disclose": "We make VoiceVault, a meeting recorder for Android. The examples work in any list or tool.",
+ "note": "Sources were opened and checked on 28 December 2026. The hospital study was read as an abstract. The 40 rewrites and the retrospective table are our own examples; nobody has tested them.",
  "related": [
   "meeting-action-items",
   "action-items-template",
   "assign-tasks-in-a-meeting",
   "action-item-tracker",
-  "project-meeting-minutes"
+  "retrospective-meeting-template"
  ],
  "faq": [
   [
-   "What is a good example of an action item?",
-   "\"Sam sends Hillcrest the proposal with two price options by January 21.\" One person, a clear result and a date."
+   "What is a good example of an action item for work?",
+   "\"Dana books the first-aid refresher for three named staff by February 8.\" It has one person, a result you can check and a date."
   ],
   [
-   "What verbs work best for action items?",
-   "Verbs with a visible end: send, book, list, publish, confirm, decide, compare. Be wary of look into, work on, support and follow up unless you add what comes out."
+   "What should an action items list include?",
+   "At least the action, one owner and a due date. Add a status once the list lasts longer than a week. A timeline is only worth drawing when one item can't start until another ends."
   ],
   [
-   "What if the task can't be finished by the next meeting?",
-   "Write the first finished piece as the action, such as a list, draft or baseline, with its own date."
+   "Which verbs work best?",
+   "Ones with a visible end: send, book, list, publish, confirm, decide, compare. \"Look into\", \"support\" and \"work on\" need a result added, such as \"and send two options\"."
   ],
   [
-   "Can a decision be an action item?",
-   "Making one can: \"Ines decides the venue by Friday.\" The outcome itself goes in your decision record."
+   "Can making a decision be an action item?",
+   "Yes. \"Ines decides the venue by Friday\" works. Once it's made, the outcome belongs in your decision record, not on the list."
   ]
  ],
- "sources": []
+ "sources": [
+  [
+   "Lunney, Lueder and Beyer (2017): Postmortem Action Items, ;login:",
+   "https://sre.google/static/pdf/login_spring17_09_lunney.pdf"
+  ],
+  [
+   "Google: Site Reliability Workbook, postmortem culture",
+   "https://sre.google/workbook/postmortem-culture/"
+  ],
+  [
+   "Locke and Latham (2002): 35-year review of goal-setting research",
+   "https://med.stanford.edu/content/dam/sm/s-spire/documents/PD.locke-and-latham-retrospective_Paper.pdf"
+  ],
+  [
+   "Hibbert et al. (2018): Are root cause analyses recommendations effective and sustainable?",
+   "https://pubmed.ncbi.nlm.nih.gov/29346587/"
+  ],
+  [
+   "Institute for Healthcare Improvement: Action Hierarchy (Minnesota Department of Health copy)",
+   "https://www.health.state.mn.us/facilities/patientsafety/adverseevents/toolkit/docs/safetytoolkit_actionhierarchy.pdf"
+  ]
+ ]
 }-->
-<p>You have a list that says things like "marketing stuff" and "follow up", and you know it won't get done. Here are 40 rewrites. Each "stronger" line should also carry one owner's name, which we've left for you to add.</p>
-<p>To use one: find the closest match, keep the verb, swap in your own thing. The dates are invented.</p>
+<p>Last week's list says "marketing stuff" and "follow up", and nobody can say whether either is done. Here are 40 lines like that, rewritten so you can tell. Find the closest match, keep the verb and swap in your own details.</p>
+<p>A complete action item also needs one person. These three show the full shape:</p>
+<blockquote class="copy">Sam sends Hillcrest the proposal with two price options by January 21.<br>Priya compares three packaging quotes on one sheet by January 19.<br>Tom restores one file from backup and records whether it worked, by Wednesday.</blockquote>
+<p>The tables leave the owner out so you can add yours. All names, companies and dates are invented.</p>
 <h2>Operations</h2>
 <div class="table"><table>
 <tr><th>#</th><th>Weak</th><th>Stronger</th><th>Due</th></tr>
@@ -73,6 +97,14 @@
 <tr><td>19</td><td>Get the audit ready</td><td>Upload December bank statements to the audit folder</td><td>Jan 18</td></tr>
 <tr><td>20</td><td>Review subscriptions</td><td>List software renewals due this quarter and mark keep or cancel</td><td>Feb 1</td></tr>
 </table></div>
+<h2>The test we used</h2>
+<p>Three Google staff wrote up <a href="https://sre.google/static/pdf/login_spring17_09_lunney.pdf">what they learned from thousands of outage reviews</a>. They say wording can decide whether an action gets finished, and ask three things of it. It should be actionable: a verb and a useful result. It should be specific, with a narrow scope. And it should be bounded, so you can tell when it's over. That's experience from one company, not an experiment, but it travels well.</p>
+<p>In practice, look for these:</p>
+<ul>
+<li><b>A thing you could point at.</b> A sheet, a sent email, a date in writing.</li>
+<li><b>A size.</b> "Five calls", "three quotes", "every ticket older than two weeks".</li>
+<li><b>No "improve" or "make better" on their own.</b> Google's reliability handbook calls such words <a href="https://sre.google/workbook/postmortem-culture/">vague and open to interpretation</a>, because it's hard to measure when they've been met.</li>
+</ul>
 <h2>HR and people</h2>
 <div class="table"><table>
 <tr><th>#</th><th>Weak</th><th>Stronger</th><th>Due</th></tr>
@@ -82,9 +114,6 @@
 <tr><td>24</td><td>Feedback survey</td><td>Share the survey results and two changes with the team</td><td>Feb 4</td></tr>
 <tr><td>25</td><td>Handbook</td><td>Mark which leave policy sections are out of date</td><td>Friday</td></tr>
 </table></div>
-<h2>When a weak item is all you have</h2>
-<p>If you find "website" on last week's list, don't guess what was meant. Ask the owner one question: what will I be able to see when it's finished? Write down their answer.</p>
-<!--CTA-->
 <h2>IT</h2>
 <div class="table"><table>
 <tr><th>#</th><th>Weak</th><th>Stronger</th><th>Due</th></tr>
@@ -112,14 +141,31 @@
 <tr><td>39</td><td>Snags</td><td>Photograph and number the defects in units 1 to 4</td><td>Jan 25</td></tr>
 <tr><td>40</td><td>Client update</td><td>Send the owner one page on progress, cost and risks</td><td>Jan 29</td></tr>
 </table></div>
-
-<h2>The three moves behind the rewrites</h2>
-<ol>
-<li><b>Name the output.</b> A sheet, an email, a date in writing, a list. If you can't picture it, you can't finish it.</li>
-<li><b>Add a size.</b> "Five calls", "three quotes", "every ticket older than two weeks".</li>
-<li><b>Shrink big work to a first step.</b> "Improve performance" became "record a baseline", which can be done by a date.</li>
-</ol>
-<p>The reasoning behind owners and dates is in <a href="meeting-action-items.html">how to write action items people actually do</a>. To put these in a table, take the <a href="action-items-template.html">template</a>; to get an owner to say yes out loud, see <a href="assign-tasks-in-a-meeting.html">how to assign actions in a meeting</a>.</p>
-<p>Don't rewrite someone's task without telling them. A tighter line can quietly grow the job, so check that the owner agrees with the new wording and the date.</p>
-<h2>Catching the real wording</h2>
-<p>The strong version is often said in the room, then flattened in the notes. If everyone agrees to be recorded, VoiceVault keeps the meeting on your Android phone, so you can search for the word "quote" or "Friday" and hear how the task was really put. It also writes up next steps with dates as a first draft, which you can sharpen using the patterns above. It doesn't join online meetings or name speakers.</p>
+<h2>When a precise target is the wrong move</h2>
+<p>There's strong research behind being specific. Edwin Locke and Gary Latham, reviewing 35 years of goal-setting studies, report that <a href="https://med.stanford.edu/content/dam/sm/s-spire/documents/PD.locke-and-latham-retrospective_Paper.pdf">specific, difficult goals beat telling people to do their best</a>, with effect sizes from 0.42 to 0.80. "Do your best" leaves everyone to set their own bar.</p>
+<p>The same paper also has a warning. When a task is complex and new to the person, a tough performance target can backfire, and a goal about learning something works better. So for work nobody understands yet, don't write "cut load time by 40%". Write "measure load time on the search page and record a baseline", which is example 33. Then set the target.</p>
+<!--CTA-->
+<h2>Sprint retrospective and "fix it" actions</h2>
+<p>Retrospectives and incident reviews have a trap of their own. An action can be worded perfectly and still be too weak to change anything.</p>
+<p>Hospitals have measured this. Researchers read <a href="https://pubmed.ncbi.nlm.nih.gov/29346587/">227 serious-incident investigations from 36 public health services in Victoria, Australia</a>, with 1,137 recommendations between them. Only 8% were rated strong, and 48% were weak. Reviewing policy and training staff were among the most common. The ratings judge how likely an action is to work, not what happened next.</p>
+<p>The scale comes from patient safety. <a href="https://www.health.state.mn.us/facilities/patientsafety/adverseevents/toolkit/docs/safetytoolkit_actionhierarchy.pdf">Stronger actions change the equipment or the process</a> so people don't have to remember. Checklists and software sit in the middle. Training, new policies and warnings are at the weak end. They're often needed, but seldom enough alone. Our versions for a team:</p>
+<div class="table"><table>
+<tr><th>Said in the retro</th><th>Clear but weak</th><th>Clear and stronger</th></tr>
+<tr><td>Test better</td><td>Remind everyone to run tests before merging</td><td>Block merging until the tests pass</td></tr>
+<tr><td>Stop missing handovers</td><td>Email the team the handover policy</td><td>Add a required handover field to the ticket form</td></tr>
+<tr><td>Quotes went out wrong</td><td>Ask sales to double-check prices</td><td>Pull prices into the quote from one locked sheet</td></tr>
+<tr><td>Too many interruptions</td><td>Agree to respect focus time</td><td>Move support questions to one rota with a named person each day</td></tr>
+</table></div>
+<p>If you can only manage the weak version this sprint, do it, and write the stronger one down with an owner too. There's more on running the session in our <a href="retrospective-meeting-template.html">retrospective template</a>.</p>
+<h2>Action item, task, action plan: which is it?</h2>
+<ul>
+<li><b>Task:</b> any piece of work, wherever it came from.</li>
+<li><b>Action item:</b> a task agreed in a meeting, with an owner and a date.</li>
+<li><b>Action plan:</b> several action items in order, leading to one goal. "Open the second shop by May" is a plan. "Lena books the electrician for March 3" is an item in it.</li>
+</ul>
+<p>Those are the everyday meanings, not a formal standard. Other names for action items include next steps, actions, to-dos, and follow-ups.</p>
+<h2>Fixing a weak line after the meeting</h2>
+<p>Don't guess what "website" meant. Ask the owner: "What will I be able to see when it's finished?" Write down the answer, and check that the new wording hasn't made the job bigger than they agreed to.</p>
+<p>To avoid the problem next time, use <a href="assign-tasks-in-a-meeting.html">phrases that get an owner and a date in the room</a>. To put these in a table, take the <a href="action-items-template.html">action items template</a>.</p>
+<h2>Hear how it was really put</h2>
+<p>The strong version is often said aloud and then flattened in the notes. If everyone agrees to be recorded, VoiceVault keeps an in-person meeting on your Android phone. Search for "quote" or "Friday", tap the line, and hear the task as it was given. It also drafts the next steps with their dates, so you start from something and sharpen it. It won't know who was speaking, so you add the owner. It doesn't join video calls.</p>

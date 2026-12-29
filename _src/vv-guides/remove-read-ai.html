@@ -2,91 +2,102 @@
 "order": 100,
 "topic": "Comparing apps",
 "updated": "2026-12-28",
-"title": "Remove Read AI From Teams, Zoom, Meet | VoiceVault",
+"title": "How to Remove Read AI: Teams, Zoom, Meet | VoiceVault",
 "h1": "How to remove Read AI from Teams, Zoom, Meet and Outlook",
-"description": "Get Read AI out of a live meeting, stop it auto-joining, disconnect your calendar, remove the Teams app and Outlook add-in, and delete the account.",
-"minutes": 4,
-"answer": "In a live meeting, click Read's opt-out link in the chat or, if there isn't one, type \"Opt out\". The host can also remove Read from the participant list. To stop it returning, turn off auto-join in Read under Account Settings, disconnect your calendar, then remove its app and access in Teams, Zoom, Outlook or Google. Deleting the account also deletes your reports.",
-"disclose": "We make VoiceVault, an Android meeting recorder mentioned once at the end. We aren't connected with Read AI. These steps come from Read's and the platforms' published help; we haven't tested Read hands-on.",
-"note": "Menu names were checked on 28 December 2026 in Read's, Microsoft's, Google's and Zoom's help pages. Menus move, and work accounts may hide some options.",
-"related": ["stop-otter-joining-meetings", "read-ai-overview", "read-ai-vs-ticnote", "read-ai-vs-trint", "record-meeting-us-consent-laws"],
-"faq": [
- ["Why is Read still joining after I deleted my account?", "Read's help says there are two likely causes: a second Read account set to auto-join, or someone else inviting it. Search your inbox for mail from support@e.read.ai or use the Account Lookup tool in Read's help center to find another account."],
- ["Can Read delete another person's account if it keeps joining my meetings?", "Read says it can't disclose user information or delete accounts at a third party's request. Ask whoever invited it, or have your administrator block the app."],
- ["Will removing Read delete the notes it already made?", "Not by itself. Typing Opt out deletes that meeting's recorded data. Removing Read or typing Read stop leaves a report covering the time it was there."],
- ["Is Read AI malware?", "No. It's a commercial meeting service. It usually appears because someone, possibly you, signed up and connected a calendar."]
-],
-"sources": [
- ["Read help: how to turn off Read AI", "https://support.read.ai/hc/en-us/articles/41296196476051-How-to-Turn-Off-Read-AI"],
- ["Read help: admitting and removing Read", "https://support.read.ai/hc/en-us/articles/47039983705235-Admitting-and-Removing-Read-from-a-Meeting"],
- ["Read help: your options for auto-join", "https://support.read.ai/hc/en-us/articles/15107064280851-I-don-t-want-Read-to-join-all-my-meetings-what-are-my-options"],
- ["Read help: why Read still joins", "https://support.read.ai/hc/en-us/articles/25485837396115-Why-is-Read-still-joining-my-meetings-after-I-told-it-to-stop-or-if-I-deleted-my-account"],
- ["Read help: deactivate your account", "https://support.read.ai/hc/en-us/articles/27135769469971-How-do-I-deactivate-my-Read-account"],
- ["Microsoft: remove an app in Teams", "https://support.microsoft.com/en-us/teams/apps-service/remove-an-app-in-microsoft-teams"],
- ["Microsoft: use add-ins in Outlook", "https://support.microsoft.com/en-us/outlook/getstarted/use-add-ins-in-outlook"],
- ["Microsoft Learn: manage apps in Teams admin center", "https://learn.microsoft.com/en-us/microsoftteams/manage-apps"],
- ["Zoom: adding and removing Marketplace apps", "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0062865"],
- ["Google: third-party access to your account", "https://support.google.com/accounts/answer/3466521"],
- ["Google Meet: add or remove people", "https://support.google.com/meet/answer/9303164"]
-]
+"description": "Get Read AI out of a live meeting, stop it returning, and block it for a whole organization. Includes the Google Meet case where chat commands fail.",
+"answer": "In the meeting, click Read's opt-out link in the chat, or type \"Opt out\" if there's no link. Read leaves and deletes what it captured. To stop it returning, whoever's account brought it must turn off auto-join and disconnect their calendar. Microsoft 365 admins can block detected bots in Teams. Read's built-in Google Meet recording ignores chat commands and has its own steps below.",
+"disclose": "We make VoiceVault, an Android meeting recorder mentioned once near the end. We aren't connected with Read AI and haven't tested it hands-on. The steps come from Read's, Microsoft's and Google's published help, plus university IT pages.",
+"note": "Every step was checked on 28 December 2026 against the pages listed. Menus move, and work accounts may hide some options.",
+"related": ["stop-otter-joining-meetings", "read-ai-overview", "read-ai-vs-trint", "record-meeting-us-consent-laws", "how-to-ask-permission-to-record"],
+"faq": [["Can I ask Read to delete a report I don't own?", "Yes, you can ask. Read's security page says you can request deletion of a report through its Account and Privacy Center, even if someone else owns it. The same page says the data belongs to the account holder, so ask them too."], ["Can Read delete someone else's account for me?", "No. Read says it can't delete an account because a third party asked. Speak to the person, or to the IT team that manages their work account."], ["Does Read join Teams chat calls or Webex?", "Read's help lists both as unsupported. If you see a note taker there, it's a different product, or someone is recording on their own device."], ["Is Read AI a virus?", "No. It's a commercial meeting service. It can feel like one because the University of Washington told staff it had surprised people by appearing in meetings and could share summaries automatically, and blocked its link to the university's Zoom and Teams."]],
+"sources": [["Read help: how to turn off Read AI", "https://support.read.ai/hc/en-us/articles/41296196476051-How-to-Turn-Off-Read-AI"], ["Read help: admitting and removing Read (updated 1 Dec 2026)", "https://support.read.ai/hc/en-us/articles/47039983705235-Admitting-and-Removing-Read-from-a-Meeting"], ["Read help: how to stop or opt out", "https://support.read.ai/hc/en-us/articles/52118782802579-How-to-Stop-or-Opt-Out-of-a-Read-AI-Recording"], ["Read help: how Read works with Zoom (updated 17 Dec 2026)", "https://support.read.ai/hc/en-us/articles/48409575283347-How-Read-Works-with-Zoom-Meetings"], ["Read help: advance notice and opt-out", "https://support.read.ai/hc/en-us/articles/55230546830995-Advance-Notice-and-Opt-Out-of-Meeting-Recording"], ["Read help: auto-join options", "https://support.read.ai/hc/en-us/articles/15107064280851-I-don-t-want-Read-to-join-all-my-meetings-what-are-my-options"], ["Read help: why Read still joins", "https://support.read.ai/hc/en-us/articles/25485837396115-Why-is-Read-still-joining-my-meetings-after-I-told-it-to-stop-or-if-I-deleted-my-account"], ["Read help: who invited Read", "https://support.read.ai/hc/en-us/articles/23541568219027-How-do-I-see-who-invited-or-added-Read-to-my-meetings"], ["Read help: deactivate your account", "https://support.read.ai/hc/en-us/articles/27135769469971-How-do-I-deactivate-my-Read-account"], ["Read help: delete your account", "https://support.read.ai/hc/en-us/articles/12616698040339-How-do-I-delete-my-account"], ["Read help: security questions", "https://support.read.ai/hc/en-us/articles/25702259763091-Security-Privacy-Overview"], ["Read help: sign-in blocked by your organization", "https://support.read.ai/hc/en-us/articles/57202167036435-Why-is-Read-blocked-when-I-sign-in"], ["Read help: what Read can and can't join", "https://support.read.ai/hc/en-us/articles/23181372301587-What-meeting-platforms-does-Read-support"], ["Microsoft Learn: manage external bots in Teams meetings", "https://learn.microsoft.com/en-us/microsoftteams/manage-external-bots"], ["Microsoft Learn: manage apps in the Teams admin center", "https://learn.microsoft.com/en-us/microsoftteams/manage-apps"], ["Microsoft Learn: disable user sign-in for an application", "https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/disable-user-sign-in-portal"], ["Microsoft Q&A: can't get rid of the Read AI add-on", "https://learn.microsoft.com/en-us/answers/questions/4413868/cannot-get-rid-of-read-ai-addon-in-teams"], ["Microsoft: remove an app in Teams", "https://support.microsoft.com/en-us/teams/apps-service/remove-an-app-in-microsoft-teams"], ["Microsoft: use add-ins in Outlook", "https://support.microsoft.com/en-us/outlook/getstarted/use-add-ins-in-outlook"], ["Google Meet: add or remove people", "https://support.google.com/meet/answer/9303164"], ["Google: manage third-party access to your account", "https://support.google.com/accounts/answer/13533235"], ["Google Workspace: external apps recording Meet", "https://knowledge.workspace.google.com/admin/support/troubleshooting/external-apps-are-recording-meet-meetings"], ["University of Pittsburgh: remove Read AI", "https://services.pitt.edu/TDClient/33/Portal/KB/ArticleDet?ID=1861"], ["University of Washington: Read AI deactivation", "https://it.uw.edu/guides/security-authentication/read-ai-deactivation/"], ["UW-Madison: Read AI and unexpected accounts", "https://kb.wisc.edu/138719"]],
+"minutes": 7
 }-->
-<p>A participant called Read, or "Read meeting notes", has turned up and nobody remembers asking for it. Or it's yours, and it now follows you into every call. Deal with the meeting you're in first, then close the door it came through.</p>
+<p>Two questions decide which steps will work. Is Read in the call as a participant, or recording some other way? And whose account brought it? Removing Read from one meeting never changes the account that sent it, which is why it turns up again next week.</p>
 
-<h2>Right now, in the meeting</h2>
-<p><b>Anyone can do this</b>, host or not. First look in the meeting chat. If Read has posted an opt-out link, click it; Read says the typed commands don't work in that case. If there's no link, type one of these:</p>
+<h2>Match your situation to the fix</h2>
+<div class="table"><table>
+<tr><th>What you see</th><th>What works</th><th>Who can do it</th></tr>
+<tr><td>"Read" in the participant list</td><td>Opt-out link, or "Opt out" in the chat</td><td>Anyone in the meeting</td></tr>
+<tr><td>Read waiting in the lobby</td><td>Deny it</td><td>Whoever admits people</td></tr>
+<tr><td>Read recording inside Google Meet, with no Read participant</td><td>Stop it in the Meet add-on panel</td><td>Anyone in the meeting</td></tr>
+<tr><td>Someone using Read's desktop or phone app</td><td>Ask them to stop</td><td>That person</td></tr>
+<tr><td>Read joins every meeting on your calendar</td><td>Auto-join off, calendar disconnected</td><td>The account owner</td></tr>
+<tr><td>Read keeps appearing across the company</td><td>Block detected bots, block the app, disable sign-in</td><td>IT administrator</td></tr>
+</table></div>
+
+<h2>Get Read out of the meeting you're in</h2>
+<p>Look in the chat first. If Read has posted an opt-out link, use it, because <a href="https://support.read.ai/hc/en-us/articles/47039983705235-Admitting-and-Removing-Read-from-a-Meeting">Read says the typed command doesn't work when a link is there</a>. If there's no link, type one of these:</p>
 <blockquote class="copy">Opt out</blockquote>
-<p>Read says it leaves and deletes all the data it recorded, with no report.</p>
+<p>Read leaves, deletes everything from that meeting and makes no report.</p>
 <blockquote class="copy">Read stop</blockquote>
-<p>Read leaves but creates a report of everything up to that point.</p>
-<p><b>If you're the host</b>, you can also remove it like any participant:</p>
+<p>Read leaves but keeps a report of the meeting so far. Pick the first if nobody agreed to be recorded. Any participant can use either one, host or not, even if you joined late and missed Read's message.</p>
+
+<p>Hosts can also remove it by hand:</p>
 <ul>
-<li><b>Teams:</b> open People, find Read, open the three-dot menu, choose Remove from meeting. If it's still in the lobby, choose Deny.</li>
-<li><b>Zoom:</b> open Participants, select More beside Read, choose Remove and confirm.</li>
-<li><b>Google Meet:</b> open People, choose More actions beside Read, then Remove from the call.</li>
+<li><b>Teams:</b> People, the three dots beside Read, then Remove from meeting. In the lobby, choose Deny. If nobody admits it within 10 minutes of the start, it gives up.</li>
+<li><b>Zoom:</b> Participants, More beside Read, Remove, then Remove again to confirm.</li>
+<li><b>Google Meet:</b> People, the three dots beside Read, Remove from the call. Google also gives you <a href="https://support.google.com/meet/answer/9303164">an option to block the person as you remove them</a>, which stops them rejoining that call. If host management is on, only a host or co-host can do this.</li>
 </ul>
 
-<h2>Stop it coming back (if it's your Read account)</h2>
+<h3>The Google Meet recording that ignores "Opt out"</h3>
+<p>Read can also record from inside Google Meet as an add-on. In that mode <a href="https://support.read.ai/hc/en-us/articles/47039983705235-Admitting-and-Removing-Read-from-a-Meeting">it isn't a participant, so chat commands do nothing</a>. Any participant can stop it from the add-on panel:</p>
 <ol>
-<li>Sign in to Read and open <b>Account Settings</b>, then <b>Meeting Recording</b>, then <b>Auto-Join Preferences</b>. Turn off auto-joining calendar events.</li>
-<li>For a single meeting, switch off the "Add Read?" toggle in the Read calendar, at least 15 minutes before it starts.</li>
-<li>Open <b>Account Settings</b>, then <b>Integrations</b>, then <b>Calendar &amp; Meetings</b>. Disconnect each calendar. If a Smart Scheduler link uses one, turn the link off first.</li>
-<li>On the same Integrations page, select Disconnect next to Microsoft Teams or any other platform listed.</li>
-<li>If you're leaving for good, use <b>Delete my account</b> at the bottom of Account Settings. Export anything you need first, because your reports go too.</li>
+<li>Select Meeting tools (the grid icon, bottom right), then Add-ons, then Read AI.</li>
+<li>Select the Read logo at the bottom left, then Stop recording.</li>
+<li>Choose Delete recording to discard everything, or Generate report to stop and keep what it has.</li>
 </ol>
+<p>If Meet shows you a pop-up asking to confirm everyone agreed, close it without confirming. When nobody approves within five minutes, Read asks to join as an ordinary participant instead, so watch for it and deny that too.</p>
 
-<h2>Remove the app and its access</h2>
-<p>Turning things off inside Read is the main fix. These steps remove what's left on the other side.</p>
+<h3>No bot anywhere, but someone is using Read</h3>
+<p>Read's desktop and mobile apps <a href="https://support.read.ai/hc/en-us/articles/52118782802579-How-to-Stop-or-Opt-Out-of-a-Read-AI-Recording">record on the user's own device</a>. There's no participant to remove, and neither the link nor the chat commands apply. No meeting setting will show you this. Ask the group directly: "Is anyone recording or running a note taker?"</p>
 
-<h3>Microsoft Teams</h3>
-<p>Select <b>Apps</b>, then <b>Manage your apps</b>, find Read, and remove it from each place listed. Removing it in one chat or team doesn't remove it elsewhere. If Read sits in the left rail, you can right-click it and choose Uninstall. An info icon where Remove should be means you don't have permission.</p>
+<h2>Turn it off for good if the account is yours</h2>
+<ol>
+<li>In Read, open Account Settings, then Meeting Recording. Turn off <a href="https://support.read.ai/hc/en-us/articles/15107064280851-I-don-t-want-Read-to-join-all-my-meetings-what-are-my-options">Auto-Join Calendar Events</a> and Auto-Join Unscheduled Meetings.</li>
+<li>Open the Integrations page, then Calendar &amp; Meetings. Pick the calendar, choose <a href="https://support.read.ai/hc/en-us/articles/27135769469971-How-do-I-deactivate-my-Read-account">Disconnect</a>, then confirm. Read says this takes effect immediately.</li>
+<li>On the same page, disconnect Zoom. You can also remove Read in the Zoom App Marketplace under Manage, then Installed Apps.</li>
+<li>Repeat for every calendar listed. A personal calendar with work invites copied into it is enough to bring Read back (our inference from how auto-join works).</li>
+</ol>
+<p>To skip a single meeting instead, switch off "Add Read?" on your Read calendar at least 15 minutes before it starts. For a series, choose this meeting only or all future ones.</p>
 
-<h3>Outlook</h3>
-<ul>
-<li><b>New Outlook:</b> open More apps, then Add apps, then Manage your apps, find Read and choose More options, Remove.</li>
-<li><b>Outlook on the web:</b> right-click the add-in and choose Remove.</li>
-<li><b>Classic Outlook:</b> File, then Manage Add-ins, and untick it. That disables it.</li>
-</ul>
+<h3>Delete the account and cancel a paid plan</h3>
+<p>Cancel any paid plan first. Then go to Account Settings, Advanced, <a href="https://support.read.ai/hc/en-us/articles/12616698040339-How-do-I-delete-my-account">Delete Account</a>, choose Delete my account, give a reason and confirm. Your reports go with it, unless they belong to a Workspace. Workspace owners can't delete while they own one, and an admin may have switched deletion off. Export what you need before you start. Read's privacy page still describes the button as being at the bottom of Account Settings, so look there if you don't see Advanced.</p>
 
-<h3>Zoom</h3>
-<p>In the Zoom App Marketplace, go to your added apps, open the menu beside Read and choose Remove.</p>
+<h2>Why it's still joining</h2>
+<p>Read's help gives <a href="https://support.read.ai/hc/en-us/articles/25485837396115-Why-is-Read-still-joining-my-meetings-after-I-told-it-to-stop-or-if-I-deleted-my-account">two explanations</a>: another person on the invite uses Read, or you have a second Read account. To check the second, search every mailbox you use for messages from support@e.read.ai and look at the "To" address. Then sign in with that address and repeat the steps above.</p>
+<p>That second account may be one you never meant to make. The University of Wisconsin-Madison says opening a colleague's Read report link <a href="https://kb.wisc.edu/138719">can create an account without you realizing</a>, and that Read then joins your meetings by default. That's one university's observation, not a statement from Read. It's still a good reason to be careful with "view report" links.</p>
+<p>To find who brought it, check Read's chat message, the recap email or the advance notice, <a href="https://support.read.ai/hc/en-us/articles/23541568219027-How-do-I-see-who-invited-or-added-Read-to-my-meetings">which can show who added it</a>.</p>
 
-<h3>Google account</h3>
-<p>Open your Google Account's page for third-party apps and services, pick Read and remove access. Google notes the company may still hold data it already received, so ask Read to delete it if that matters.</p>
+<h3>Zoom changed the rules in your favor</h3>
+<p>Read says Zoom now requires every bot to be tied to a signed-in Zoom user. <a href="https://support.read.ai/hc/en-us/articles/48409575283347-How-Read-Works-with-Zoom-Meetings">Read can join only if the person who sent it has connected Zoom and is in the meeting</a>, and it leaves when they leave. So on Zoom, a Read bot belongs to somebody in the room. Ask who. The change doesn't affect Teams or Google Meet.</p>
 
-<h2>If you're the administrator</h2>
-<p>In the Teams admin center, open Manage apps, find Read and block it. Microsoft community answers report that blocking may not clear copies people already installed, so check app permission policies too. In Microsoft Entra, review the Read enterprise application and its granted permissions. In Zoom, an admin can disable or remove apps for the whole account. Then tell staff why, and what they may use instead.</p>
-<h2>If you can't sign in to the Read account</h2>
-<p>Read's help says you can spot an account by searching your mail for messages from support@e.read.ai, including other addresses you use: an old work email, a personal one or a shared mailbox. Use the password reset on that address to get in, then follow the steps above. If it belongs to a former employee, ask your IT team, who can act on the company mailbox and block the app.</p>
-<p>If sign-in itself is refused with a message such as "Need admin approval", that block was set by your organisation, and only your IT team can change it.</p>
+<h2>Remove the Teams app and Outlook add-in</h2>
+<p><b>Teams.</b> Go to Apps, then Manage your apps. Expand Read and <a href="https://support.microsoft.com/en-us/teams/apps-service/remove-an-app-in-microsoft-teams">remove it from each chat, team or meeting listed</a>. Removing it from one place leaves the others.</p>
+<p><b>New Outlook.</b> Select More apps, then Add apps, then <a href="https://support.microsoft.com/en-us/outlook/getstarted/use-add-ins-in-outlook">Manage your apps</a>. Find Read and choose More options, then Remove.</p>
+<p><b>Older Outlook on the web.</b> The same Microsoft page gives Settings, then Manage add-ins, with an on/off toggle. In classic desktop Outlook the menus vary by version, so ask IT if you can't find the add-in.</p>
+<p><b>Microsoft permissions.</b> The University of Pittsburgh's instructions go one step further: in your Microsoft My Apps dashboard, find "Read Meeting Navigator", open the three dots, choose Manage your application, <a href="https://services.pitt.edu/TDClient/33/Portal/KB/ArticleDet?ID=1861">Revoke Consent</a>, then Remove.</p>
+<p><b>Google permissions.</b> Open your <a href="https://support.google.com/accounts/answer/13533235">Google Account's list of third-party connections</a>, pick Read and remove its access.</p>
+<p><b>On a Mac or PC,</b> uninstalling the desktop app isn't enough, because auto-join lives in your Read account. Change the account first.</p>
 
-<h2>A note to send colleagues</h2>
-<blockquote class="copy">Hi all,<br>A "Read" note taker joined [meeting] on [date]. If you use Read, please check Auto-Join Preferences and switch off meetings you don't want it in. For [topic] meetings, please don't add any note taker without asking the group first. If one appears, use its opt-out link, or type Opt out in the chat.<br>Thanks, [name]</blockquote>
-<p>Keep it neutral. Most people who bring a bot don't know it's set to join everything, and a blameless note gets it fixed faster than a public complaint.</p>
-<h2>What to do about notes already made</h2>
-<p>If Read produced a report of a meeting it shouldn't have attended, ask the report's owner to delete it and to tell you who it was shared with. Note the date and meeting in case your privacy officer needs it, particularly if clients, patients or job applicants were present.</p>
+<h2>Remove Read for the entire organization</h2>
+<p>Blocking the app alone may not be enough. In a <a href="https://learn.microsoft.com/en-us/answers/questions/4413868/cannot-get-rid-of-read-ai-addon-in-teams">Microsoft Q&amp;A thread</a>, admins report that they blocked Read in the Teams admin center and it still came to meetings. That fits how it works: the app and the meeting participant are separate things. Use every control that applies to you.</p>
+<ol>
+<li><b>Block the bot.</b> In the Teams admin center, go to Meetings, Meeting policies, Meeting join &amp; lobby, and find <a href="https://learn.microsoft.com/en-us/microsoftteams/manage-external-bots">Manage external bots and their access to meetings</a>. The default asks organizers to approve each detected bot. Change it to block all detected bots.</li>
+<li><b>Block the app.</b> Go to <a href="https://learn.microsoft.com/en-us/microsoftteams/manage-apps">Manage apps</a>, select Read, then Block.</li>
+<li><b>Stop sign-ins.</b> In Microsoft Entra, find "Read Meeting Navigator" and <a href="https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/disable-user-sign-in-portal">disable user sign-in</a>. Read's own help gives its application ID as 35e7f5d2-9978-464f-8710-c7a05d5b9fdf, which helps when a name search finds nothing.</li>
+<li><b>In Google Workspace,</b> restrict which outside apps can reach company data, and <a href="https://knowledge.workspace.google.com/admin/support/troubleshooting/external-apps-are-recording-meet-meetings">set Meet access to Restricted</a> so uninvited guests must ask to join.</li>
+</ol>
+<p>One more Teams option is often missed: Read says it <a href="https://support.read.ai/hc/en-us/articles/23181372301587-What-meeting-platforms-does-Read-support">can't get past Teams' CAPTCHA check</a>, so turning that on for outside guests keeps it out.</p>
+<p>Two limits to tell your managers about. Microsoft says detection can miss some bots and flag some real people, and the policy covers meetings organized by the users it's assigned to. A meeting hosted by a client follows the client's settings.</p>
+
+<h3>Let guests refuse in advance</h3>
+<p>If your own company uses Read, a Workspace can turn on <a href="https://support.read.ai/hc/en-us/articles/55230546830995-Advance-Notice-and-Opt-Out-of-Meeting-Recording">advance notice</a>. Outside guests get an email with an opt-out button, and one opt-out blocks Read for the whole meeting. Someone can still add Read by hand once the meeting has started.</p>
 <!--CTA-->
-<h2>Still want notes, without a bot?</h2>
-<p>For meetings in the room, a phone on the table is visible and never turns up uninvited. VoiceVault, our Android app, takes the write-up off your mind: press record when the meeting starts, and it writes the decisions, next steps and dates on your phone, with no account. It never starts by itself. It doesn't join online calls or record phone calls. Tell people you're recording, as <a href="record-meeting-us-consent-laws.html">some places require everyone's consent</a>.</p>
+<h2>Want the notes without the visitor?</h2>
+<p>If the meeting is in a room, you can record it yourself with everyone's agreement. VoiceVault is our Android app for that. You press record, put the phone on the table, and afterwards it writes up the decisions, next steps and dates, so documenting the meeting is off your mind. The notes are made on the phone, with no account, and each line plays the moment it came from. It doesn't join Teams, Zoom or Meet, record phone calls or label speakers. Recording rules vary, so read <a href="record-meeting-us-consent-laws.html">where everyone must consent</a>.</p>
 
-<h2>Check it worked</h2>
-<p>Look at next week's calendar in Read before you delete the account, then watch the lobby in your next two meetings. A made-up but common case: Sara disconnected a work calendar and Read still appeared on Thursday, because a colleague had invited it from their own account. One message to the colleague fixed it. If you also have Otter arriving uninvited, see <a href="stop-otter-joining-meetings.html">how to stop Otter joining meetings</a>.</p>
+<h2>A message for whoever brought it</h2>
+<blockquote class="copy">Hi [name],<br>Read joined our [meeting] on [date], and I think it came from your account. Could you turn off Auto-Join in Read under Account Settings, Meeting Recording? Please also delete the report from that meeting and tell me who received it.<br>Thanks, [your name]</blockquote>
+<p>Keep it friendly. As the account story above shows, they may not know they have one. If the meeting covered health, hiring or legal matters, tell your privacy contact as well.</p>
+<p>Then check that it worked. Watch the lobby in your next two meetings, because removing the bot once proves nothing about the account behind it. Is it Otter rather than Read? The steps differ: <a href="stop-otter-joining-meetings.html">stop Otter joining meetings</a>.</p>

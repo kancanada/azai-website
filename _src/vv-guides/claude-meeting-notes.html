@@ -3,12 +3,11 @@
  "topic": "Transcribing",
  "updated": "2026-12-28",
  "title": "Claude Meeting Notes: Prompt and Setup | VoiceVault",
- "h1": "Using Claude for meeting notes: prompts, projects and Drive",
- "description": "A meeting notes prompt for Claude, how to set up a project for recurring meetings, what the Drive connector does, and privacy settings.",
- "minutes": 4,
- "answer": "Give Claude a text transcript, not audio: audio files aren't among the upload types Anthropic's help page lists. Paste or attach it, ask for decisions, actions and open questions with a supporting quote for each, and require 'not stated' for missing owners or dates. For a recurring meeting, put your format and attendee list in a project.",
- "disclose": "We make VoiceVault, an Android app that makes transcripts and notes on the phone; its optional Google Drive backup can connect to Claude. Details about Claude come from Anthropic's help pages.",
- "note": "Upload types, projects, connectors and privacy settings were checked on 28 December 2026 on Anthropic's help pages. They change often.",
+ "h1": "How to use Claude for meeting notes",
+ "description": "A Claude prompt for meeting notes based on Anthropic's own guidance, a project setup for repeat meetings, and what Claude can and can't do.",
+ "answer": "Paste or attach the transcript first, then ask Claude to copy out every passage with a decision, promise, date or amount, and to write the notes only from those. For a repeating meeting, keep the instructions and the action list in a project. Claude doesn't list audio among the files it accepts, so transcribe the recording before you start.",
+ "disclose": "We make VoiceVault, an Android app that records and transcribes meetings. We haven't run a test of these prompts. They follow Anthropic's published guidance.",
+ "note": "Anthropic's help centre, privacy centre and developer documentation were checked on 28 December 2026. Several of the features described are in beta and may change.",
  "related": [
   "chatgpt-meeting-notes-prompt",
   "summarize-meeting-transcript",
@@ -18,103 +17,122 @@
  ],
  "faq": [
   [
-   "Can I upload an M4A to Claude?",
-   "Anthropic's upload help page lists documents and images, not audio. Transcribe the file first and give Claude the text."
+   "Is Claude free for meeting notes?",
+   "You can do everything in the one-meeting prompt on a free account, within its usage limits. Longer transcripts use up more of the allowance."
   ],
   [
-   "Do I need a paid plan for projects?",
-   "No. Anthropic says free users can create up to five projects. Some expanded project features are paid only."
+   "Can Claude transcribe a recording?",
+   "Audio isn't on Anthropic's list of supported uploads. Make the transcript with a recorder app or another tool, then bring the text."
   ],
   [
-   "Can Claude edit my Google Doc minutes?",
-   "The Drive connector can change only files Claude created. Anthropic offers separate connectors for editing Google files; check its current help."
+   "Is Claude better than ChatGPT for meeting notes?",
+   "We found no independent test on current models that settles it. Use the one your workplace allows, and spend the time on checking the result."
   ],
   [
-   "Are my chats used to train Claude?",
-   "On consumer accounts it depends on your privacy setting for model improvement. Commercial plans are not used for training by default. Check your own settings."
+   "How do I get minutes instead of notes?",
+   "Finish the check first. Then ask Claude to turn the checked notes into minutes with date, attendees, decisions and actions, in a neutral tone and without quotes."
   ]
  ],
  "sources": [
   [
-   "Anthropic: upload files to Claude",
+   "Anthropic: prompting best practices",
+   "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+  ],
+  [
+   "Anthropic: reduce hallucinations",
+   "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations"
+  ],
+  [
+   "Claude Help Center: upload files",
    "https://support.claude.com/en/articles/8241126-upload-files-to-claude"
   ],
   [
-   "Anthropic: what are projects?",
+   "Claude Help Center: what are projects",
    "https://support.claude.com/en/articles/9517075-what-are-projects"
   ],
   [
-   "Anthropic: use Google Workspace connectors",
+   "Claude Help Center: Google Workspace connectors",
    "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
   ],
   [
-   "Anthropic Privacy Center: is my data used for model training?",
+   "Claude Help Center: Claude Meetings",
+   "https://support.claude.com/en/articles/18325154-use-claude-meetings"
+  ],
+  [
+   "Claude Help Center: chat search and memory",
+   "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context"
+  ],
+  [
+   "Claude Help Center: usage and length limits",
+   "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work"
+  ],
+  [
+   "Claude Help Center: context window size",
+   "https://support.claude.com/en/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans"
+  ],
+  [
+   "Anthropic Privacy Center: model training",
    "https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training"
+  ],
+  [
+   "Kirstein et al. (2024): meeting summarization errors",
+   "https://arxiv.org/html/2404.11124v2"
   ]
- ]
-}
--->
-<p>Claude is good to hand a long transcript to, but the setup matters more than the wording. Get the text in, say what a finished set of notes looks like, and keep that instruction somewhere you don't have to retype it.</p>
+ ],
+ "minutes": 6
+}-->
+<p>Claude is good company for a long transcript: it can hold a whole meeting at once and answer questions about it afterwards. It needs the transcript as text, though, and it works best when you lay the request out in a particular order. Here is a prompt built on Anthropic's own advice, then a setup that saves you repeating yourself every week.</p>
 
-<h2>Get the transcript in</h2>
+<h2>A prompt for one meeting</h2>
+<p>The transcript goes first and the request last.</p>
+<blockquote class="copy">&lt;transcript&gt;<br>[paste the transcript, or attach the file and delete these tags]<br>&lt;/transcript&gt;<br><br>&lt;context&gt;<br>Meeting: [name, date]<br>People: [names and roles, spelled correctly]<br>Readers: [who gets the notes, and what they need to do]<br>&lt;/context&gt;<br><br>First, copy out word for word every passage where someone decides, promises, refuses, or gives a date or an amount. Number them and include the time if there is one.<br><br>Then, using only those passages, write:<br>1. Result, in two sentences<br>2. Decisions, with passage numbers<br>3. Actions: who, what, by when, with passage numbers<br>4. Still open<br><br>If an owner or date wasn't said, write "not stated". If you aren't sure something was agreed, put it under "Still open" and say why. If a point has no passage behind it, leave it out.</blockquote>
+<p>Why it's built like this:</p>
 <ul>
-<li><b>Paste it</b> into the chat, or attach it as TXT, DOCX or PDF. Anthropic lists up to 500 MB per chat file and 20 files per chat.</li>
-<li><b>Don't attach audio.</b> It isn't in the listed upload types.</li>
-<li><b>Pull it from Google Drive</b> with the connector, described below.</li>
+<li><b>Transcript on top.</b> For long inputs, Anthropic says to <a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices">put documents above the instructions</a>, and reports that ending with the question improved answers by up to 30% in its own tests, especially with several documents. That's a vendor's figure and it's for inputs above about 20,000 tokens, more than a typical one-hour meeting. For short ones the order matters less.</li>
+<li><b>Tags around each part.</b> The same guide recommends them, so that Claude doesn't confuse your instructions with something said in the meeting.</li>
+<li><b>Quotes before notes, and permission to be unsure.</b> Both are in <a href="https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations">Anthropic's guide to reducing made-up answers</a>, which also says plainly that these steps don't remove the risk.</li>
 </ul>
-
-<h2>The prompt</h2>
-<blockquote class="copy">Here is a transcript of [meeting], held on [date]. Attendees: [names]. I need notes for people who were not there.<br><br>First, pull out the exact quotes that show a decision or a commitment.<br>Then, based on those quotes, write:<br>- Summary: three sentences.<br>- Decisions.<br>- Actions as a table: task, owner, due date. Write "not stated" if the transcript does not say. Never guess an owner or date.<br>- Open questions and disagreements.<br>- Anything uncertain, including likely transcription errors.<br><br>Use only the transcript. If it doesn't answer something, say so.<br><br>&lt;transcript&gt;<br>[paste]<br>&lt;/transcript&gt;</blockquote>
-<p>Asking for quotes first gives you something to check, and wrapping the transcript in tags keeps your instructions separate from what people said.</p>
-
-<h2>A project for a recurring meeting</h2>
-<p>Projects hold instructions and files that apply to every chat inside them. Free accounts can create up to five.</p>
-<ol>
-<li>Create a project called, say, "Monday ops".</li>
-<li>In the instructions, put your format, the "not stated" rule and your tone.</li>
-<li>Add a short file of names, roles, product terms and abbreviations.</li>
-<li>Add last week's approved notes, so open actions can be carried forward.</li>
-<li>Start a new chat in the project for each meeting.</li>
-</ol>
-<p>Anthropic says each project has its own chats and knowledge base; if you want something remembered next week, add it to the project files yourself. A newer version of projects is rolling out with different behaviour.</p>
-<blockquote class="copy">Compare this week's transcript with last week's notes. List each of last week's actions as done, still open, or not mentioned. Do not mark anything done unless someone said so.</blockquote>
-
-<h2>Google Drive</h2>
-<p>Anthropic says its Google Workspace connectors are available to all users, with an owner enabling them on Team and Enterprise plans. Claude can search and read your files. Points to know:</p>
-<ul>
-<li>It extracts text only; images in documents are ignored.</li>
-<li>A Doc added to a chat on the web is a copy that doesn't update.</li>
-<li>Adding Drive files to projects works only in private projects.</li>
-<li>It can change only files it created.</li>
-</ul>
-
-<h2>Where to keep the results</h2>
-<p>A chat is a poor filing system. Once the notes are checked, move them to wherever your team looks: a shared Doc, the project tool or an email. Name them with the date and meeting. If they live in Drive and you use the connector, later chats can search them, so keep approved notes apart from drafts. Otherwise an old guess can come back looking like a decision.</p>
-
-<p>If two people would read the meeting differently, say so in the request and ask for both readings, with the lines that support each.</p>
-
-<h2>Privacy first</h2>
-<p>A transcript holds other people's words. Check your workplace's AI rules. On a consumer account, look under Settings, Privacy, for the model improvement switch; Anthropic says incognito chats are not used for training. Cut anything the notes don't need.</p>
-
-<h2>Before you send anything</h2>
-<ul>
-<li>Every action has an owner, or openly says it has none.</li>
-<li>Every date was said in the meeting.</li>
-<li>Names are spelled as on the invite.</li>
-<li>Nothing private has slipped in from small talk.</li>
-<li>Someone who attended would recognise the summary.</li>
-</ul>
-
-<!--CTA-->
-<h2>Where VoiceVault fits</h2>
-<p>Our app handles the step before Claude, and often the notes as well. On an Android phone it remembers the meeting (the full recording, searchable) and writes up decisions, next steps and dates on the device. You can share the transcript as text for free. The one-time US$19.99 unlock adds Google Drive backup, which can connect to Claude, along with unlimited recaps. It doesn't join video calls, record phone calls or label speakers.</p>
 
 <h2>Worked example</h2>
-<p>Made-up line: "Kofi: I'll probably get the figures over, maybe end of week." Good output puts this under actions as "Send figures, owner Kofi, due: end of week (tentative: 'probably', 'maybe')". If Claude writes "Kofi will send figures Friday", it has firmed up a maybe and turned "end of week" into a day. Ask it to restore the speaker's wording.</p>
-<p>Then check two things yourself: the quotes exist in the transcript, and nothing important from the middle of the meeting is missing. For long meetings, see <a href="summarize-meeting-transcript.html">how to summarize a long transcript</a>, and for the finished shape, a <a href="meeting-minutes-template.html">minutes template</a>.</p>
-<h2>Follow-up prompts worth keeping</h2>
-<blockquote class="copy">Draft a follow-up email from the checked notes only, under 150 words. Put square brackets where information is missing. Do not promise anything that was not agreed.</blockquote>
-<blockquote class="copy">What in this transcript would someone who disagreed with the summary point to? Quote the lines.</blockquote>
-<blockquote class="copy">List every number and date in the transcript with the sentence around it, so I can check them against the recording.</blockquote>
-<p>The last one is the most useful five minutes you can spend. Work down the list with the audio open.</p>
-<p>Keep your prompt in a note you can copy from, and change it when a draft goes wrong. If Claude keeps listing ideas as actions, add one line saying that an action needs someone to agree to do it.</p>
+<p>A made-up exchange about a café refit:</p>
+<blockquote class="copy">[21:10] Kofi: The electrician can start on the 9th.<br>[21:15] Dana: Fine, the 9th then. Who's telling the landlord?<br>[21:19] Kofi: I normally deal with him.<br>[21:24] Dana: Okay. And the counter, are we still saying oak?<br>[21:30] Kofi: Unless it's over two thousand.</blockquote>
+<p>What good notes look like:</p>
+<blockquote class="copy">Decision: Electrician starts on the 9th. [1, 2]<br>Still open: Who tells the landlord. Kofi said he normally deals with him, but didn't say he would this time. [3]<br>Still open: Counter in oak, only if it costs no more than two thousand. No price given yet. [4, 5]</blockquote>
+<p>Weak notes would give Kofi a task he never accepted, and record "oak counter agreed" without the condition. Both are easy to write and easy to miss, because each is nearly true. So follow up in the same chat:</p>
+<blockquote class="copy">For each decision and action, find the passage that supports it. If the passage has a condition, a "normally" or a question in it, move the item to "Still open". Then list anything agreed or promised in the transcript that you left out.</blockquote>
+<p>That last sentence earns its place. In <a href="https://arxiv.org/html/2404.11124v2">a hand check of 35 meeting summaries by GPT-3.5</a>, an older model from another company asked only for a TL;DR, 34 left something out, while only five made something up. A wrong line may catch your eye. A missing one won't.</p>
+
+<h2>For a meeting that repeats: use a project</h2>
+<p>A <a href="https://support.claude.com/en/articles/9517075-what-are-projects">project</a> keeps instructions and files together, so each new chat starts with them. Free accounts can have up to five. For a weekly meeting, we'd set it up once:</p>
+<ol>
+<li>Name it after the meeting.</li>
+<li>In the instructions, put the request part of the prompt, the usual people and their roles, and any words transcripts get wrong: product names, surnames, abbreviations.</li>
+<li>Add the running action list as a file.</li>
+<li>Start a new chat for each meeting and add that week's transcript.</li>
+</ol>
+<p>Then you can ask what one meeting can't tell you:</p>
+<blockquote class="copy">Compare this transcript with the action list. Which items were reported done, which were discussed but not finished, and which weren't mentioned at all? Quote the line for each. Don't mark anything as done unless someone said it was.</blockquote>
+<p>Anthropic is also testing a new version of projects in beta, so your screen may not match older guides. In the new version a project is one running conversation, so add each week's transcript to that.</p>
+
+<h2>Getting the transcript in</h2>
+<ul>
+<li><b>As a file.</b> Claude accepts <a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude">PDF, Word, TXT, RTF and more, up to 20 files a chat</a>. Its list has no audio formats, so transcribe an MP3 or M4A first.</li>
+<li><b>From Google Drive.</b> The <a href="https://support.claude.com/en/articles/10166901-use-google-workspace-connectors">Google Workspace connectors</a> are on every plan, though on Team and Enterprise an owner may need to switch them on. Claude reads the text of a Google Doc, not its images. A Doc added to a chat is a copy from that moment. In a project it stays in sync.</li>
+<li><b>Will it fit?</b> On a paid plan, almost certainly. Anthropic puts <a href="https://support.claude.com/en/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans">200,000 tokens at about 500 pages</a>, and the newest models take more. What runs out first is <a href="https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work">your usage allowance</a>, which resets over time.</li>
+</ul>
+<p>On the web and in the desktop app, Claude can now edit a Google Doc with you, so notes can go straight into your team's running document. Read them before you let that happen.</p>
+
+<h2>Can Claude take the notes itself?</h2>
+<p>In one case. <a href="https://support.claude.com/en/articles/18325154-use-claude-meetings">Claude Meetings</a>, in beta, joins a Google Meet call as a visible participant and saves a transcript, summary and action items. It keeps the transcript, not the audio. As of 28 December 2026 it's for Team and Enterprise plans only. On Free or Pro, or for a meeting in a room, you bring the transcript. Either way, everyone should know and agree.</p>
+
+<h2>Does Claude remember earlier meetings?</h2>
+<p>Partly. <a href="https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context">Memory is on by default</a> for Free, Pro, Max and Ultra, and carries some context from past chats. Searching your past chats is a paid feature. Each project has its own separate memory. We wouldn't trust any of that with a commitment. What was agreed in March belongs in a file in the project, where you can both see it.</p>
+
+<!--CTA-->
+<h2>Where the transcript comes from</h2>
+<p>That's the part our Android app, VoiceVault, does. Put the phone on the table and it records the meeting, transcribes it on the phone, and keeps the audio behind every line, so when Claude quotes a passage you can search those words and hear them. It also writes its own recap of decisions and next steps, free for the first three meetings. Sharing a transcript as text is free. With the US$19.99 one-time unlock, you can back up to your Google Drive, and Claude can read it there through the connector. It doesn't label speakers.</p>
+
+<h2>Privacy, before you paste</h2>
+<p>On personal plans, Anthropic uses chats to improve Claude <a href="https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training">if you allow it</a>, so look at that setting first. Conversations flagged for a safety review can also be used. Incognito chats aren't used for improving models. Rating an answer with a thumb sends the whole conversation as feedback, so don't rate a chat with a client's meeting in it. Work accounts have different terms.</p>
+<p>None of that replaces asking the people who were in the meeting. If the content shouldn't leave your phone at all, read about <a href="private-ai-note-taker.html">note takers that work on the device</a>.</p>
+<p>Prefer ChatGPT? <a href="chatgpt-meeting-notes-prompt.html">Its prompt is arranged differently</a>. If you need a formal record, start from a <a href="meeting-minutes-template.html">minutes template</a> and ask Claude to fill it in.</p>

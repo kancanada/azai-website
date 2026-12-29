@@ -4,11 +4,11 @@
  "updated": "2026-12-28",
  "title": "Android Recordings: Where They Are, How to Move | VoiceVault",
  "h1": "Where Android recordings are saved and how to move them",
- "description": "Find Google Recorder and Samsung Voice Recorder files, then move recordings to a computer by sharing, cloud backup or a USB cable.",
- "minutes": 4,
- "answer": "Pixel Recorder keeps recordings in its own private storage, so share them out from the app or turn on Back up & sync and use recorder.google.com. Samsung Voice Recorder files are usually in My Files, Internal storage, Recordings, Voice Recorder. Move them by sharing, a cloud drive or a USB cable in File Transfer mode.",
+ "description": "Where Google Recorder, Samsung and call recordings are saved, how to copy them to Windows or Mac, and why phone backup can miss them.",
+ "minutes": 5,
+ "answer": "Google Recorder keeps the original in private storage, and now puts a copy in a Recordings folder you can open in Files. Samsung Voice Recorder files are in My Files, Internal storage, Recordings, Voice Recorder. To move them, use the Share button for one file, or a USB cable set to File Transfer for many. Don't rely on the phone's automatic backup.",
  "disclose": "We make VoiceVault, an Android recorder and note taker, which appears below as one option. Steps for other products come from their makers' help pages; we haven't tested them hands-on.",
- "note": "Menu steps and limits were checked against the pages below on 28 December 2026. Names and options vary by phone, app version and Android version.",
+ "note": "Folder names and steps were checked against Google and Samsung support pages on 28 December 2026. The name of the Recorder folder comes from a September 2026 news report. Names vary by model and software version.",
  "related": [
   "google-recorder-pixel-guide",
   "record-meeting-samsung",
@@ -18,20 +18,24 @@
  ],
  "faq": [
   [
-   "Why can't I find my Google Recorder files in a file manager?",
-   "Recorder stores them privately. The Access recordings in other apps option makes copies that file managers can see; otherwise share from inside Recorder."
+   "What format are Google Recorder files?",
+   "The copies are M4A files, according to <a href=\"https://jetstream.blog/2026/10/08/google-pixel-recorder-access-recordings-other-apps/\">a Japanese site that tried the feature</a> in October 2026. Most computers and phones play M4A. Transcripts share as text (.txt)."
   ],
   [
-   "If I delete a recording, is it gone everywhere?",
-   "Not necessarily. Google warns deletion removes it from synced devices and recorder.google.com, but copies made for other apps, shared files and downloads remain."
+   "Is Google Recorder free, and can I get it on any Android phone?",
+   "It comes with Pixel phones at no charge. Google says it works on <a href=\"https://support.google.com/pixelphone/answer/16267367?hl=en\">Pixel 3 and later and Pixel Tablet</a>. For other phones, see <a href=\"google-recorder-for-any-android.html\">what to use instead</a>."
   ],
   [
-   "Can I transfer over USB to a Mac?",
-   "Google's current USB instructions cover Windows and Chromebook. On a Mac, sharing to a cloud drive or emailing the file is the simplest route."
+   "Where are Google Recorder files backed up?",
+   "At recorder.google.com, if Back up &amp; sync is on. They use the <a href=\"https://support.google.com/pixelphone/answer/16267668?hl=en\">storage you share with Photos, Drive and Gmail</a>, and new ones stop backing up when it's full."
   ],
   [
-   "Will uninstalling a recorder delete my recordings?",
-   "It can, when the app keeps them in private storage. Copy out what you need and open the copies before uninstalling."
+   "Can I move Recorder files to a new Pixel?",
+   "Yes. Turn on Back up &amp; sync, wait for it to finish, sign in to the same account on the new phone, then drag down in Recorder to refresh."
+  ],
+  [
+   "If I uninstall a recorder, do I lose my recordings?",
+   "You may. Recordings in the app's private storage go with it. Copy them out and play the copies before you uninstall."
   ]
  ],
  "sources": [
@@ -40,80 +44,111 @@
    "https://support.google.com/pixelphone/answer/16267668?hl=en"
   ],
   [
-   "Google: Save and share recordings and transcripts",
+   "Google: Save and share recordings",
    "https://support.google.com/pixelphone/answer/16267696?hl=en"
   ],
   [
-   "Google: Create, edit and delete a recording on Pixel",
+   "Google: Create, edit and delete a recording",
    "https://support.google.com/pixelphone/answer/16267367?hl=en"
   ],
   [
-   "Samsung Levant: Record, play back and share voice recordings",
-   "https://www.samsung.com/levant/support/mobile-devices/how-to-record-play-back-and-share-voice-recordings-on-your-samsung-galaxy-phone/"
+   "9to5Google: Recorder makes files easier to access (Sept 2026)",
+   "https://9to5google.com/2026/09/29/pixel-recorder-files/"
   ],
   [
-   "Google: Transfer files between your computer and Pixel phone",
-   "https://support.google.com/pixelphone/answer/2840804?hl=en"
+   "Samsung UK: Record, play back and share voice recordings",
+   "https://www.samsung.com/uk/support/mobile-devices/how-to-record-play-back-and-share-voice-recordings-on-your-samsung-galaxy-phone/"
+  ],
+  [
+   "Google: Use the Phone app to record calls",
+   "https://support.google.com/phoneapp/answer/9803950?hl=en"
+  ],
+  [
+   "Google: Record a video meeting (Android)",
+   "https://support.google.com/meet/answer/9308681?co=GENIE.Platform%3DAndroid"
+  ],
+  [
+   "Google: Transfer files between computer and Android",
+   "https://support.google.com/android/answer/9064445?hl=en"
+  ],
+  [
+   "Google: Use Quick Share on your Android device",
+   "https://support.google.com/android/answer/9286773?hl=en"
+  ],
+  [
+   "Google: Quick Share for Windows",
+   "https://support.google.com/android/answer/13801258?hl=en"
+  ],
+  [
+   "9to5Google: Android File Transfer for Mac hidden (2024)",
+   "https://9to5google.com/2024/02/16/android-file-transfer-mac-hidden/"
+  ],
+  [
+   "Jetstream: Recorder files in other apps (Oct 2026, Japanese)",
+   "https://jetstream.blog/2026/10/08/google-pixel-recorder-access-recordings-other-apps/"
+  ],
+  [
+   "Android Developers: Auto Backup",
+   "https://developer.android.com/identity/data/autobackup"
+  ],
+  [
+   "Android Developers: Data and file storage",
+   "https://developer.android.com/training/data-storage"
   ]
  ]
 }-->
-<p>The recording is on your phone and you need it on your laptop, or you're changing phones, or a colleague asked for the file. First find where your recorder keeps it, because not all of them use a folder you can browse.</p>
-<h2>Where each app keeps recordings</h2>
+<p>Older advice about Google Recorder says its files are hidden and you can't browse to them. That stopped being true in autumn 2026. Here is where each common app now keeps its recordings, and how to get them off the phone without losing any.</p>
+<h2>Where the files are</h2>
 <div class="table"><table>
-<tr><th>App</th><th>Where</th><th>Easiest way out</th></tr>
-<tr><td>Google Recorder (Pixel)</td><td>The app's private storage; your Google account too if backup is on</td><td>Share from the app, or recorder.google.com</td></tr>
-<tr><td>Samsung Voice Recorder</td><td>My Files, Internal storage, Recordings, Voice Recorder</td><td>Share, or copy over USB</td></tr>
-<tr><td>Other recorders</td><td>Varies; some a public folder, some private</td><td>Look for Share or Export in the app</td></tr>
+<tr><th>What made the recording</th><th>Where it is</th></tr>
+<tr><td>Google Recorder (Pixel)</td><td>The original is in the app's private storage. A copy is in a <a href="https://9to5google.com/2026/09/29/pixel-recorder-files/">"Recordings" folder</a> you can open in Files. If backup is on, it's also at recorder.google.com</td></tr>
+<tr><td>Samsung Voice Recorder</td><td><a href="https://www.samsung.com/uk/support/mobile-devices/how-to-record-play-back-and-share-voice-recordings-on-your-samsung-galaxy-phone/">My Files, Internal storage, Recordings, Voice Recorder</a></td></tr>
+<tr><td>Calls recorded in Samsung's Phone app</td><td>Voice Recorder's menu, <a href="https://www.samsung.com/uk/support/mobile-devices/how-to-record-play-back-and-share-voice-recordings-on-your-samsung-galaxy-phone/">Call recordings</a>, or Phone settings, Record calls, Recorded calls</td></tr>
+<tr><td>Calls recorded in Phone by Google</td><td>Inside the Phone app: open Home or History and tap the caller. Google says they are <a href="https://support.google.com/phoneapp/answer/9803950?hl=en">stored on the device and not backed up</a>. Check the app's setting that deletes old recordings automatically</td></tr>
+<tr><td>Google Meet</td><td>Not on the phone. In <a href="https://support.google.com/meet/answer/9308681?co=GENIE.Platform%3DAndroid">the organizer's Google Drive</a>, in the "Google Meet" folder</td></tr>
+<tr><td>Any other recorder</td><td>Search your file manager for today's date. Nothing there? It's private: use Share or Export inside the app</td></tr>
 </table></div>
-<p>Folder names can differ by model and software. If in doubt, open your file manager and search for today's date.</p>
-<h2>From Google Recorder</h2>
+<h2>Google Recorder: the setting that makes copies</h2>
+<p>The option is called <b>Access recordings in other apps</b>. Google says it's <a href="https://support.google.com/pixelphone/answer/16267668?hl=en">on by default, on Pixels with Android 12 or later</a> and an up-to-date Recorder. To check it, open Recorder, tap your picture, then <b>Recorder settings</b>. There are three consequences:</p>
+<ul>
+<li><b>Deleting doesn't delete both.</b> Remove a recording in Recorder and the copy stays. Remove the copy and the original stays. For anything confidential, check both places.</li>
+<li><b>Other apps can read the copies</b>, if you've given them access to storage.</li>
+<li><b>Each recording takes space twice.</b></li>
+</ul>
+<p>Deleting inside Recorder does go further in one direction: it <a href="https://support.google.com/pixelphone/answer/16267367?hl=en">also removes the recording from your other synced devices and from recorder.google.com</a>, permanently.</p>
+<h3>To send one file</h3>
 <ol>
 <li>Touch and hold the recording.</li>
 <li>Tap <b>Share</b>, then <b>File</b>.</li>
-<li>Choose <b>Audio</b> or <b>Transcript</b>, then where to send it.</li>
+<li>Choose <b>Audio</b> or <b>Transcript</b>, <a href="https://support.google.com/pixelphone/answer/16267696?hl=en">then the app to send it with</a>.</li>
 </ol>
-<p>For a text copy, use Share, then Transcript (.txt). To back up, tap the user icon, Recorder settings, then <b>Back up &amp; sync</b>. Backups count against the storage you share with Photos, Drive and Gmail, so a full account won't accept new ones.</p>
-<h2>From Samsung Voice Recorder</h2>
-<p>Open the app, touch and hold the recording, and tap <b>Share</b>. For many files at once, open them in My Files and copy the folder over USB.</p>
-<h2>USB cable to a Windows PC or Chromebook</h2>
+<h3>If recordings are missing</h3>
+<p>Each one belongs to the Google account that was selected when you made it. Tap your picture, then the arrow by your account, and try your other accounts and <a href="https://support.google.com/pixelphone/answer/16267668?hl=en">Use without an account</a>. Recordings can't be moved from one account to another, so share out anything you'll need after leaving a job.</p>
+<h2>Move them to a computer</h2>
+<h3>Windows or Chromebook, by cable</h3>
 <ol>
-<li>Unlock the phone and connect the cable.</li>
-<li>Tap the "Charging this device via USB" notification.</li>
+<li>Unlock the phone and plug it in.</li>
+<li>Tap the notification <b>Charging this device via USB</b>.</li>
 <li>Under "Use USB for", choose <b>File Transfer</b>.</li>
-<li>On the computer, open the phone and copy the recordings across. Copy rather than move until you've checked them.</li>
-<li>Eject the phone and unplug.</li>
+<li>Open the phone on the computer and copy the Recordings folder. Copy, don't cut.</li>
+<li>On Windows, eject the phone before you unplug.</li>
 </ol>
-<p>Nothing showing? Try another cable. Some only charge.</p>
-<h2>Before you wipe or change phones</h2>
-<ul>
-<li>Count the recordings on the phone and the copies on the other side.</li>
-<li>Play the start and end of the important ones.</li>
-<li>Rename them in a consistent way: <b>2027-01-12_supplier-call_notes.m4a</b>.</li>
-<li>Save transcripts alongside; they're easier to search than audio.</li>
-</ul>
-<p>Think about where each copy lands. Email and cloud drives put other people's words on more servers, which may break a confidentiality rule at work. A cable to an approved computer avoids that. More on this in <a href="keep-meetings-off-the-cloud.html">keeping meetings off the cloud</a>.</p>
-<h2>Which route to use</h2>
-<ul>
-<li><b>One file, right now:</b> Share from the recorder to email or a cloud drive.</li>
-<li><b>Dozens of files:</b> USB, or turn on the app's backup if it has one.</li>
-<li><b>Confidential material:</b> USB to an approved computer, with no third-party upload.</li>
-<li><b>Mac:</b> share to a drive you're allowed to use, then download on the Mac.</li>
-<li><b>Only need the words:</b> export the transcript. It's tiny and easy to search.</li>
-</ul>
-<h2>If the file won't open on the computer</h2>
-<p>Voice recordings are commonly M4A, MP3 or WAV. Try a general-purpose media player before assuming the file is broken. Compare file sizes on both sides; a much smaller copy means the transfer was interrupted, so copy it again.</p>
-<h2>Moving to a new phone</h2>
-<p>Don't assume the phone-to-phone setup copies recordings stored privately inside an app. Check on the new phone before wiping the old one. If they're missing, go back to the old phone and share or back them up. Across brands this matters more: a Pixel Recorder library won't simply appear in a Samsung app, so export audio and transcripts while the Pixel is still working. Recordings backed up to Google can still be viewed in a browser at recorder.google.com with the same account.</p>
-
+<p>These are <a href="https://support.google.com/android/answer/9064445?hl=en">Google's steps</a>. If the computer sees nothing, change the cable first: some only charge.</p>
+<h3>Windows, without a cable</h3>
+<p><a href="https://support.google.com/android/answer/13801258?hl=en">Quick Share for Windows</a> takes files straight from the phone's Share menu. Google says transfers are encrypted.</p>
+<h3>Mac</h3>
+<p>Try Quick Share first. Google says <a href="https://support.google.com/android/answer/9286773?hl=en">Pixel 8a or later and certain Samsung and other phones</a> can send straight to a Mac through AirDrop. On the Mac, set AirDrop to <b>Everyone for 10 minutes</b>; on the phone, tap <b>Share</b>, <b>Quick Share</b>, then pick the Mac.</p>
+<p>By cable it's harder: Macs don't read Android phones by themselves, Google's cable steps cover Windows and Chromebook only, and its old Android File Transfer app for Mac was <a href="https://9to5google.com/2024/02/16/android-file-transfer-mac-hidden/">dropped from the Android website in 2024</a>. If your phone can't reach the Mac through AirDrop, we'd share the files to a cloud drive you're allowed to use and download them there.</p>
+<h2>Changing phones: don't count on the automatic backup</h2>
+<p>This is where recordings get lost. Android's automatic app backup has room for <a href="https://developer.android.com/identity/data/autobackup">25 MB per app</a>, and if an app holds more than that, its data isn't sent to the cloud at all. One hour of audio at 128 kbps is 57.6 MB. A single long meeting is enough to rule it out. Copying directly from the old phone to the new one during setup isn't bound by that limit, but whether recordings come across is up to each app, so check.</p>
+<p>Files in a shared folder, such as Samsung's Recordings folder, <a href="https://developer.android.com/training/data-storage">stay when you uninstall the app</a>. Files in an app's own storage are deleted with it. So before you reset, sell or uninstall anything:</p>
+<blockquote class="copy">1. Count the recordings in the app. Write the number down.<br>2. Copy or share them to the new place.<br>3. Count again. The numbers must match.<br>4. Open the longest one and play the last ten seconds.<br>5. Export the transcripts too, if the app has them.<br>6. Only now reset the old phone.</blockquote>
+<p>Step 4 is there because a transfer cut short can leave a file that plays well at the start.</p>
 <!--CTA-->
-<h2>If you use VoiceVault</h2>
-<p>VoiceVault keeps recordings encrypted on your phone, so don't expect to drag them off with a cable. You share a meeting from inside the app as text for free; PDF, Word and backup to your own Google Drive come with the one-time US$19.99 unlock. It can also import MP3, M4A, WAV, FLAC and Opus files, so audio from another recorder can be transcribed, searched and written up, with each line linked back to the sound.</p>
-<h2>Worked example: leaving a job</h2>
-<p>A made-up case. Jamie is changing roles and has 14 recordings on a Galaxy phone. Jamie first asks which ones the company wants and which should be deleted. Nine project meetings are copied over USB to the team's approved laptop and checked. Three personal memos are shared to Jamie's own drive. Two one-to-ones are deleted after the manager confirms. Only then is the phone reset.</p>
-<p>If the next step is turning the audio into text, see <a href="transcribe-m4a-to-text.html">how to transcribe M4A to text</a>.</p>
-<h2>Tidy up both ends</h2>
-<p>Once the copies are checked, decide what stays. Delete duplicates in Downloads, sent email attachments you no longer need, and old copies on borrowed computers. Keep one master copy in a known place, and a second only if losing it would matter.</p>
-<h2>Sharing with a colleague</h2>
-<p>Send the file only to people who knew the meeting was recorded or have a real need to hear it. Say what it is and how long they should keep it:</p>
-<blockquote class="copy">Attached is the recording of Tuesday's supplier meeting. It's for the three of us only. Please delete it once the order is confirmed.</blockquote>
-<p>Finally, note where the master copy lives in the meeting notes themselves. In six months you, or whoever takes over, will look there first.</p>
+<h2>If your recordings are in VoiceVault</h2>
+<p>You won't find them in a file manager. They're encrypted on the phone and other apps can't open them. For a meeting recorded in the app, <b>Save a copy of the audio</b> in the meeting's menu writes an M4A file where you choose, and you can share the meeting as text; both are free. PDF, Word and backup to your own Google Drive are in the one-time US$19.99 upgrade, and we'd set up that backup before changing phones. It works the other way too: import MP3, M4A, WAV, FLAC or Opus files from another recorder, and VoiceVault writes them out, makes them searchable, and links each line to the moment it was said.</p>
+<h2>Example: leaving a job</h2>
+<p>A made-up case. Jamie has 14 recordings on a Galaxy phone and hands it back on Friday. Jamie asks the manager which ones the company wants. Nine project meetings go by cable to the team's approved laptop: nine on the phone, nine on the laptop, and the longest plays to the end. Three are personal memos, which Jamie shares to a personal drive. Two are one-to-ones that the manager confirms can go. Jamie deletes those, checks the file manager's bin, and only then resets the phone.</p>
+<p>When you pass a file on, say what it is and how long to keep it:</p>
+<blockquote class="copy">Attached is the recording of Tuesday's supplier meeting. Everyone in it knew it was being recorded. It's for the three of us only. Please delete it once the order is confirmed.</blockquote>
+<p>For material that shouldn't touch a cloud service at all, use the cable, and see <a href="keep-meetings-off-the-cloud.html">keeping meetings off the cloud</a>. If the next job is turning audio into words, see <a href="transcribe-m4a-to-text.html">transcribing M4A files</a>.</p>

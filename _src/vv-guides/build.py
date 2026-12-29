@@ -38,6 +38,7 @@ th{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink2
 blockquote.copy{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:10px 0 24px;font-size:17px}
 .topics{margin:18px 0 6px}.topics a{display:inline-block;margin:0 14px 8px 0}
 article input[type=number]{font:inherit;color:inherit;width:100%;max-width:260px;padding:10px 14px;margin-top:4px;border:1px solid var(--line);border-radius:12px;background:#fff}
+article button{font:inherit;font-size:16px;font-weight:600;color:#fff;background:var(--violet);border:0;border-radius:999px;padding:12px 24px;margin:0 8px 8px 0;cursor:pointer}article button+button{background:#fff;color:var(--ink);border:1px solid var(--line)}
 .note{font-size:15px;color:var(--ink2)}
 .disclose{font-size:15px;color:var(--ink2);background:rgba(109,74,255,.07);border-radius:14px;padding:14px 18px;margin:0 0 26px}
 .cta{background:#121214;color:#fff;border-radius:26px;padding:30px;margin:44px 0;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
@@ -144,7 +145,7 @@ for g in guides:
             + (f'<h2>Sources</h2><ul class="sources">{sources}</ul><p class="note">{g.get("note", "Prices and features were checked on 31 October 2026 and change often; check each provider before you buy.")}</p>' if sources else "")
             + f'</article><h2 style="font-size:24px;margin-top:40px">More guides</h2><div class="more">{others}</div>')
     schema = [{"@context": "https://schema.org", "@type": "Article", "headline": g["h1"], "description": g["description"],
-               "dateModified": g.get("updated", UPDATED), "datePublished": g.get("published", g.get("updated", UPDATED)), "mainEntityOfPage": url, "image": "https://azai.ca/voicevault/og-v13.jpg",
+               "dateModified": max(g.get("updated", UPDATED), g.get("published", "")), "datePublished": g.get("published", g.get("updated", UPDATED)), "mainEntityOfPage": url, "image": "https://azai.ca/voicevault/og-v13.jpg",
                "author": {"@type": "Organization", "name": "Kan Canada Trading Corp."},
                "publisher": {"@type": "Organization", "name": "Kan Canada Trading Corp.", "url": "https://azai.ca/"}},
               {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
@@ -169,7 +170,7 @@ open(os.path.join(OUT, "index.html"), "w").write(page("Meeting notes guides for 
 # Sitemap: one entry per published guide
 sm = os.path.join(HERE, "..", "..", "sitemap.xml"); x = open(sm).read()
 for g in guides:
-    u, d = SITE + g["slug"] + ".html", g.get("updated", UPDATED)
+    u, d = SITE + g["slug"] + ".html", max(g.get("updated", UPDATED), g.get("published", ""))
     if u in x: x = re.sub(rf"(<loc>{re.escape(u)}</loc>\s*<lastmod>)[^<]+", rf"\g<1>{d}", x)
     else: x = x.replace("</urlset>", f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{d}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>\n</urlset>")
 open(sm, "w").write(x)

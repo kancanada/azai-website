@@ -4,112 +4,146 @@
  "updated": "2026-12-28",
  "title": "How to Summarize a Meeting Transcript | VoiceVault",
  "h1": "How to summarize a meeting transcript",
- "description": "A method for turning a long transcript into a short, accurate summary, by hand or with AI, plus the errors to look for before sending.",
- "minutes": 4,
- "answer": "Don't condense from the top down. First mark every decision, commitment and open question, then group them by topic, then write the summary from those marks. For long transcripts, work in sections and merge them. Before sending, check owners, dates, numbers and reversals against the transcript, and play the audio where it matters.",
- "disclose": "We make VoiceVault, which writes meeting recaps on an Android phone. The method here works by hand or with any tool.",
- "note": "The cited study was checked on 28 December 2026. It tested models from 2023 on question answering, not current tools on meeting transcripts.",
+ "description": "Turn a long meeting transcript into a one-page summary by hand or with AI, with a template, a worked example and the errors to look for.",
+ "answer": "Mark every sentence where someone decides, promises, refuses or gives a date. Sort those lines into decided, to do and not decided, then write one sentence for each and keep the time next to it. If you use AI, ask for the exact words behind each line, then ask what it left out. Missing points are the fault to look for first.",
+ "disclose": "We make VoiceVault, which writes meeting recaps on Android phones. We haven't tested the other tools side by side; details come from their own help pages.",
+ "note": "The research papers and the Microsoft, Google, Zoom, OpenAI and Anthropic help pages were checked on 28 December 2026. Most of the studies used models from 2023 and 2024.",
  "related": [
   "chatgpt-meeting-notes-prompt",
   "claude-meeting-notes",
   "meeting-summary-template",
   "meeting-recap-email",
-  "meeting-action-items"
+  "meeting-minutes-vs-meeting-notes"
  ],
  "faq": [
   [
+   "What is a meeting transcript?",
+   "A written record of everything that was said, in order, usually with times and sometimes with speaker names. A summary is what you make from it."
+  ],
+  [
+   "Should minutes be a transcript?",
+   "No. Minutes record what was decided and who does what. Keep the transcript as a working document unless your rules say otherwise."
+  ],
+  [
    "How long should the summary be?",
-   "Short enough to read on a phone. Often five to ten lines for a one hour meeting, with the transcript available for anyone who wants detail."
+   "Aim for one page for an hour. If it won't fit, write a separate summary for each agenda item instead of squeezing decisions out."
   ],
   [
-   "Should I send the transcript with it?",
-   "Usually not by default. It contains asides people didn't expect to circulate. Share it only if everyone knows that's the practice."
-  ],
-  [
-   "Can I summarize without listening again?",
-   "For most lines, yes. Listen again for anything involving money, dates, names or a commitment on someone's behalf."
-  ],
-  [
-   "What if the transcript has no speaker names?",
-   "Use the content and your memory, and write 'owner not confirmed' where you can't tell. Ask in the follow-up."
+   "Can I summarize a meeting without a transcript?",
+   "From your notes, yes, but do it the same day and mark what you aren't sure of. Ask one other person to read it before it goes out."
   ]
  ],
  "sources": [
   [
-   "Liu et al.: Lost in the Middle, how language models use long contexts (arXiv 2307.03172)",
+   "Kirstein et al. (2024): What's under the hood, meeting summarization errors",
+   "https://arxiv.org/html/2404.11124v2"
+  ],
+  [
+   "Kirstein et al. (2025): error detection in meeting summaries",
+   "https://arxiv.org/html/2407.11919v1"
+  ],
+  [
+   "Asthana et al.: LLM-powered meeting recap, Microsoft",
+   "https://arxiv.org/html/2307.15793v3"
+  ],
+  [
+   "Zhong et al. (2021): QMSum",
+   "https://arxiv.org/abs/2104.05938"
+  ],
+  [
+   "Hu et al. (2023): MeetingBank",
+   "https://arxiv.org/abs/2305.17529"
+  ],
+  [
+   "Liu et al. (2023): Lost in the Middle",
    "https://arxiv.org/abs/2307.03172"
+  ],
+  [
+   "Microsoft Support: Copilot in Teams meetings",
+   "https://support.microsoft.com/en-US/teams/copilot/catch-up-on-meetings-with-microsoft-365-copilot-in-teams"
+  ],
+  [
+   "Microsoft Support: download live transcripts in Teams",
+   "https://support.microsoft.com/teams/meetings/start-stop-and-download-live-transcripts-in-microsoft-teams-meetings"
+  ],
+  [
+   "Google Meet Help: Take notes for me",
+   "https://support.google.com/meet/answer/14754724"
+  ],
+  [
+   "Zoom Support: Meeting Summary",
+   "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0058013"
+  ],
+  [
+   "OpenAI Help: file uploads FAQ",
+   "https://help.openai.com/en/articles/8555545-file-uploads-faq"
+  ],
+  [
+   "Claude Help Center: upload files",
+   "https://support.claude.com/en/articles/8241126-upload-files-to-claude"
   ]
- ]
-}
--->
-<p>An hour of talk is many pages of text, most of it people finding their way to a point. Your reader wants the point. The trick is to pull out the pieces before you write any sentences.</p>
+ ],
+ "minutes": 6
+}-->
+<p>An hour of talk makes a transcript of roughly 9,000 words, and nobody who missed the meeting will read it. They want to know what was settled, what they have to do, and what's still undecided. You can get there by hand in three passes or with an AI tool in a few minutes. Either way, the risk is the same: the summary reads well and something important isn't in it.</p>
 
-<h2>The method: mark, sort, write</h2>
-<h3>1. Mark</h3>
-<p>Skim the transcript and tag lines with one letter. Skip everything else.</p>
+<h2>What the summary should look like</h2>
+<blockquote class="copy">[Meeting], [date]<br><br>Result: [one or two sentences someone could repeat]<br><br>Decided<br>- [decision] ([who agreed], [time])<br><br>To do<br>- [name]: [task] by [date] ([time])<br><br>Not decided<br>- [question]: [what it's waiting for]<br><br>Numbers and dates to rely on<br>- [figure or date, and who gave it]</blockquote>
+<p>Leave out the discussion unless someone needs the reasons. Keep the times: they let a reader go back to the exact moment. For versions by meeting type, see the <a href="meeting-summary-template.html">meeting summary templates</a>.</p>
+
+<h2>By hand: mark, sort, write</h2>
+<p><b>Pass one, mark.</b> Skim from start to finish without writing. Highlight only sentences where somebody decides, promises, refuses, or gives a number or date. Search helps: "I'll", "we'll", "by", "agreed", "let's", "actually", "instead".</p>
+<p><b>Pass two, sort.</b> Move each marked line under Decided, To do or Not decided. If two lines disagree, the later one normally wins, but read what's between them.</p>
+<p><b>Pass three, write.</b> Turn each into one sentence of your own. Write the result last, when you know what it is.</p>
+
+<h3>Worked example</h3>
+<p>A made-up transcript, three moments from one meeting:</p>
+<blockquote class="copy">[08:20] Ines: Let's go with the 14th for the launch.<br>[08:26] Raj: Works for me.<br>[31:05] Lee: I'll get the price list to you, probably Thursday.<br>[47:50] Raj: Actually, the printer can't do the 14th. The 21st?<br>[47:58] Ines: The 21st, then. Has anyone told the venue?<br>[48:03] Lee: Not yet.</blockquote>
+<blockquote class="copy">Result: The launch moves to the 21st because the printer can't make the 14th.<br><br>Decided<br>- Launch on the 21st, not the 14th (Ines and Raj, 47:58)<br><br>To do<br>- Lee: send the price list, probably Thursday (31:05)<br><br>Not decided<br>- Who tells the venue about the new date (48:03)</blockquote>
+<p>Three things could have gone wrong. Stopping at minute eight gives the wrong date. Dropping "probably" makes a firm promise out of a soft one. And the venue is a job without an owner, which is the line this team most needs to see.</p>
+
+<h2>With AI: ask for evidence, then for what's missing</h2>
+<blockquote class="copy">Summarize this meeting transcript for [reader]. Use these headings: Result, Decided, To do, Not decided. For every line, give the time and the exact words it's based on. If an owner or date wasn't said, write "not stated". If something was changed later in the meeting, give the final version and mention the change.</blockquote>
+<blockquote class="copy">Now read the transcript again and list anything decided, promised, refused or changed that isn't in your summary.</blockquote>
+<p>Don't skip the second one. Researchers <a href="https://arxiv.org/html/2404.11124v2">went through summaries of 35 meetings by hand</a>. With GPT-3.5, asked for nothing more than a TL;DR of each chunk of the meeting, 34 of the 35 were missing information. Five contained something invented. Those are older models, and the summaries were short, which forces things out. But it tells you where to look: people worry about AI making things up, and the more common fault was silence.</p>
+<p>Can you ask the AI to check itself? It's worth doing, with limits. When <a href="https://arxiv.org/html/2407.11919v1">GPT-4 Turbo was asked to find known mistakes in 200 meeting summaries</a>, it was right about 89% of the time on average, but only about 72% on invented content. It also flagged some things that were fine.</p>
+<p>Longer prompts for each tool are in our guides to <a href="chatgpt-meeting-notes-prompt.html">ChatGPT</a> and <a href="claude-meeting-notes.html">Claude</a>.</p>
+
+<h2>Use what you already have</h2>
 <div class="table"><table>
-<tr><th>Tag</th><th>Meaning</th><th>Words that signal it</th></tr>
-<tr><td>D</td><td>Decision</td><td>"let's go with", "agreed", "we're not doing"</td></tr>
-<tr><td>A</td><td>Action</td><td>"I'll", "can you", "by Friday"</td></tr>
-<tr><td>Q</td><td>Open question</td><td>"we don't know", "who has"</td></tr>
-<tr><td>R</td><td>Risk or objection</td><td>"my worry is", "unless"</td></tr>
-<tr><td>X</td><td>Reverses something earlier</td><td>"actually", "scratch that"</td></tr>
+<tr><th>You use</th><th>Where the summary comes from</th><th>What you need</th></tr>
+<tr><td>Teams</td><td><a href="https://support.microsoft.com/en-US/teams/copilot/catch-up-on-meetings-with-microsoft-365-copilot-in-teams">Copilot, in the meeting chat or the Recap tab</a></td><td>A Microsoft Copilot licence, and a transcript of the meeting. Teams Premium also includes an AI recap. Without Copilot, <a href="https://support.microsoft.com/teams/meetings/start-stop-and-download-live-transcripts-in-microsoft-teams-meetings">organizers can download the transcript</a> as a Word or .vtt file from Recap</td></tr>
+<tr><td>Google Meet</td><td><a href="https://support.google.com/meet/answer/14754724">Take notes for me</a>, using Gemini</td><td>An eligible Workspace edition or Google AI plan</td></tr>
+<tr><td>Zoom</td><td><a href="https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0058013">Meeting Summary</a></td><td>Zoom's help page lists a licensed user on Workplace Pro or higher</td></tr>
+<tr><td>Only a text file, no budget</td><td>ChatGPT takes <a href="https://help.openai.com/en/articles/8555545-file-uploads-faq">documents on its free plan</a>, three uploads a day. Claude takes <a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude">Word, PDF and text files</a></td><td>Permission to put the meeting there</td></tr>
+<tr><td>Only audio</td><td>Transcribe it first</td><td>A tool that keeps times, so you can check</td></tr>
 </table></div>
-<h3>2. Sort</h3>
-<p>Group tags by topic, not by time. Apply every X: keep the final position, delete the old one.</p>
-<h3>3. Write</h3>
-<blockquote class="copy">[Meeting], [date]<br>In one line: [what changed]<br><br>Decided:<br>- [decision] (because [reason, if given])<br><br>Doing:<br>- [owner]: [task], by [date or "no date yet"]<br><br>Still open:<br>- [question], [who will find out or "no owner yet"]</blockquote>
+<p>Checked on 28 December 2026. We don't rank them, because we haven't tested them side by side.</p>
 
-<h2>Worked example</h2>
-<p>Made-up extract:</p>
-<blockquote class="copy">Ines: So the newsletter goes out the first of the month.<br>Raj: The photos won't be ready. Honestly my worry is we rush it.<br>Ines: Okay, actually, make it the eighth. Can you get the photos by the third?<br>Raj: Should be able to.<br>Lee: Are we still doing the reader survey? No idea who has last year's.</blockquote>
-<p>Summary:</p>
-<blockquote class="copy">Decided: newsletter moves to the 8th (photos not ready for the 1st).<br>Doing: Raj, photos by the 3rd (Raj said "should be able to").<br>Still open: reader survey, and who has last year's version. No owner yet.</blockquote>
-<p>Note what stayed: the reason, the hedge and the gap. Note what went: the first date, which was overtaken.</p>
-
-<h2>Long transcripts</h2>
-<p>For anything over about half an hour, don't feed it all to a tool in one go and trust the result. A 2023 study, <i>Lost in the Middle</i>, found that the language models it tested used information at the start and end of long inputs better than information in the middle. Newer models may do better, but the habit is cheap:</p>
+<h2>When the transcript is very long</h2>
+<p>Length causes two separate problems. The first is that one short summary can't hold a long meeting. The team behind <a href="https://arxiv.org/abs/2104.05938">QMSum, a research set of 232 meetings</a>, argued exactly that, and built it around questions instead: find the relevant part, then summarize that part. The second is that models can lose the middle. In <a href="https://arxiv.org/abs/2307.03172">a well-known 2023 study</a>, they answered best when the fact they needed was near the beginning or end of a long input. That was on question answering with models since replaced, so treat it as a reason to check the middle, not as proof that yours fails there.</p>
+<p>What to do:</p>
 <ol>
-<li>Cut by agenda item, or every 15 minutes or so, at a topic change.</li>
-<li>Summarize each piece into the same four headings.</li>
-<li>Merge, asking specifically for points that later sections changed.</li>
-<li>Pick one item from the middle of the meeting and confirm it survived.</li>
+<li>Cut the transcript where the agenda item changes, not every so many pages. Researchers working with <a href="https://arxiv.org/abs/2305.17529">long city council meetings</a> also split them into segments first.</li>
+<li>Summarize each part with the same headings.</li>
+<li>Merge the lists. Look for items in two parts with different dates or owners, and keep the later one after reading both.</li>
+<li>Ask one direct question per agenda item: "What was decided about the budget?" If the answer isn't in your summary, add it.</li>
 </ol>
 
-<h2>Errors to look for</h2>
+<h2>Errors worth looking for</h2>
 <ul>
-<li><b>Proposal reported as decision.</b> The most common, and the most awkward.</li>
-<li><b>Wrong owner.</b> "Someone should" becomes a named person.</li>
-<li><b>Lost "not".</b> Check every refusal.</li>
-<li><b>Firmed-up hedge.</b> "Should be able to" becomes "will".</li>
-<li><b>Old version kept</b> after a reversal.</li>
-<li><b>Number or name drift</b> from the transcript itself; replay those.</li>
-<li><b>Missing dissent.</b> If someone objected, say so briefly and fairly.</li>
+<li><b>A changed mind.</b> The first decision is in, the reversal isn't.</li>
+<li><b>A suggestion promoted to a decision.</b> "We could" has become "we will".</li>
+<li><b>The wrong owner.</b> Especially when the transcript has no speaker names.</li>
+<li><b>A lost condition.</b> "If legal agrees" has gone.</li>
+<li><b>Wrong pronouns or names.</b> In <a href="https://arxiv.org/html/2307.15793v3">a small Microsoft study</a>, where seven employees tried a prototype recap tool, built on older models than today's chatbots, on their own meetings, four found their names paired with the wrong pronoun.</li>
+<li><b>True, but not useful to this reader.</b> In the same study, six of the seven saw highlights that didn't matter to them. Name the reader in your prompt.</li>
 </ul>
-
-<h2>Clean the transcript just enough</h2>
-<p>You don't need to proofread every line before summarizing. Fix only what would change a fact:</p>
-<ul>
-<li>Names of people, products and clients that came out wrong.</li>
-<li>Numbers and dates, checked against audio or a document.</li>
-<li>Speaker labels on lines that contain a commitment.</li>
-<li>Gaps marked [unclear] where a decision seems to be hiding.</li>
-</ul>
-<p>Leave fillers, false starts and typos alone. They won't appear in your summary, and polishing them can easily take longer than the meeting did.</p>
-
-<h2>By hand or with a tool?</h2>
-<p>By hand works well for a short meeting you attended: you already know what mattered, and tagging takes a few minutes. A tool earns its place when the meeting was long, you weren't there for all of it, or you have several in a row. Either way the judgment stays with you. Software can find sentences that look like decisions; it can't know that the person who said "agreed" had no authority to agree, or that a topic was dropped because everyone could see the manager didn't want it.</p>
+<p>Start with anything that costs money, moves a date or gives somebody work. Those are the lines to compare with the recording.</p>
 
 <!--CTA-->
-<h2>Cut to fit the reader</h2>
-<p>The same marks give you different summaries. A manager who wasn't there needs decisions, risks and anything they must approve. The people who attended need actions and dates. A client needs what you'll deliver and what you need from them, with internal debate left out. Write the long version once, then trim copies; don't rewrite from the transcript each time, or the versions will drift apart.</p>
-<blockquote class="copy">For a manager:<br>Changed: [one line]<br>Need from you: [approval or nothing]<br>Risk: [one line]</blockquote>
+<h2>Let the phone do the writing up</h2>
+<p>If the meeting is in a room, or on speaker, VoiceVault can take this job on. It's our Android app. It records, transcribes on the phone, then writes the decisions, next steps and dates, and you tap any line to hear where it came from. Recaps are included for your first three meetings, and unlimited ones cost US$19.99 once. You can also import an audio file. It can't join a Teams, Zoom or Meet call or label speakers, so for a remote meeting use the tool built into the call.</p>
 
-<h2>Letting the phone do the first pass</h2>
-<p>VoiceVault, our app for Android 10 and newer, takes on the writing up: it records the meeting and drafts decisions, next steps and dates on the phone, in the meeting's language. Every line plays the moment it was said, so the checks above become a few taps. It drafts the follow-up for you to edit and send. Recaps and follow-ups are free for your first three meetings, then US$19.99 once. Read the draft as you would a colleague's: it can be wrong, and it doesn't know who was speaking.</p>
-
-<h2>A last read</h2>
-<p>Read your summary as the person who missed the meeting. Can they tell what changed, what they must do and by when? Read it again as the person who disagreed. Would they accept it as fair? If either answer is no, fix that line before you polish any other.</p>
-
-<h2>Send it while it's fresh</h2>
-<p>Send the same day with one line asking for corrections by a set time. A short summary that three people correct beats a long one nobody opens. Ready-made shapes are in our <a href="meeting-summary-template.html">meeting summary templates</a> and <a href="meeting-recap-email.html">recap email examples</a>. To use an AI assistant for the drafting, start from <a href="chatgpt-meeting-notes-prompt.html">these prompts</a>.</p>
+<h2>Before you send it</h2>
+<p>Say it's a summary, and give people a way to correct it: "Tell me by tomorrow if I have anything wrong." Send it to those who were there first if the topic is sensitive. Keep the transcript until the actions are done, then follow your workplace's rule on deleting it. The message itself is covered in <a href="meeting-recap-email.html">how to write a recap email</a>.</p>

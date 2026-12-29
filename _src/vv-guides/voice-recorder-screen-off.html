@@ -4,11 +4,11 @@
  "updated": "2026-12-28",
  "title": "Android Voice Recorder Stops When Screen Is Off | VoiceVault",
  "h1": "How to keep a voice recorder running with the screen off",
- "description": "Why Android recordings stop when the screen locks, the battery settings for Pixel, Samsung and Motorola, and a two-minute test to prove the fix.",
- "minutes": 4,
- "answer": "Recordings usually stop with the screen off because the phone restricts the app in the background to save battery. Give your recorder unrestricted battery use (and on Samsung add it to Never sleeping apps), don't swipe it away from recent apps, then test: record, lock the phone for five minutes, and play it back.",
+ "description": "Yes, Android can record with the screen off. The battery setting to change on Samsung, Pixel, Motorola and Xiaomi, and a test that proves it worked.",
+ "minutes": 5,
+ "answer": "Yes, Android can record audio with the screen off. If yours stops, open Settings, Apps, your recorder, Battery, and choose Unrestricted; on Samsung also add it to Never sleeping apps. Start recording with the screen on, then lock the phone. Test it unplugged and lying still for 30 minutes, because that is when power saving takes hold.",
  "disclose": "We make VoiceVault, an Android recorder and note taker, which appears below as one option. Steps for other products come from their makers' help pages; we haven't tested them hands-on.",
- "note": "Menu steps and limits were checked against the pages below on 28 December 2026. Names and options vary by phone, app version and Android version.",
+ "note": "Menu steps were checked against Samsung, Google, Motorola and Xiaomi support pages, and the explanations against Android's developer documentation, on 28 December 2026. Menus vary by model and software version.",
  "related": [
   "android-recording-stops-by-itself",
   "how-long-can-android-record",
@@ -18,29 +18,25 @@
  ],
  "faq": [
   [
-   "Does recording with the screen off save battery?",
-   "Yes, in general the screen is a significant battery user, so letting it sleep helps during a long recording, provided the app keeps running."
+   "Can I start a recording from the lock screen?",
+   "It depends on the app and phone. The safer habit is to unlock, start in the open app, see the timer move, and then lock."
   ],
   [
-   "Is it safe to set an app to unrestricted battery?",
-   "It lets the app run more in the background, which can use more battery. Do it for a recorder you trust and use, not for everything."
+   "Is it safe to set an app to Unrestricted?",
+   "It lets the app do more in the background, which <a href=\"https://developer.android.com/topic/performance/background-optimization\">might use more battery</a>. Do it for a recorder you trust, not for everything."
   ],
   [
-   "Should I just keep the screen on instead?",
-   "As a one-off, a longer screen timeout and a charger will work. It's a fallback, since the battery setting fixes the cause."
+   "Can I record when the phone is switched off?",
+   "No. Screen off and locked is fine; powered off is not. If the battery dies mid-meeting, you may lose the file as well, so charge first."
   ],
   [
-   "Can people tell my phone is recording with the screen off?",
-   "Don't count on it, which is why you should tell them. Android shows a microphone indicator on your own screen, not to the room."
+   "Will people know my phone is recording if the screen is dark?",
+   "No, so tell them. The <a href=\"https://support.google.com/android/answer/13532937?hl=en\">green microphone indicator</a> appears on your own screen, not to the room."
   ]
  ],
  "sources": [
   [
-   "Google: Manage battery usage for apps on Pixel",
-   "https://support.google.com/pixelphone/answer/7015477?hl=en"
-  ],
-  [
-   "Samsung US: Voice Recorder with Galaxy AI",
+   "Samsung US: Use Voice Recorder (Prevent recordings from stopping)",
    "https://www.samsung.com/us/support/answer/ANS10000942/"
   ],
   [
@@ -48,71 +44,105 @@
    "https://www.samsung.com/ca/support/mobile-devices/galaxy-phone-sleeping-apps/"
   ],
   [
-   "Motorola: Extend battery life",
+   "Google: Battery optimization on Pixel",
+   "https://support.google.com/pixelphone/answer/7015477?hl=en"
+  ],
+  [
+   "Google: Create a recording on Pixel",
+   "https://support.google.com/pixelphone/answer/16267367?hl=en"
+  ],
+  [
+   "Motorola: Extend battery life (Android 17)",
    "https://help.motorola.com/hc/3659/17/global/en-us/CGd0e521.html"
+  ],
+  [
+   "Xiaomi: Background autostart on the 14T Pro",
+   "https://www.mi.com/uk/support/faq/details/KA-507611/"
+  ],
+  [
+   "Don't Kill My App: OnePlus",
+   "https://dontkillmyapp.com/oneplus"
+  ],
+  [
+   "Android Developers: Foreground service types",
+   "https://developer.android.com/develop/background-work/services/fgs/service-types"
   ],
   [
    "Android Developers: Sharing audio input",
    "https://developer.android.com/media/platform/sharing-audio-input"
+  ],
+  [
+   "Android Developers: Background optimization",
+   "https://developer.android.com/topic/performance/background-optimization"
+  ],
+  [
+   "Android Open Source Project: Doze",
+   "https://source.android.com/docs/core/power/platform_mgmt"
+  ],
+  [
+   "Android Developers: Restrictions on starting services from the background",
+   "https://developer.android.com/develop/background-work/services/fgs/restrictions-bg-start"
+  ],
+  [
+   "Zhidkov et al. 2018: Smartphone power use in background audio recording",
+   "https://www.mdpi.com/2571-5577/1/1/8"
+  ],
+  [
+   "Google: Check if your camera or microphone is on",
+   "https://support.google.com/android/answer/13532937?hl=en"
   ]
  ]
 }-->
-<p>You recorded a 50-minute meeting, put the phone face up on the table, and found nine minutes of audio. Nothing warned you. This is common on Android and usually fixable in a couple of minutes.</p>
-<h2>Why it happens</h2>
-<p>Android lets a recording app keep using the microphone in the background when the app is set up to do that and shows a notification. On top of that, phone makers add battery savers that can restrict or put apps to sleep. When your screen goes off, those savers get to work. A well-built recorder can still be stopped by an aggressive setting.</p>
-<h2>Fix it on your phone</h2>
-<h3>Pixel and similar</h3>
-<ol>
-<li>Settings, Apps, See all apps, then your recorder.</li>
-<li>Tap <b>App battery usage</b>, then <b>Allow background usage</b>.</li>
-<li>Make sure it's allowed. If Optimized still stops it, choose <b>Unrestricted</b> where offered.</li>
-</ol>
+<p>You put the phone down at the start of a 50-minute meeting, the screen went dark, and the file you got back is nine minutes long. This is common enough that <a href="https://www.samsung.com/us/support/answer/ANS10000942/">Samsung has a help section for it</a>, and its suggested fix is one battery setting.</p>
+<h2>Change this setting first</h2>
 <h3>Samsung Galaxy</h3>
 <ol>
-<li>Settings, Apps, your recorder, Battery, then <b>Unrestricted</b>.</li>
-<li>Settings, Battery, <b>Background usage limits</b> (on older models, Battery and device care, then Battery first).</li>
-<li>Tap <b>Never sleeping apps</b>, then +, and add the recorder. Check it isn't under Sleeping or Deep sleeping apps.</li>
+<li>Open <b>Settings</b>, <b>Apps</b>, then your recorder.</li>
+<li>Tap <b>Battery</b>, then <b>Unrestricted</b>.</li>
 </ol>
-<h3>Motorola</h3>
-<p>On models that have it, open Settings, Battery, <b>Manage background apps</b> and allow the recorder.</p>
-<h3>Other makers</h3>
-<p>Menus differ a lot. Press and hold the app icon, tap App info, and look for a Battery entry. Choose the least restrictive option. Some phones also have a separate auto-launch or background permission; search Settings for "background" or check your maker's support site.</p>
-<h2>Also check these</h2>
-<ul>
-<li><b>Don't swipe the recorder away</b> from recent apps while it's running. On some phones that closes it.</li>
-<li><b>Turn off Battery Saver</b> for the meeting.</li>
-<li><b>Look for the recording notification.</b> If it disappears, recording has probably stopped.</li>
-<li><b>Recheck after updates.</b> A system update can change battery settings.</li>
-</ul>
-<h2>Prove it works</h2>
+<p>That is <a href="https://www.samsung.com/us/support/answer/ANS10000942/">Samsung's own fix</a> for Voice Recorder files that end early when the screen locks. For any other recorder, also open Settings, <b>Battery</b>, <b>Background usage limits</b>, tap <b>Never sleeping apps</b> and add it. Samsung says <a href="https://www.samsung.com/ca/support/mobile-devices/galaxy-phone-sleeping-apps/">Deep sleeping apps never run in the background</a>, so make sure your recorder isn't in that list. On older models the path starts at Battery and device care.</p>
+<h3>Pixel</h3>
 <ol>
-<li>Unplug the phone, since charging can change how battery limits behave.</li>
-<li>Start recording and say the time.</li>
-<li>Lock the screen and leave the phone alone for at least 10 minutes.</li>
-<li>Unlock, say the time again, stop.</li>
-<li>Check the length matches and the middle has sound.</li>
+<li>Open <b>Settings</b>, <b>Apps</b>, <b>See all apps</b>, then your recorder.</li>
+<li>Tap <b>App battery usage</b>, then <b>Allow background usage</b>.</li>
+<li>Google recommends <a href="https://support.google.com/pixelphone/answer/7015477?hl=en">Optimized</a> for most apps. If your recorder still stops, switch it to Unrestricted.</li>
 </ol>
-<p>A made-up result: started 2:00, stopped 2:12, file length 3:40. That phone cut the app off under four minutes in. After setting Unrestricted and Never sleeping, the repeat test gives 12:05 for a 12-minute run. Now trust it.</p>
-<p>If your test passes but real meetings still fail, the cause may be a call, storage or another app using the microphone. See <a href="android-recording-stops-by-itself.html">why Android recordings stop by themselves</a>.</p>
-<h2>Which setting did what</h2>
+<p>Google's own Recorder should need none of this. Its help page says it <a href="https://support.google.com/pixelphone/answer/16267367?hl=en">records even if the screen goes to sleep</a>.</p>
+<h3>Motorola</h3>
+<p>Settings, <b>Battery</b>, <b>Manage background apps</b>, <b>Background use</b>, <b>Smart use</b>, choose the recorder, then <b>Always allow</b>. Motorola says the menu is <a href="https://help.motorola.com/hc/3659/17/global/en-us/CGd0e521.html">only on models with more than 4 GB of RAM</a>.</p>
+<h3>Xiaomi and OnePlus</h3>
+<p>On the Xiaomi 14T Pro, Xiaomi's steps are Settings, Apps, Permissions, <a href="https://www.mi.com/uk/support/faq/details/KA-507611/">Background autostart</a>. We couldn't find an official OnePlus page. The volunteer-run site Don't Kill My App says OnePlus phones may <a href="https://dontkillmyapp.com/oneplus">switch the battery setting back by themselves</a>, and suggests also locking the app in the recent apps view. It's a collection of user and developer reports, some of them about older models.</p>
+<h2>What is happening when the screen goes off</h2>
+<p>Three separate things can act on your recorder. Knowing which one you have saves a lot of tapping.</p>
+<h3>1. The app isn't built for it</h3>
+<p>Android gives recorders a proper way to carry on: a "microphone" service, meant for <a href="https://developer.android.com/develop/background-work/services/fgs/service-types">apps such as voice recorders that keep capturing in the background</a>. It comes with a notification you can see. An app that doesn't use it <a href="https://developer.android.com/media/platform/sharing-audio-input">receives silence once it's in the background</a>. No notification while recording is a bad sign, and no battery setting will fix it. Change apps.</p>
+<h3>2. You, or the phone, restricted it</h3>
+<p>Android's battery page offers Unrestricted, Optimized and Restricted. Restricted isn't just a gentler Optimized. Android's documentation says it <a href="https://developer.android.com/topic/performance/background-optimization">fully prevents an app from running in the background</a>, and on standard Android 9 and later it strips a running recorder of the very service described above. The phone may also suggest restricting an app it thinks is using too much power, so you may have agreed to this months ago without connecting the two.</p>
+<h3>3. The phone thinks nobody is using it</h3>
+<p>Android's deepest power saving, called Doze, starts when the phone is <a href="https://source.android.com/docs/core/power/platform_mgmt">unplugged, lying still, with the screen off</a> for a while. That is an exact description of a phone on a meeting table. It's also why a quick test in your hand proves little: picking the phone up ends Doze at once. Android's list of what Doze blocks doesn't include a recorder's microphone, so a well-made app should carry on, but poorly made ones can stall here. The useful part is the exception: Doze doesn't start while the phone is charging.</p>
+<h2>A test that copies the real meeting</h2>
+<ol>
+<li>Unplug the phone. Close nothing, change nothing else.</li>
+<li>Start the recorder <b>with the screen on</b>, say the time aloud, then lock the phone.</li>
+<li>Lay it flat on a table and leave it alone for 30 minutes. Don't pick it up to look.</li>
+<li>Unlock, say the time again, stop, and compare the file length with the clock.</li>
+<li>Play ten seconds from the middle. A full-length file can still be silent.</li>
+</ol>
+<p>Starting with the screen on matters. On Android 14 and later, an app usually <a href="https://developer.android.com/develop/background-work/services/fgs/restrictions-bg-start">can't start using the microphone from the background</a>, so begin in the open app rather than trusting a timer or automation.</p>
 <div class="table"><table>
-<tr><th>Setting</th><th>What it affects</th><th>Change it?</th></tr>
-<tr><td>Screen timeout</td><td>How soon the screen sleeps</td><td>Only as a stopgap</td></tr>
-<tr><td>App battery usage</td><td>What this app may do in the background</td><td>Yes, for your recorder</td></tr>
-<tr><td>Never sleeping apps (Samsung)</td><td>Stops the phone putting the app to sleep</td><td>Yes, for your recorder</td></tr>
-<tr><td>Battery Saver</td><td>Restricts the whole phone when on</td><td>Off during the meeting</td></tr>
+<tr><th>Result (made-up times, 30-minute test)</th><th>What it points to</th><th>Do next</th></tr>
+<tr><td>File is 30:04, sound throughout</td><td>Working</td><td>Nothing. Note the setting</td></tr>
+<tr><td>File is 3:40</td><td>App closed soon after the lock</td><td>Unrestricted; check sleeping lists</td></tr>
+<tr><td>File is 30:04, silent after 0:20</td><td>App lost the microphone in the background</td><td>Use a different recorder</td></tr>
+<tr><td>Fine plugged in, short on battery</td><td>Power saving</td><td>Unrestricted, or keep it plugged in</td></tr>
 </table></div>
-<p>Change one thing at a time and retest. If you change five settings at once, you won't know which to restore after the next update, or which to undo if battery life suffers.</p>
-<h2>Why a test on the desk can mislead</h2>
-<p>A phone can behave well for two minutes with the cable in and fail an hour into a real day. Battery limits tend to act after the screen has been off for a while, when the charge is low, or when a saver mode switches itself on. So test unplugged, for longer than feels necessary, and once at a lower battery level. If your phone turns Battery Saver on automatically at a set percentage, check that level before a long afternoon.</p>
-
+<p>If the test passes but real meetings still fail, the cause is probably something that didn't happen in your test: a phone call, another app, or a time limit. Our guide to <a href="android-recording-stops-by-itself.html">recordings that stop by themselves</a> sorts those by symptom.</p>
 <!--CTA-->
-<h2>Recording with VoiceVault</h2>
-<p>VoiceVault, which we make, is designed to record with the screen off and to carry on after a phone call, so you can put the phone down and take part. It then helps with the three jobs left over: finding what was said, writing up decisions and dates, and following up. Battery limits set by your phone apply to every app, ours included, so run the same test with it before a meeting you can't repeat.</p>
-<h2>A habit worth having</h2>
-<p>Ten minutes before an important session, glance at three things: the recording notification appears, the timer moves after you lock and unlock, and there is free storage. For longer sessions, work out the space and power you need with our <a href="how-long-can-android-record.html">recording length guide</a>.</p>
-<h2>If you can't change the settings</h2>
-<p>Work phones are sometimes locked down by IT. Ask whether your recorder can be exempted, and say why: "Recordings of approved meetings stop when the screen locks." Until then, keep the screen on with the longest timeout allowed, plug in, turn brightness down, and place the phone where nobody will pick it up. Glance at the timer at each agenda item. For a very important meeting, have a second person record on their phone too, with the room's knowledge.</p>
-<h2>After the fix</h2>
-<p>Write the two or three settings you changed in a note on your phone. When you get a new phone, restore from backup or install a system update, check them again. That one note saves you finding out the hard way a second time.</p>
-<p>If you share advice with colleagues, tell them the phone model and Android version your fix worked on. The same menus may sit somewhere else on their device, and a test of their own is the only proof.</p>
+<h2>Which recorders are meant to run with the screen off?</h2>
+<p>Google Recorder on Pixel says so on its help page. Samsung Voice Recorder does, with the Unrestricted setting above. VoiceVault, which we make, uses Android's microphone service, shows a notification while it records, and carries on after a phone call. When you stop, it helps with what the meeting left you: finding what was said, writing up decisions and dates, and drafting the follow-up. The phone's battery rules apply to our app as much as any other, so run the same 30-minute test with it.</p>
+<h2>Will it flatten the battery?</h2>
+<p>Usually not in a day of meetings. In a <a href="https://www.mdpi.com/2571-5577/1/1/8">2018 study of 18 Android phones</a>, continuous recording with the screen off drained a full battery in about 40 hours for the middle phone. Three of the 18 couldn't pass 22 hours. These were mid-range and cheap phones, tested with mobile data, Wi-Fi and Bluetooth off, so expect less in real life. A recorder that also transcribes live will use more.</p>
+<h2>If your phone is managed by work</h2>
+<p>IT may have fixed the battery settings. Ask for the recorder to be exempted, and be specific:</p>
+<blockquote class="copy">[App name] stops recording when my screen locks. Could you set its battery use to Unrestricted on my phone? I use it for meetings where everyone has agreed to be recorded.</blockquote>
+<p>Until then, plug the phone in, and set the longest screen timeout you're allowed. For a long session, work out space as well with our <a href="how-long-can-android-record.html">recording length guide</a>.</p>

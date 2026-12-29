@@ -2,41 +2,50 @@
  "order": 100,
  "topic": "Recording on Android",
  "updated": "2026-12-28",
- "title": "Google Recorder App: A Guide for Pixel Owners | VoiceVault",
- "h1": "The Google Recorder app: what it does and where it stops",
- "description": "What Google Recorder does on Pixel: transcription languages, speaker labels, summaries, backup, export options and the limits worth knowing.",
- "minutes": 4,
- "answer": "Recorder is Google's free recording app for Pixel 3 and later and Pixel Tablet. It records, transcribes speech as you go, lets you search the audio and share it as a file or text. Pixel 6 and later add speaker labels (US English), and Pixel 8 and later add summaries for recordings of 5 minutes to 1 hour.",
- "disclose": "We make VoiceVault, an Android recorder and note taker, which appears below as one option. Steps for other products come from their makers' help pages; we haven't tested them hands-on.",
- "note": "Menu steps and limits were checked against the pages below on 28 December 2026. Names and options vary by phone, app version and Android version.",
+ "title": "Google Recorder App: A Guide for Pixel Phones | VoiceVault",
+ "h1": "Google Recorder: what it does, which Pixels have it, and its limits",
+ "description": "Google's Recorder app explained: supported Pixels, languages, the 1-hour summary limit, what leaves the phone, exporting, calls, iPhone and PC.",
+ "minutes": 5,
+ "answer": "Google Recorder is a free app for Pixel 3 and later phones and Pixel Tablet. It records up to 18 hours, turns speech into searchable text as you talk, and lets you share the audio or transcript. Speaker labels need a Pixel 6 or later, and summaries a Pixel 8 or later. There's no iPhone, Samsung or Windows version, but backed-up recordings open in any browser at recorder.google.com.",
+ "disclose": "We make VoiceVault, a recorder and note taker for Android that overlaps with Recorder. This guide is based on Google's help pages; we haven't tested every feature on every Pixel.",
+ "note": "Google's five Recorder help pages and its Google Play listing were opened on 28 December 2026. Google changes models, languages and limits often, so check its page for your phone.",
  "related": [
   "google-recorder-for-any-android",
-  "record-meeting-on-android",
   "transfer-recordings-from-android",
-  "how-long-can-android-record",
+  "record-conversation-on-android",
+  "record-meeting-on-android",
+  "transcribe-meeting-android",
   "voice-recorder-with-transcription"
  ],
  "faq": [
   [
-   "Does Google Recorder upload my recordings?",
-   "Google says recordings stay on the device unless you turn on backup, share them or copy them elsewhere. Summaries run in a secure cloud environment and re-transcribing may process audio on Google servers."
+   "Is Google Recorder free?",
+   "Yes. It's a free Google app for Pixel. If you turn on backup, recordings count towards your Google Account storage, which is shared with Photos, Drive and Gmail and can cost money once it's full."
   ],
   [
-   "How long can one recording be?",
-   "Google's help page says up to 18 hours."
+   "Can Google Recorder record phone calls?",
+   "It isn't the tool for that. Google's instructions for recording calls use the Phone app, on a Pixel 6 or later with Android 14 or later, in supported countries."
   ],
   [
-   "Can it export a Word document or PDF?",
-   "Google's sharing page lists audio files, a .txt transcript, Google Docs, NotebookLM and video clips. From Google Docs you can download other formats."
+   "Where does Google Recorder save files?",
+   "In the app's own private storage. A setting called Access recordings in other apps, on by default with Android 12 or later, also makes copies that file managers can see. Backed-up recordings are at recorder.google.com."
   ],
   [
-   "Can I edit the transcript?",
-   "Yes, one word at a time: touch and hold a word, tap Edit word, change it and save."
+   "Can I use Google Recorder on a PC, Mac or Chromebook?",
+   "You can't record there with it. In a browser you can play, search, rename, share and delete recordings that you've backed up from your Pixel."
+  ],
+  [
+   "Why is there no Summarize button?",
+   "Check the phone (Pixel 8 or later), the language, and the length. Google says summaries support 5 minutes to 1 hour of speech."
   ]
  ],
  "sources": [
   [
-   "Google: Create, edit and delete a recording on Pixel",
+   "TechCrunch: Google's recorder app comes to older Pixel phones (2019)",
+   "https://techcrunch.com/2019/12/05/googles-a-i-powered-voice-recorder-and-transcription-app-comes-to-older-pixel-phones"
+  ],
+  [
+   "Google: Create, edit and delete a recording on your Pixel device",
    "https://support.google.com/pixelphone/answer/16267367?hl=en"
   ],
   [
@@ -44,68 +53,93 @@
    "https://support.google.com/pixelphone/answer/16267698?hl=en"
   ],
   [
-   "Google: Speaker labels in Recorder",
+   "Google: Use speaker labels in a recording",
    "https://support.google.com/pixelphone/answer/16269004?hl=en"
+  ],
+  [
+   "Android Developers Blog: Recorder and Gemini Nano (August 2024)",
+   "https://android-developers.googleblog.com/2024/08/recorder-app-on-pixel-sees-boost-in-engagement-with-gemini-nano.html"
   ],
   [
    "Google: Save and share recordings and transcripts",
    "https://support.google.com/pixelphone/answer/16267696?hl=en"
   ],
   [
-   "Google: Find, back up and manage recordings",
+   "Google: Find, back up and manage recordings on your Pixel device",
    "https://support.google.com/pixelphone/answer/16267668?hl=en"
+  ],
+  [
+   "Google: Use the Phone app to record calls",
+   "https://support.google.com/phoneapp/answer/9803950?hl=en"
   ]
  ]
 }-->
-<p>If you own a Pixel, you already have one of the handier free recorders on Android. Many people use it to capture audio and never notice the search, the sharing options or the settings that decide where the file ends up.</p>
-<h2>The basics</h2>
-<ol>
-<li>Open <b>Recorder</b> and tap <b>Record</b>.</li>
-<li>Tap <b>Pause</b> when you need to, then <b>Resume</b> or stop and save.</li>
-<li>Tap the title to rename it.</li>
-</ol>
-<p>Recording continues when the screen sleeps, with a "Currently recording" notification. To trim, open a recording and use Menu, then Crop &amp; Remove, which saves a new copy.</p>
-<h2>What depends on your Pixel</h2>
+<p>If you have a Pixel, you already have a recorder that writes down what it hears, and <a href="https://techcrunch.com/2019/12/05/googles-a-i-powered-voice-recorder-and-transcription-app-comes-to-older-pixel-phones">it's a free download from Google</a>. It also has limits that you only meet after an important meeting. Here they are first.</p>
+<h2>What works on which Pixel</h2>
 <div class="table"><table>
-<tr><th>Feature</th><th>Needs</th><th>Limits Google states</th></tr>
-<tr><td>Live transcript</td><td>Pixel 3 to 5a</td><td>English (several variants), French, German, Japanese</td></tr>
-<tr><td>Live transcript</td><td>Pixel 6 and later</td><td>Adds languages including Spanish, Italian, Hindi and Mandarin</td></tr>
-<tr><td>Speaker labels</td><td>Pixel 6 and later, including Fold</td><td>US English only</td></tr>
-<tr><td>Summaries</td><td>Pixel 8 and later</td><td>5 minutes to 1 hour of speech; a shorter language list</td></tr>
+<tr><th>Feature</th><th>Needs</th><th>Limit</th></tr>
+<tr><td>Recording</td><td><a href="https://support.google.com/pixelphone/answer/16267367?hl=en">Pixel 3 or later, or Pixel Tablet</a></td><td>18 hours per recording</td></tr>
+<tr><td>Live transcript</td><td>Pixel 3 or later</td><td><a href="https://support.google.com/pixelphone/answer/16267698?hl=en">Pixel 3 to 5a: English, French, German and Japanese. Pixel 6 and later add Spanish, Italian, Hindi and Mandarin</a></td></tr>
+<tr><td>Speaker labels</td><td><a href="https://support.google.com/pixelphone/answer/16269004?hl=en">Pixel 6 or later</a></td><td>US English only</td></tr>
+<tr><td>Summary</td><td><a href="https://support.google.com/pixelphone/answer/16267698?hl=en">Pixel 8 or later</a></td><td>5 minutes to 1 hour of speech, in 7 languages. Spanish isn't one of them.</td></tr>
+<tr><td>Transcribe again</td><td>The app's menu</td><td>Around 40 languages and variants, but may use Google's servers</td></tr>
 </table></div>
-<p>If you speak more than one language in a session, Google says Recorder transcribes the one spoken most. To set the language, tap the user icon, then Recorder settings. For an old recording, open it, tap More, then Transcribe again.</p>
-<h2>Speaker labels</h2>
-<p>Turn them on under the user icon, Recorder settings, Speaker labels. Voices show as Speaker 1, Speaker 2 and so on, and you can rename them from the transcript view with Edit speaker labels. Google notes that voice models may count as biometric data in some places, which is another reason to tell people before you record.</p>
-<h2>Search</h2>
-<p>Open a recording and tap Search. It finds words, and also sounds such as music or applause, with timestamps. From the home screen you can search across recordings.</p>
-<h2>Getting things out</h2>
+
+<h2>How to use it</h2>
+<ol>
+<li>Tell people you're recording and get a yes.</li>
+<li>Open <b>Recorder</b> and tap <b>Record</b>. The screen can go off.</li>
+<li>Tap <b>Pause</b> for a break and <b>Resume</b> to go on. When you're finished, pause and save.</li>
+<li>Tap the title and type a proper name.</li>
+<li>Tap <b>Transcript</b> to read it. Hold a word to correct it.</li>
+</ol>
+<p>Two settings are worth changing before your first meeting. Tap your picture, then <b>Recorder settings</b>. Choose your transcription language there (Google gives that step for Pixel 6 and later), and turn on <b>Speaker labels</b> if your phone has them. In a meeting with several languages, Google says Recorder <a href="https://support.google.com/pixelphone/answer/16267698?hl=en">transcribes the one that's spoken most</a>.</p>
+
+<h2>The one-hour trap</h2>
+<p>You can record for 18 hours, but <a href="https://support.google.com/pixelphone/answer/16267698?hl=en">a summary covers at most one hour of speech</a>, sometimes less. A 90-minute meeting saved as one file is too long, unless there was plenty of silence.</p>
+<p>So plan two files. If the agenda runs from 10:00 to 11:30, save the first recording at the 10:45 item and start a second. Each part is then well inside the limit, and you get two summaries that match the halves of your agenda. We'd say so aloud: "I'm just starting a new file."</p>
+
+<h2>What stays on the phone, and what doesn't</h2>
+<p>Recorder has a name for doing everything on the device. That's true of the basic transcript and not of everything else. Google's own pages put it like this:</p>
+<div class="table"><table>
+<tr><th>What you do</th><th>Where it happens</th></tr>
+<tr><td>Record and get the live transcript</td><td><a href="https://support.google.com/pixelphone/answer/16267367?hl=en">An on-device Google service, which then discards the audio</a> it was sent</td></tr>
+<tr><td>Speaker labels</td><td><a href="https://support.google.com/pixelphone/answer/16269004?hl=en">On the phone or tablet</a>. The temporary voice models are deleted within minutes. Google notes that some places may treat them as biometric data.</td></tr>
+<tr><td>Summarize</td><td><a href="https://support.google.com/pixelphone/answer/16267698?hl=en">In a secure, isolated cloud environment</a>, says the help page</td></tr>
+<tr><td>Transcribe again</td><td>May be processed on Google's servers</td></tr>
+<tr><td>Back up &amp; sync</td><td>Your Google Account, private by default</td></tr>
+<tr><td>Share a public link</td><td>Anyone with the link can play it</td></tr>
+</table></div>
+<p>The summary line surprises people. <a href="https://android-developers.googleblog.com/2024/08/recorder-app-on-pixel-sees-boost-in-engagement-with-gemini-nano.html">In 2024 Google described summaries as running on the phone</a>, and you'll still see that repeated. The current help page says cloud. If a conversation has to stay on the phone, don't tap Summarize or Transcribe again, and leave backup off. You can also choose <a href="https://support.google.com/pixelphone/answer/16267367?hl=en">Use without an account</a> from your picture in the app.</p>
+
+<h2>Getting recordings out</h2>
 <ul>
-<li><b>Audio or transcript file:</b> touch and hold the recording, Share, then File.</li>
-<li><b>Text:</b> Share, then Transcript (.txt).</li>
-<li><b>Google Docs or NotebookLM:</b> open the recording and use More, then Share.</li>
-<li><b>Video clip:</b> up to 5 minutes, with the transcript or a waveform.</li>
-<li><b>Link:</b> public, private or for named Google accounts.</li>
+<li><b>The audio or a text file:</b> hold the recording, tap <b>Share</b>, and choose the audio file or the transcript.</li>
+<li><b>Google Docs or NotebookLM:</b> open the recording, tap <b>More</b>, then <b>Share</b>. <a href="https://support.google.com/pixelphone/answer/16267696?hl=en">Google lists both as places to send the transcript</a>.</li>
+<li><b>A link:</b> it can be private, for named people with Google Accounts, or public. Check which before you send it.</li>
+<li><b>A computer:</b> turn on <b>Back up &amp; sync</b>, then open recorder.google.com.</li>
 </ul>
-<p>Check who can open a link before you send it. A public link to a team meeting is rarely what you meant.</p>
-<h2>Backup and storage</h2>
-<p>Recordings sit in the app's private storage. To back them up, tap the user icon, Recorder settings, then <b>Back up &amp; sync</b>; they then appear at recorder.google.com and use your Google storage. A separate option, Access recordings in other apps, makes copies that file managers can see. Deleting a recording in Recorder doesn't delete that copy. Full details are in <a href="transfer-recordings-from-android.html">where recordings are stored and how to move them</a>.</p>
-<h2>Settings worth changing on day one</h2>
+<p>One warning: <a href="https://support.google.com/pixelphone/answer/16267367?hl=en">deleting a recording removes it from every synced device and from the website</a>. Export what you need before you tidy up. You also <a href="https://support.google.com/pixelphone/answer/16267668?hl=en">can't move recordings to another Google Account</a>, so pick work or personal before you start. Our guide to <a href="transfer-recordings-from-android.html">moving recordings off Android</a> covers folders and cables.</p>
+
+<h2>Phone calls, iPhones and Samsungs</h2>
+<p><b>Phone calls:</b> use the Phone app and not Recorder. Google's steps are for a <a href="https://support.google.com/phoneapp/answer/9803950?hl=en">Pixel 6 or later on Android 14 or later, in a supported country</a>, and both people are told. See <a href="record-conversation-on-android.html">recording a call on Android</a>.</p>
+<p><b>iPhone, Samsung and other phones:</b> Google's help pages list only Pixels. The <a href="google-recorder-for-any-android.html">alternatives for other Android phones</a> include one that Google makes.</p>
+<p><b>Zoom or Meet on the same phone:</b> Recorder is the wrong tool, because the call takes the microphone. Use the <a href="record-google-meet-on-phone.html">meeting app's own recorder</a>.</p>
+
+<h2>When it isn't working</h2>
 <ul>
-<li>Pick your transcription language under Recorder settings, or use Detect language on Pixel 6 and later.</li>
-<li>Decide on Back up &amp; sync before your first sensitive meeting, not after.</li>
-<li>Check whether Access recordings in other apps should stay on. It's handy for file managers, but it creates extra copies you have to delete separately.</li>
-<li>Turn speaker labels on only if you want them and the room knows.</li>
+<li><b>A recording has vanished.</b> It may have been made before you added an account. Tap your picture, expand the account details and tap <b>Use without an account</b>.</li>
+<li><b>It isn't on the website.</b> It only appears if backup was on. Check that your Google storage isn't full.</li>
+<li><b>The transcript is in the wrong language.</b> Open it, tap <b>More</b>, then <b>Transcribe again</b>, and remember the note about servers.</li>
+<li><b>Speakers are mixed up.</b> Use <b>Edit speaker labels</b> in the transcript menu. Changing one paragraph doesn't change the others.</li>
+<li><b>It recorded silence.</b> Another app or a call probably had the microphone.</li>
 </ul>
-<h2>Where it can let you down</h2>
-<p>Transcripts struggle with distance, overlapping voices and unfamiliar names, as with any recorder. Text edits are one word at a time, so a badly heard five minutes is tedious to repair. Summaries have the length window above and may return an error; Google says medium-length recordings work best. And if your meetings move to a different phone brand next year, plan how you'll get your library out.</p>
 
 <!--CTA-->
-<h2>When you want more than a transcript</h2>
-<p>Recorder is a good pick for transcripts, and if it covers you, keep using it. VoiceVault, which we make, is aimed at what a work meeting leaves behind: remembering it, writing it up and acting on it. It keeps the conversation searchable, writes decisions, next steps and dates with each line linked to the audio, and drafts a follow-up you send yourself. It runs on the phone on Android 10 and newer. It has no speaker labels, so if names against every line matter most, Recorder suits you better.</p>
-<h2>Example: from recording to notes</h2>
-<p>A made-up case. Noor records a 45-minute planning meeting on a Pixel 8. Afterwards they rename it "Spring event planning, 6 Jan", search "venue" and "budget" to check two figures, tap Summarize for a first pass, then copy the summary into an email and correct a supplier's name the transcript got wrong. Total time: under ten minutes, most of it checking.</p>
-<p>That last step matters with every tool. Read numbers, names and dates against the audio before you send them on. For setup tips, see <a href="record-meeting-on-android.html">how to record a meeting on Android</a>.</p>
-<h2>A naming habit that pays off</h2>
-<p>Default titles all look alike after a month. Rename each recording right away with date, topic and the other party, for example "2027-02-03 budget review, finance". Delete the tests and accidents weekly. A short, named list is something you'll actually search, and it also limits what's exposed if someone else gets hold of your phone or account.</p>
-<h2>Is it enough for work?</h2>
-<p>For a personal memo, a lecture you're allowed to record or a quick check of what was said, usually yes. For a meeting that ends in promises, a transcript is raw material: someone still has to pull out the decisions, give each an owner and send them. Budget ten minutes for that after the meeting, or choose a tool that drafts it for you to check.</p>
+<h2>Recorder or VoiceVault?</h2>
+<p>If you have a recent Pixel and want searchable text with speaker names in US English, use Recorder. It's free and it's there. We don't label speakers.</p>
+<p>VoiceVault is for the work after the meeting. It writes up decisions, next steps and dates on the phone, with no cloud step, and works in airplane mode once its AI is downloaded. Then it drafts the follow-up for you to send, and reminds you of your own next steps on the day they're due. It runs on any phone with Android 10 or newer, and transcribes 25 European languages. Recording and transcripts are free, and recaps come with your first three meetings.</p>
+
+<h2>Example: a 90-minute supplier review</h2>
+<p>A made-up case. Priya has a Pixel 9 and a supplier review from 2:00 to 3:30. She asks for permission at the start. At 2:50, after pricing, she saves the file as "Supplier review 1, pricing" and starts "Supplier review 2, delivery".</p>
+<p>Each file gets its own summary. She checks both against the audio, because one says "$1,450" and she remembers "$1,415". The replay settles it: $1,415. She sends the transcript of part 2 to Google Docs for the operations team, and leaves part 1 on her phone, because the prices are confidential.</p>
