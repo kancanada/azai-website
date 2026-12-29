@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Can ChatGPT Transcribe Audio? (2026) | VoiceVault</title>
+<meta name="description" content="Yes on paid plans, no on Free. Formats, the 6-minute limit, video, live recording, why it fails, and how to catch invented text.">
+<link rel="canonical" href="https://azai.ca/voicevault/guides/chatgpt-transcribe-audio.html">
+<link rel="icon" type="image/png" href="../icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="VoiceVault">
+<meta property="og:url" content="https://azai.ca/voicevault/guides/chatgpt-transcribe-audio.html">
+<meta property="og:title" content="Can ChatGPT Transcribe Audio? (2026) | VoiceVault">
+<meta property="og:description" content="Yes on paid plans, no on Free. Formats, the 6-minute limit, video, live recording, why it fails, and how to catch invented text.">
+<meta property="og:image" content="https://azai.ca/voicevault/og-v13.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Can ChatGPT Transcribe Audio? (2026) | VoiceVault">
+<meta name="twitter:description" content="Yes on paid plans, no on Free. Formats, the 6-minute limit, video, live recording, why it fails, and how to catch invented text.">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "Can ChatGPT transcribe audio? What it can and can't do", "description": "Yes on paid plans, no on Free. Formats, the 6-minute limit, video, live recording, why it fails, and how to catch invented text.", "dateModified": "2026-12-28", "datePublished": "2026-12-28", "mainEntityOfPage": "https://azai.ca/voicevault/guides/chatgpt-transcribe-audio.html", "image": "https://azai.ca/voicevault/og-v13.jpg", "author": {"@type": "Organization", "name": "Kan Canada Trading Corp."}, "publisher": {"@type": "Organization", "name": "Kan Canada Trading Corp.", "url": "https://azai.ca/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can ChatGPT transcribe a YouTube video from a link?", "acceptedAnswer": {"@type": "Answer", "text": "OpenAI's page describes files you upload, not links. YouTube often has a transcript of its own under the video description, and that is the quicker place to look."}}, {"@type": "Question", "name": "Is it Whisper that does the transcribing?", "acceptedAnswer": {"@type": "Answer", "text": "OpenAI's help page for ChatGPT doesn't name a speech model. For developers, whisper-1 is deprecated and shuts down on 26 February 2027; the recommended model is gpt-transcribe."}}, {"@type": "Question", "name": "What are the API limits?", "acceptedAnswer": {"@type": "Answer", "text": "The developer documentation says files can be up to 25 MB, in formats including MP3, MP4, M4A, WAV, FLAC and OGG. The API is separate from a ChatGPT plan."}}, {"@type": "Question", "name": "Does it work in other languages?", "acceptedAnswer": {"@type": "Answer", "text": "OpenAI says performance may vary across languages, and gives no figures there. Ask for the transcript in the original language first, then ask for a translation as a second step."}}, {"@type": "Question", "name": "Can it tell speakers apart?", "acceptedAnswer": {"@type": "Answer", "text": "For uploaded files, OpenAI warns that speaker identification may be unreliable. Don't rely on it for who agreed to what."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "VoiceVault", "item": "https://azai.ca/voicevault/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://azai.ca/voicevault/guides/"}, {"@type": "ListItem", "position": 3, "name": "Can ChatGPT transcribe audio? What it can and can't do", "item": "https://azai.ca/voicevault/guides/chatgpt-transcribe-audio.html"}]}]</script>
+<style>
+@font-face{font-family:Geist;src:url(../geist.ttf);font-weight:100 900;font-display:swap}
+:root{--bg:#F4F2FA;--ink:#121214;--ink2:#4A4A57;--ink3:#8A8A98;--violet:#6D4AFF;--line:rgba(18,18,20,.1)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Geist,-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;
+ background:radial-gradient(1000px 700px at 0% 0%,#E4DCFF 0%,transparent 65%),var(--bg) no-repeat}
+a{color:var(--violet)}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;text-decoration:none;color:var(--ink)}
+.brand img{width:30px;height:30px;border-radius:8px}
+nav .links a{color:var(--ink2);text-decoration:none;font-size:14px;margin-left:18px}
+.crumbs{font-size:14px;color:var(--ink3);margin:18px 0 10px}.crumbs a{color:var(--ink3)}
+h1{font-size:clamp(34px,5vw,48px);line-height:1.08;letter-spacing:-.03em;font-weight:700;margin-bottom:14px}
+.meta{font-size:14px;color:var(--ink3);margin-bottom:28px}
+.answer{background:#fff;border-radius:20px;padding:22px 24px;margin:0 0 30px;border-left:4px solid var(--violet)}
+.answer b{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--violet);margin-bottom:6px}
+article h2{font-size:28px;line-height:1.2;letter-spacing:-.02em;margin:42px 0 12px}
+article h3{font-size:20px;margin:28px 0 8px}
+article p,article li{font-size:18px;color:#26262e}
+article p{margin:0 0 16px}
+article ul,article ol{margin:0 0 18px 22px}article li{margin-bottom:8px}
+.table{overflow-x:auto;margin:10px 0 24px;background:#fff;border-radius:16px}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink2)}
+blockquote.copy{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:10px 0 24px;font-size:17px}
+.topics{margin:18px 0 6px}.topics a{display:inline-block;margin:0 14px 8px 0}
+article input[type=number]{font:inherit;color:inherit;width:100%;max-width:260px;padding:10px 14px;margin-top:4px;border:1px solid var(--line);border-radius:12px;background:#fff}
+article button{font:inherit;font-size:16px;font-weight:600;color:#fff;background:var(--violet);border:0;border-radius:999px;padding:12px 24px;margin:0 8px 8px 0;cursor:pointer}article button+button{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.note{font-size:15px;color:var(--ink2)}
+.disclose{font-size:15px;color:var(--ink2);background:rgba(109,74,255,.07);border-radius:14px;padding:14px 18px;margin:0 0 26px}
+.cta{background:#121214;color:#fff;border-radius:26px;padding:30px;margin:44px 0;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.cta div{flex:1 1 300px}.cta h3{font-size:22px;margin-bottom:6px;color:#fff}.cta p{color:#C9C9D6;font-size:16px;margin:0}
+.cta a{background:#E5392F;color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:14px 26px;white-space:nowrap}
+details{border-top:1px solid var(--line);padding:16px 0}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;font-size:18px}
+details p{margin-top:8px}
+.sources li{font-size:15px}
+.more{display:grid;gap:12px;margin:20px 0 40px}
+.more a{display:block;background:#fff;border-radius:16px;padding:16px 20px;text-decoration:none;color:var(--ink);font-weight:600}
+.more a span{display:block;font-weight:400;color:var(--ink2);font-size:15px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:14px;color:var(--ink3)}footer a{color:var(--ink3)}
+</style>
+<script src="/consent.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="brand" href="/voicevault/"><img src="../icon.png" alt="">VoiceVault</a>
+<div class="links"><a href="/voicevault/guides/">Guides</a><a href="/voicevault/">The app</a></div></nav>
+<div class="crumbs"><a href="/voicevault/">VoiceVault</a> › <a href="/voicevault/guides/">Guides</a></div><article><h1>Can ChatGPT transcribe audio? What it can and can&#x27;t do</h1><div class="meta">Updated 28 December 2026 · 4 min read</div><div class="answer"><b>Short answer</b>Yes, on eligible paid plans; not on the Free plan. Attach an MP3, M4A, WAV or similar file up to 512 MB, choose GPT-6 at Instant and ask for a transcript. In Chat a recording can be up to 6 minutes. Longer files may be handled in sections, with no promise they'll finish. Check the text against the sound before you use it.</div><p class="disclose">We make VoiceVault, an Android app that transcribes on the phone, so we have an interest. What we say about ChatGPT comes from OpenAI's pages; we have not tested it.</p><p>You have a recording and a ChatGPT tab open, so you drag one into the other. Whether that works depends on your plan, the model that's selected and the length of the file. A file can attach without a hitch and still never be transcribed.</p>
+
+<h2>What it can do today</h2>
+<div class="table"><table>
+<tr><th>You want to</th><th>Does it work?</th></tr>
+<tr><td>Upload audio on the Free plan</td><td><a href="https://help.openai.com/en/articles/8555545-file-uploads-faq">No, not at this time</a></td></tr>
+<tr><td>Upload a short recording on a paid plan</td><td>Yes, up to 6 minutes in Chat with GPT-6 at Instant</td></tr>
+<tr><td>Upload an hour-long meeting</td><td>Perhaps: in sections, best-effort, and it may time out</td></tr>
+<tr><td>Use it in Work or Codex</td><td>Rolling out to paid plans with GPT-6.3 Astra; the page gives no length limit</td></tr>
+<tr><td>Get text from a video file</td><td>Not as an audio upload; video understanding is a separate, paid feature</td></tr>
+<tr><td>Transcribe live</td><td><a href="https://help.openai.com/en/articles/11487532-chatgpt-record">Record</a>, in the ChatGPT Classic app for Mac, paid plans</td></tr>
+</table></div>
+
+<h2>How to do it</h2>
+<ol>
+<li>On a paid plan, choose <b>GPT-6</b> in the model picker, then <b>Instant</b>. OpenAI says GPT-6.2 in Chat can't transcribe uploads.</li>
+<li>Select <b>+</b>, then <b>Add photos &amp; files</b>, and attach the recording. Listed formats are WAV, MP3, OGG, audio-only WebM, PCM, FLAC, AAC, M4A and audio-only MP4.</li>
+<li>Paste a request that leaves no room for tidying:</li>
+</ol>
+<blockquote class="copy">Transcribe this recording exactly as spoken. Don't summarize or improve the wording.<br>Put [unclear] wherever you can't make out a word. Don't fill the gap.<br>If a stretch has no speech, write [no speech].<br>Start a new line when the voice changes. Write "Speaker" unless a name is said in the audio.<br>If you did not process the whole file, say where you stopped.</blockquote>
+<p>The wording is ours, and a request like this lowers the odds of trouble without removing it. The last line matters most: a transcript that stops halfway can look complete.</p>
+
+<h2>Why it isn't working</h2>
+<div class="table"><table>
+<tr><th>What you see</th><th>Likely reason</th><th>Try</th></tr>
+<tr><td>It says it can't listen to audio</td><td>Free plan, or the wrong model</td><td>Switch to GPT-6 at Instant</td></tr>
+<tr><td>The file attaches, but no transcript comes</td><td>OpenAI says attaching can succeed when transcription isn't available</td><td>Check the model, then convert the file to WAV</td></tr>
+<tr><td>The text stops early</td><td>The recording is too long</td><td>Split it into parts under 6 minutes</td></tr>
+<tr><td>The file is refused</td><td>It's read as video, or it's damaged</td><td>Export the audio only</td></tr>
+<tr><td>"Upload limit reached"</td><td>80 files every 3 hours on paid plans, sometimes fewer at busy times</td><td>Wait for the time shown</td></tr>
+</table></div>
+
+<h2>The mistake to look for: words nobody said</h2>
+<p>Ordinary transcription errors look like errors. A few look like perfectly good sentences. Researchers at Cornell and other universities ran 13,140 short clips through OpenAI's Whisper in 2023 and found that <a href="https://arxiv.org/html/2402.08021v2">about 1.4% of the transcripts</a> contained phrases or whole sentences that weren't in the audio. Of those, 38% included something harmful, such as invented violence, made-up relationships or false authority.</p>
+<p>Clips with longer stretches of no speech were more likely to produce it. It also happened more for people with aphasia, a language disorder, at 1.7% against 1.2%.</p>
+<p>Now the limits. That was Whisper in 2023, not the model in ChatGPT today. When the team re-ran the 187 worst clips that December, only 12 still went wrong. We know of no published figure for ChatGPT's current uploads. The sensible response is to check, not to panic:</p>
+<ol>
+<li>Compare the first and last sentences with the audio, to be sure nothing was cut.</li>
+<li>Listen to any smooth, complete sentence that sits where the recording was quiet or noisy.</li>
+<li>Replay every amount, date, name and "not".</li>
+<li>Cut long silences from the start and end before you upload. That follows from the finding, though nobody has tested it on ChatGPT.</li>
+</ol>
+
+<h2>Worked example: a 22-minute meeting</h2>
+<p>Made-up case. Femi has a 22-minute M4A of a volunteer committee and a Plus account.</p>
+<ol>
+<li>Femi cuts it into four parts: 0:00 to 5:50, 5:40 to 11:30, 11:20 to 17:10, and 17:00 to the end. The ten-second overlaps keep any sentence from being lost at a join.</li>
+<li>Each part goes up with the request above, named "part 1 of 4" and so on.</li>
+<li>Femi pastes the four texts into one document and deletes the doubled lines.</li>
+<li>After checking two sums and one name against the sound, Femi asks for decisions and actions, using <a href="chatgpt-meeting-notes-prompt.html">a meeting notes prompt</a>.</li>
+</ol>
+<p>Keep transcribing and summarizing as separate steps. Once a wrong sentence has been folded into a summary, it's much harder to spot.</p>
+
+<div class="cta"><div><h3>Meeting over. It's off your mind.</h3><p>Press record, and VoiceVault remembers what was said, writes it up and drafts the follow-up, on your phone. Free to start, no account.</p></div><a href="https://play.google.com/store/apps/details?id=com.azai.voicevault&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dguide%26utm_campaign%3Dchatgpt-transcribe-audio">Get it on Google Play</a></div>
+<h2>When the file is long or shouldn't be uploaded</h2>
+<p>That's the case our app, VoiceVault, was made for. On an Android phone (10 or newer) it records the meeting or imports the file, makes the transcript there, and writes up the decisions, next steps and dates. Each line plays the moment behind it, which makes checking quick. There's no account, and it runs in airplane mode after a one-time AI download. Recording and transcripts are free, with recaps for your first three meetings. It isn't for video or phone calls, it doesn't label speakers, and it has no iPhone or computer version.</p>
+<p>If you have Microsoft 365, <a href="word-transcribe-audio.html">Word's Transcribe</a> takes long files and separates speakers. Whichever you use, you can still paste the finished text into ChatGPT for the thinking part, if your workplace allows it.</p>
+<h2>Recording live, and what happens to it</h2>
+<p>Record runs for up to 2 hours a session, labels speakers, works best in English and deletes the audio after transcribing. On a personal account, though, the transcript may be used to train models if <b>Improve the model for everyone</b> is on. That setting is <a href="https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt">on by default for Free, Plus and Pro</a>; you'll find it under Data controls. Business, Enterprise and Edu content isn't used by default.</p>
+<p>Before you upload or record a meeting, check your employer's rules on AI tools, tell everyone in the room, and ask.</p>
+<h2>Questions</h2><details><summary>Can ChatGPT transcribe a YouTube video from a link?</summary><p>OpenAI's page describes files you upload, not links. YouTube often has a transcript of its own under the video description, and that is the quicker place to look.</p></details><details><summary>Is it Whisper that does the transcribing?</summary><p>OpenAI's help page for ChatGPT doesn't name a speech model. For developers, <a href="https://developers.openai.com/api/docs/guides/speech-to-text">whisper-1 is deprecated</a> and shuts down on 26 February 2027; the recommended model is gpt-transcribe.</p></details><details><summary>What are the API limits?</summary><p>The <a href="https://developers.openai.com/api/docs/guides/speech-to-text">developer documentation</a> says files can be up to 25 MB, in formats including MP3, MP4, M4A, WAV, FLAC and OGG. The API is separate from a ChatGPT plan.</p></details><details><summary>Does it work in other languages?</summary><p>OpenAI says performance may vary across languages, and gives no figures there. Ask for the transcript in the original language first, then ask for a translation as a second step.</p></details><details><summary>Can it tell speakers apart?</summary><p>For uploaded files, OpenAI warns that <a href="https://help.openai.com/en/articles/8555545-file-uploads-faq">speaker identification may be unreliable</a>. Don't rely on it for who agreed to what.</p></details><h2>Sources</h2><ul class="sources"><li><a href="https://help.openai.com/en/articles/8555545-file-uploads-faq" rel="nofollow noopener">OpenAI Help: uploading files, audio and videos to ChatGPT</a></li><li><a href="https://help.openai.com/en/articles/11487532-chatgpt-record" rel="nofollow noopener">OpenAI Help: ChatGPT Record</a></li><li><a href="https://arxiv.org/html/2402.08021v2" rel="nofollow noopener">Koenecke et al. 2024: Careless Whisper</a></li><li><a href="https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt" rel="nofollow noopener">OpenAI Help: data controls in ChatGPT</a></li><li><a href="https://developers.openai.com/api/docs/guides/speech-to-text" rel="nofollow noopener">OpenAI developer docs: file transcription</a></li></ul><p class="note">Plans, models, formats and limits were read on OpenAI's help and developer pages on 28 December 2026. They change frequently.</p></article><h2 style="font-size:24px;margin-top:40px">More guides</h2><div class="more"><a href="chatgpt-meeting-notes-prompt.html">ChatGPT prompts for meeting notes, and how to check the result<span>Copy a ChatGPT prompt for meeting notes, minutes or a follow-up email, see where notes go wrong, and check each decision before you send it.</span></a><a href="transcribe-mp3-to-text.html">How to transcribe an MP3 to text<span>Which tools take an MP3, which don&#x27;t, the free routes and their limits, and what tests show about bitrate, noise and transcription mistakes.</span></a><a href="word-transcribe-audio.html">How to transcribe audio to text in Word<span>Word&#x27;s Transcribe on Windows, Mac and the web: steps, who has the button, the 5-hour limit, languages, and what older versions and phones can&#x27;t do.</span></a><a href="summarize-meeting-transcript.html">How to summarize a meeting transcript<span>Turn a long meeting transcript into a one-page summary by hand or with AI, with a template, a worked example and the errors to look for.</span></a><a href="claude-meeting-notes.html">How to use Claude for meeting notes<span>A Claude prompt for meeting notes based on Anthropic&#x27;s own guidance, a project setup for repeat meetings, and what Claude can and can&#x27;t do.</span></a><a href="offline-speech-to-text-android.html">Speech-to-text on Android without internet: what actually works<span>Which Android apps really do speech to text offline, from voice typing to full meeting transcripts, and a two-minute test to check any app yourself.</span></a></div>
+<footer>VoiceVault is made by Kan Canada Trading Corp., British Columbia, Canada · <a href="/voicevault/privacy.html">Privacy policy</a> · <a href="mailto:asoni@kancanada.com">asoni@kancanada.com</a></footer>
+</div>
+</body>
+</html>

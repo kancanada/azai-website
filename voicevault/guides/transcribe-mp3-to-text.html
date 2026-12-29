@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transcribe MP3 to Text: What Works | VoiceVault</title>
+<meta name="description" content="Which tools take an MP3, which don&#x27;t, the free routes and their limits, and what tests show about bitrate, noise and transcription mistakes.">
+<link rel="canonical" href="https://azai.ca/voicevault/guides/transcribe-mp3-to-text.html">
+<link rel="icon" type="image/png" href="../icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="VoiceVault">
+<meta property="og:url" content="https://azai.ca/voicevault/guides/transcribe-mp3-to-text.html">
+<meta property="og:title" content="Transcribe MP3 to Text: What Works | VoiceVault">
+<meta property="og:description" content="Which tools take an MP3, which don&#x27;t, the free routes and their limits, and what tests show about bitrate, noise and transcription mistakes.">
+<meta property="og:image" content="https://azai.ca/voicevault/og-v13.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Transcribe MP3 to Text: What Works | VoiceVault">
+<meta name="twitter:description" content="Which tools take an MP3, which don&#x27;t, the free routes and their limits, and what tests show about bitrate, noise and transcription mistakes.">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "How to transcribe an MP3 to text", "description": "Which tools take an MP3, which don't, the free routes and their limits, and what tests show about bitrate, noise and transcription mistakes.", "dateModified": "2026-12-28", "datePublished": "2026-12-28", "mainEntityOfPage": "https://azai.ca/voicevault/guides/transcribe-mp3-to-text.html", "image": "https://azai.ca/voicevault/og-v13.jpg", "author": {"@type": "Organization", "name": "Kan Canada Trading Corp."}, "publisher": {"@type": "Organization", "name": "Kan Canada Trading Corp.", "url": "https://azai.ca/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can Google Docs transcribe an MP3?", "acceptedAnswer": {"@type": "Answer", "text": "Not from the file. Voice typing in Docs listens to your computer's microphone. People play the MP3 out loud beside it, but that adds room noise to an already compressed recording. Upload the file somewhere that reads it instead."}}, {"@type": "Question", "name": "Is there a free, unlimited way with no sign-up?", "acceptedAnswer": {"@type": "Answer", "text": "We don't know of an official service that promises all three. Gemini needs a Google account and caps audio at 10 minutes. Apps that work on your own phone or Mac avoid the upload, and usually the account. With a web converter you have never heard of, read its privacy page before you send it other people's voices."}}, {"@type": "Question", "name": "Will converting my MP3 to WAV make it more accurate?", "acceptedAnswer": {"@type": "Answer", "text": "No. A WAV made from an MP3 holds the same sound in a bigger file. Do it only when a tool refuses the MP3."}}, {"@type": "Question", "name": "How do I get timestamps?", "acceptedAnswer": {"@type": "Answer", "text": "Word's Transcribe gives each section a timestamp you can click. In a chat assistant you can ask for them, but check a few against the audio before you rely on them."}}, {"@type": "Question", "name": "What about an MP4?", "acceptedAnswer": {"@type": "Answer", "text": "Word's upload list includes .mp4 as well as .mp3, .wav and .m4a. For other tools, export the audio track first."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "VoiceVault", "item": "https://azai.ca/voicevault/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://azai.ca/voicevault/guides/"}, {"@type": "ListItem", "position": 3, "name": "How to transcribe an MP3 to text", "item": "https://azai.ca/voicevault/guides/transcribe-mp3-to-text.html"}]}]</script>
+<style>
+@font-face{font-family:Geist;src:url(../geist.ttf);font-weight:100 900;font-display:swap}
+:root{--bg:#F4F2FA;--ink:#121214;--ink2:#4A4A57;--ink3:#8A8A98;--violet:#6D4AFF;--line:rgba(18,18,20,.1)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Geist,-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;
+ background:radial-gradient(1000px 700px at 0% 0%,#E4DCFF 0%,transparent 65%),var(--bg) no-repeat}
+a{color:var(--violet)}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;text-decoration:none;color:var(--ink)}
+.brand img{width:30px;height:30px;border-radius:8px}
+nav .links a{color:var(--ink2);text-decoration:none;font-size:14px;margin-left:18px}
+.crumbs{font-size:14px;color:var(--ink3);margin:18px 0 10px}.crumbs a{color:var(--ink3)}
+h1{font-size:clamp(34px,5vw,48px);line-height:1.08;letter-spacing:-.03em;font-weight:700;margin-bottom:14px}
+.meta{font-size:14px;color:var(--ink3);margin-bottom:28px}
+.answer{background:#fff;border-radius:20px;padding:22px 24px;margin:0 0 30px;border-left:4px solid var(--violet)}
+.answer b{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--violet);margin-bottom:6px}
+article h2{font-size:28px;line-height:1.2;letter-spacing:-.02em;margin:42px 0 12px}
+article h3{font-size:20px;margin:28px 0 8px}
+article p,article li{font-size:18px;color:#26262e}
+article p{margin:0 0 16px}
+article ul,article ol{margin:0 0 18px 22px}article li{margin-bottom:8px}
+.table{overflow-x:auto;margin:10px 0 24px;background:#fff;border-radius:16px}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink2)}
+blockquote.copy{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:10px 0 24px;font-size:17px}
+.topics{margin:18px 0 6px}.topics a{display:inline-block;margin:0 14px 8px 0}
+article input[type=number]{font:inherit;color:inherit;width:100%;max-width:260px;padding:10px 14px;margin-top:4px;border:1px solid var(--line);border-radius:12px;background:#fff}
+article button{font:inherit;font-size:16px;font-weight:600;color:#fff;background:var(--violet);border:0;border-radius:999px;padding:12px 24px;margin:0 8px 8px 0;cursor:pointer}article button+button{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.note{font-size:15px;color:var(--ink2)}
+.disclose{font-size:15px;color:var(--ink2);background:rgba(109,74,255,.07);border-radius:14px;padding:14px 18px;margin:0 0 26px}
+.cta{background:#121214;color:#fff;border-radius:26px;padding:30px;margin:44px 0;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.cta div{flex:1 1 300px}.cta h3{font-size:22px;margin-bottom:6px;color:#fff}.cta p{color:#C9C9D6;font-size:16px;margin:0}
+.cta a{background:#E5392F;color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:14px 26px;white-space:nowrap}
+details{border-top:1px solid var(--line);padding:16px 0}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;font-size:18px}
+details p{margin-top:8px}
+.sources li{font-size:15px}
+.more{display:grid;gap:12px;margin:20px 0 40px}
+.more a{display:block;background:#fff;border-radius:16px;padding:16px 20px;text-decoration:none;color:var(--ink);font-weight:600}
+.more a span{display:block;font-weight:400;color:var(--ink2);font-size:15px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:14px;color:var(--ink3)}footer a{color:var(--ink3)}
+</style>
+<script src="/consent.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="brand" href="/voicevault/"><img src="../icon.png" alt="">VoiceVault</a>
+<div class="links"><a href="/voicevault/guides/">Guides</a><a href="/voicevault/">The app</a></div></nav>
+<div class="crumbs"><a href="/voicevault/">VoiceVault</a> › <a href="/voicevault/guides/">Guides</a></div><article><h1>How to transcribe an MP3 to text</h1><div class="meta">Updated 28 December 2026 · 5 min read</div><div class="answer"><b>Short answer</b>Upload the MP3 to something that accepts audio files: Word for Microsoft 365, the Gemini app (10 minutes free), ChatGPT on a paid plan, or an Android app that imports files. Google Docs has no upload for it, and Microsoft 365 Copilot and Claude don't list audio. Down to about 24 to 32 kbps, compression costs little accuracy on clear speech. Noise and distance cost far more.</div><p class="disclose">We make VoiceVault, one of the options below. Limits for other products come from their own pages; we have not tested them.</p><p>You may have read that MP3 ruins transcripts. The published tests say something more useful: the format is rarely the problem, unless the file has been squeezed very hard. Here is what takes an MP3 today, then how to tell whether yours is good enough.</p>
+
+<h2>Which tools take an MP3</h2>
+<div class="table"><table>
+<tr><th>Tool</th><th>Takes an MP3?</th><th>The limit that matters</th></tr>
+<tr><td>Word for Microsoft 365</td><td>Yes, <a href="https://support.microsoft.com/en-us/word/transcribe-your-recordings">Transcribe, Upload audio</a></td><td>5 hours of uploads a month on a subscription</td></tr>
+<tr><td>Gemini app</td><td><a href="https://support.google.com/gemini/answer/14903178?co=GENIE.Platform%3DAndroid">Yes</a></td><td>10 minutes of audio in total, or 3 hours with Google AI Pro or Ultra; 100 MB a file</td></tr>
+<tr><td>ChatGPT</td><td><a href="https://help.openai.com/en/articles/8555545-file-uploads-faq">Paid plans only</a></td><td>6 minutes a recording in Chat with GPT-6 at Instant</td></tr>
+<tr><td>Copilot in Microsoft 365</td><td>Not listed</td><td><a href="https://support.microsoft.com/en-us/microsoft-365-copilot/file-formats-supported-by-microsoft-365-copilot">Microsoft's list</a> has documents, spreadsheets, slides and images, no audio</td></tr>
+<tr><td>Claude</td><td>Not listed</td><td><a href="https://support.claude.com/en/articles/8241126-uploading-files-to-claude">Its help page</a> lists documents and images only</td></tr>
+<tr><td>Google Docs</td><td>No</td><td><a href="https://support.google.com/docs/answer/4492226?hl=en">Voice typing</a> works from a microphone</td></tr>
+<tr><td>Mac, no extra software</td><td>In Notes</td><td>An <a href="https://macmost.com/how-to-transcribe-audio-on-a-mac.html">independent Mac tutorial</a> says Notes takes an MP3 directly, while Voice Memos wants M4A</td></tr>
+<tr><td>Android 10 or newer</td><td>VoiceVault import</td><td>Done on the phone; no speaker labels</td></tr>
+</table></div>
+
+<h3>In Word</h3>
+<ol>
+<li>Open a blank document and go to <b>Home</b>, the arrow beside <b>Dictate</b>, then <b>Transcribe</b>.</li>
+<li>Choose <b>Upload audio</b> and pick the MP3.</li>
+<li>Keep the pane open until it finishes, then choose <b>Add all to document</b>.</li>
+</ol>
+<p>Who has the button, and what to do when it's missing, is in <a href="word-transcribe-audio.html">our Word guide</a>.</p>
+
+<h3>In Gemini</h3>
+<p>Tap <b>Add files</b>, then <b>Files</b>, choose the MP3 and paste this. The wording is our suggestion.</p>
+<blockquote class="copy">Transcribe this recording word for word. Don't summarize or tidy it.<br>Write [unclear] where you can't make out a word. Don't guess.<br>If you did not process the whole file, tell me where you stopped.</blockquote>
+
+<h2>Is your MP3 good enough? Check the bitrate</h2>
+<p>MP3 saves space by throwing sound away. The Library of Congress describes a method that <a href="https://www.loc.gov/preservation/digital/formats/fdd/fdd000012.shtml">discards or coarsens the parts we hear least</a>, and says a 128 kbps file is about one eleventh the size of the CD-quality original. The bitrate tells you how much went. If your computer doesn't show it, work it out: megabytes times 8,000, divided by the length in seconds, gives kbps.</p>
+<p>In 2018 Google researchers <a href="https://arxiv.org/pdf/1808.05312">ran the same voice searches</a> through a recognizer before and after compression. The first recognizer had not been specially trained to cope with compression:</p>
+<div class="table"><table>
+<tr><th>Version of the same audio</th><th>Words wrong</th></tr>
+<tr><td>No compression</td><td>10.5%</td></tr>
+<tr><td>MP3 at 64 kbps</td><td>10.5%</td></tr>
+<tr><td>MP3 at 23 kbps</td><td>13.6%</td></tr>
+<tr><td>MP3 at 23 kbps, recognizer trained with compressed audio added</td><td>10.6%</td></tr>
+</table></div>
+<p>Two other tests agree on where the cliff is. A <a href="https://project-archive.inf.ed.ac.uk/msc/20236347/msc_proj.pdf">2023 Edinburgh master's thesis</a> sent quiet, telephone-quality speech to Google's cloud service: 5.0% of words were wrong at 32 kbps, 6.0% at 16 and 12.5% at 8. An older <a href="https://www.scitepress.org/Papers/2011/35126/35126.pdf">Czech study of spoken digits</a> also found very small losses down to 24 kbps with a close microphone, and larger ones with a distant or noisy one.</p>
+<p>Our reading: at 64 kbps or more, stop worrying about the format. From 24 to 64, expect a small cost. Below 24, ask for a better copy. Those are our cut-offs, drawn from voice searches, short sentences and digits rather than long meetings.</p>
+<p>Google still tells developers that <a href="https://docs.cloud.google.com/speech-to-text/docs/best-practices">MP3 and other lossy formats may reduce accuracy</a>, and to use a lossless one such as FLAC when they control the recording. The same page advises against changing the sampling rate afterwards. That's sound advice for next time. It's no reason to fear a normal MP3 now.</p>
+
+<h2>Noise does more damage</h2>
+<p>The Edinburgh thesis also ran the same sentences with simulated background noise. Uncompressed, the error rate went from 3.9% in quiet to 13.7% in noise. So clean speech in a small MP3 beat noisy speech in a perfect file.</p>
+<p>That makes noise removal tempting. Be careful. A <a href="https://arxiv.org/html/2512.17562v1">2025 report by a medical-software company</a> ran 500 mock consultations through four recognizers, with and without one noise-removal tool. The cleaned audio did worse in all 40 combinations. A <a href="https://arxiv.org/html/2603.04710v1">2026 preprint</a> found the same with Whisper and a different tool. Google's guidance also says noise reduction before upload <a href="https://docs.cloud.google.com/speech-to-text/docs/best-practices">typically lowers accuracy</a>. Neither study is the last word: each tried one tool. But "clean it up first" is a habit to test, not a rule. Run one minute both ways and compare.</p>
+
+<div class="cta"><div><h3>Meeting over. It's off your mind.</h3><p>Press record, and VoiceVault remembers what was said, writes it up and drafts the follow-up, on your phone. Free to start, no account.</p></div><a href="https://play.google.com/store/apps/details?id=com.azai.voicevault&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dguide%26utm_campaign%3Dtranscribe-mp3-to-text">Get it on Google Play</a></div>
+<h2>Offline, on an Android phone</h2>
+<p>VoiceVault is our app for Android 10 and newer. Import the MP3 and the phone writes the transcript itself, even in airplane mode after a one-time AI download. For a long file, the useful part is remembering: search any word, tap the line, hear that moment again. Importing, transcribing, searching and sharing as text are free, with no account. It covers 25 European languages. It doesn't label speakers, and there's no iPhone or computer version, so use Word if you need to know who spoke.</p>
+
+<h2>Worked example: a 9 MB training call</h2>
+<p>Made-up case. Grace is forwarded "training_final_v2.mp3": 38 minutes, 9 MB.</p>
+<ol>
+<li>9 × 8,000 = 72,000. Divided by 2,280 seconds, that's about 32 kbps. Thin, but above the cliff.</li>
+<li>Grace asks for the original anyway. It's 36 MB, about 126 kbps, so that is the one to use.</li>
+<li>The free Gemini limit is 10 minutes, so 38 minutes means four parts. In Word it's one upload.</li>
+<li>Grace lists the product names and the trainer's surname, then searches the text for near misses.</li>
+<li>Every figure and every "not" in the part being quoted gets a second listen.</li>
+</ol>
+
+<h2>Fix the text without proofreading all of it</h2>
+<p>This is our own routine, not a tested method.</p>
+<ul>
+<li>Replace repeated mistakes in one go, such as a product name spelled three ways.</li>
+<li>Search for digits, dates and "not", and replay each one you'll act on.</li>
+<li>Write [inaudible 12:40] and move on. A marked gap is safer than a good guess.</li>
+</ul>
+<p>Holding an M4A instead? The questions there are about what's inside the file: see <a href="transcribe-m4a-to-text.html">transcribing M4A to text</a>.</p>
+<h2>Questions</h2><details><summary>Can Google Docs transcribe an MP3?</summary><p>Not from the file. Voice typing in Docs listens to your computer's microphone. People play the MP3 out loud beside it, but that adds room noise to an already compressed recording. Upload the file somewhere that reads it instead.</p></details><details><summary>Is there a free, unlimited way with no sign-up?</summary><p>We don't know of an official service that promises all three. Gemini needs a Google account and caps audio at 10 minutes. Apps that work on your own phone or Mac avoid the upload, and usually the account. With a web converter you have never heard of, read its privacy page before you send it other people's voices.</p></details><details><summary>Will converting my MP3 to WAV make it more accurate?</summary><p>No. A WAV made from an MP3 holds the same sound in a bigger file. Do it only when a tool refuses the MP3.</p></details><details><summary>How do I get timestamps?</summary><p>Word's Transcribe gives each section a timestamp you can click. In a chat assistant you can ask for them, but check a few against the audio before you rely on them.</p></details><details><summary>What about an MP4?</summary><p>Word's upload list includes .mp4 as well as .mp3, .wav and .m4a. For other tools, export the audio track first.</p></details><h2>Sources</h2><ul class="sources"><li><a href="https://support.microsoft.com/en-us/word/transcribe-your-recordings" rel="nofollow noopener">Microsoft Support: transcribe your recordings</a></li><li><a href="https://support.google.com/gemini/answer/14903178?co=GENIE.Platform%3DAndroid" rel="nofollow noopener">Gemini Apps Help: attach and analyze files (Android)</a></li><li><a href="https://help.openai.com/en/articles/8555545-file-uploads-faq" rel="nofollow noopener">OpenAI Help: uploading files, audio and videos to ChatGPT</a></li><li><a href="https://support.microsoft.com/en-us/microsoft-365-copilot/file-formats-supported-by-microsoft-365-copilot" rel="nofollow noopener">Microsoft Support: file formats supported by Copilot</a></li><li><a href="https://support.claude.com/en/articles/8241126-uploading-files-to-claude" rel="nofollow noopener">Claude Help Center: uploading files</a></li><li><a href="https://support.google.com/docs/answer/4492226?hl=en" rel="nofollow noopener">Google Docs Help: type with your voice</a></li><li><a href="https://macmost.com/how-to-transcribe-audio-on-a-mac.html" rel="nofollow noopener">MacMost: how to transcribe audio on a Mac</a></li><li><a href="https://www.loc.gov/preservation/digital/formats/fdd/fdd000012.shtml" rel="nofollow noopener">Library of Congress: MP3 audio encoding</a></li><li><a href="https://arxiv.org/pdf/1808.05312" rel="nofollow noopener">Narayanan et al., Google 2018: speech recognition across codecs and noise</a></li><li><a href="https://project-archive.inf.ed.ac.uk/msc/20236347/msc_proj.pdf" rel="nofollow noopener">University of Edinburgh MSc thesis, 2023: audio codecs and transcription errors</a></li><li><a href="https://www.scitepress.org/Papers/2011/35126/35126.pdf" rel="nofollow noopener">Pollak and Behunek 2011: accuracy of MP3 speech recognition</a></li><li><a href="https://docs.cloud.google.com/speech-to-text/docs/best-practices" rel="nofollow noopener">Google Cloud Speech-to-Text: best practices</a></li><li><a href="https://arxiv.org/html/2512.17562v1" rel="nofollow noopener">When De-noising Hurts, 2025 technical report</a></li><li><a href="https://arxiv.org/html/2603.04710v1" rel="nofollow noopener">When Denoising Hinders, 2026 preprint</a></li></ul><p class="note">Product pages were read on 28 December 2026. Accuracy figures come from the linked studies, which used test recordings, not your file.</p></article><h2 style="font-size:24px;margin-top:40px">More guides</h2><div class="more"><a href="transcribe-m4a-to-text.html">How to transcribe an M4A file to text<span>Turn an M4A into text on Android, iPhone, Mac, Windows or the web. What each tool accepts, the free limits, and why you shouldn&#x27;t convert it first.</span></a><a href="word-transcribe-audio.html">How to transcribe audio to text in Word<span>Word&#x27;s Transcribe on Windows, Mac and the web: steps, who has the button, the 5-hour limit, languages, and what older versions and phones can&#x27;t do.</span></a><a href="chatgpt-transcribe-audio.html">Can ChatGPT transcribe audio? What it can and can&#x27;t do<span>Yes on paid plans, no on Free. Formats, the 6-minute limit, video, live recording, why it fails, and how to catch invented text.</span></a><a href="transcribe-interview-android.html">How to record and transcribe an interview on Android, privately<span>For journalists, researchers and hiring managers: get consent, record clean audio, check every quote, and keep sensitive interviews off cloud services.</span></a><a href="summarize-meeting-transcript.html">How to summarize a meeting transcript<span>Turn a long meeting transcript into a one-page summary by hand or with AI, with a template, a worked example and the errors to look for.</span></a><a href="transcribe-spanish-audio.html">How to transcribe Spanish audio, and get it into English<span>Turn Spanish audio into Spanish text, then English. Tools and limits, error rates by country, and the dialect words software quietly rewrites.</span></a></div>
+<footer>VoiceVault is made by Kan Canada Trading Corp., British Columbia, Canada · <a href="/voicevault/privacy.html">Privacy policy</a> · <a href="mailto:asoni@kancanada.com">asoni@kancanada.com</a></footer>
+</div>
+</body>
+</html>

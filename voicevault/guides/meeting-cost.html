@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meeting Cost Calculator With a Live Timer | VoiceVault</title>
+<meta name="description" content="Work out what a meeting costs per minute, per meeting and per year, run it live, and see why the famous $37 billion figure is so shaky.">
+<link rel="canonical" href="https://azai.ca/voicevault/guides/meeting-cost.html">
+<link rel="icon" type="image/png" href="../icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="VoiceVault">
+<meta property="og:url" content="https://azai.ca/voicevault/guides/meeting-cost.html">
+<meta property="og:title" content="Meeting Cost Calculator With a Live Timer | VoiceVault">
+<meta property="og:description" content="Work out what a meeting costs per minute, per meeting and per year, run it live, and see why the famous $37 billion figure is so shaky.">
+<meta property="og:image" content="https://azai.ca/voicevault/og-v13.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Meeting Cost Calculator With a Live Timer | VoiceVault">
+<meta name="twitter:description" content="Work out what a meeting costs per minute, per meeting and per year, run it live, and see why the famous $37 billion figure is so shaky.">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "Meeting cost calculator: what a meeting really costs, and a live timer", "description": "Work out what a meeting costs per minute, per meeting and per year, run it live, and see why the famous $37 billion figure is so shaky.", "dateModified": "2026-12-28", "datePublished": "2026-12-28", "mainEntityOfPage": "https://azai.ca/voicevault/guides/meeting-cost.html", "image": "https://azai.ca/voicevault/og-v13.jpg", "author": {"@type": "Organization", "name": "Kan Canada Trading Corp."}, "publisher": {"@type": "Organization", "name": "Kan Canada Trading Corp.", "url": "https://azai.ca/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does it work with Teams, Outlook or Google Calendar?", "acceptedAnswer": {"@type": "Answer", "text": "It isn't connected to them. Copy the number of guests and the length from the invite. To run it during a call, keep this page open in another tab and press Start."}}, {"@type": "Question", "name": "Can I use it for the UK or Canada?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Type salaries in your own currency and change the load factor. For the UK, employer National Insurance is 15% of pay above £5,000 a year, before pension and other benefits. With a factor built from that, enter the hours people actually work, not 2,080, because salary already covers their holidays. For Canada, ask payroll for the total employer cost as a share of salary."}}, {"@type": "Question", "name": "Should I use the average salary or each person's?", "acceptedAnswer": {"@type": "Answer", "text": "The average is enough, and it keeps individual pay private. If one or two people earn far more than the rest, run them separately and add the results."}}, {"@type": "Question", "name": "Does the meeting cost include the recorder or room?", "acceptedAnswer": {"@type": "Answer", "text": "No. It counts people's time only. Add travel, room hire and catering yourself where they apply."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "VoiceVault", "item": "https://azai.ca/voicevault/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://azai.ca/voicevault/guides/"}, {"@type": "ListItem", "position": 3, "name": "Meeting cost calculator: what a meeting really costs, and a live timer", "item": "https://azai.ca/voicevault/guides/meeting-cost.html"}]}]</script>
+<style>
+@font-face{font-family:Geist;src:url(../geist.ttf);font-weight:100 900;font-display:swap}
+:root{--bg:#F4F2FA;--ink:#121214;--ink2:#4A4A57;--ink3:#8A8A98;--violet:#6D4AFF;--line:rgba(18,18,20,.1)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Geist,-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;
+ background:radial-gradient(1000px 700px at 0% 0%,#E4DCFF 0%,transparent 65%),var(--bg) no-repeat}
+a{color:var(--violet)}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;text-decoration:none;color:var(--ink)}
+.brand img{width:30px;height:30px;border-radius:8px}
+nav .links a{color:var(--ink2);text-decoration:none;font-size:14px;margin-left:18px}
+.crumbs{font-size:14px;color:var(--ink3);margin:18px 0 10px}.crumbs a{color:var(--ink3)}
+h1{font-size:clamp(34px,5vw,48px);line-height:1.08;letter-spacing:-.03em;font-weight:700;margin-bottom:14px}
+.meta{font-size:14px;color:var(--ink3);margin-bottom:28px}
+.answer{background:#fff;border-radius:20px;padding:22px 24px;margin:0 0 30px;border-left:4px solid var(--violet)}
+.answer b{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--violet);margin-bottom:6px}
+article h2{font-size:28px;line-height:1.2;letter-spacing:-.02em;margin:42px 0 12px}
+article h3{font-size:20px;margin:28px 0 8px}
+article p,article li{font-size:18px;color:#26262e}
+article p{margin:0 0 16px}
+article ul,article ol{margin:0 0 18px 22px}article li{margin-bottom:8px}
+.table{overflow-x:auto;margin:10px 0 24px;background:#fff;border-radius:16px}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink2)}
+blockquote.copy{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:10px 0 24px;font-size:17px}
+.topics{margin:18px 0 6px}.topics a{display:inline-block;margin:0 14px 8px 0}
+article input[type=number]{font:inherit;color:inherit;width:100%;max-width:260px;padding:10px 14px;margin-top:4px;border:1px solid var(--line);border-radius:12px;background:#fff}
+article button{font:inherit;font-size:16px;font-weight:600;color:#fff;background:var(--violet);border:0;border-radius:999px;padding:12px 24px;margin:0 8px 8px 0;cursor:pointer}article button+button{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.note{font-size:15px;color:var(--ink2)}
+.disclose{font-size:15px;color:var(--ink2);background:rgba(109,74,255,.07);border-radius:14px;padding:14px 18px;margin:0 0 26px}
+.cta{background:#121214;color:#fff;border-radius:26px;padding:30px;margin:44px 0;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.cta div{flex:1 1 300px}.cta h3{font-size:22px;margin-bottom:6px;color:#fff}.cta p{color:#C9C9D6;font-size:16px;margin:0}
+.cta a{background:#E5392F;color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:14px 26px;white-space:nowrap}
+details{border-top:1px solid var(--line);padding:16px 0}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;font-size:18px}
+details p{margin-top:8px}
+.sources li{font-size:15px}
+.more{display:grid;gap:12px;margin:20px 0 40px}
+.more a{display:block;background:#fff;border-radius:16px;padding:16px 20px;text-decoration:none;color:var(--ink);font-weight:600}
+.more a span{display:block;font-weight:400;color:var(--ink2);font-size:15px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:14px;color:var(--ink3)}footer a{color:var(--ink3)}
+</style>
+<script src="/consent.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="brand" href="/voicevault/"><img src="../icon.png" alt="">VoiceVault</a>
+<div class="links"><a href="/voicevault/guides/">Guides</a><a href="/voicevault/">The app</a></div></nav>
+<div class="crumbs"><a href="/voicevault/">VoiceVault</a> › <a href="/voicevault/guides/">Guides</a></div><article><h1>Meeting cost calculator: what a meeting really costs, and a live timer</h1><div class="meta">Updated 28 December 2026 · 5 min read</div><div class="answer"><b>Short answer</b>Multiply the people in the room by what an hour of their time costs, then by the hours, including preparation. An hour costs more than salary alone: in US private industry, add roughly 40% for benefits and payroll costs. Eight people on 80,000 a year, meeting for an hour with 15 minutes of prep, cost about 538 each time.</div><p class="disclose">We make VoiceVault, a meeting recorder for Android. The calculator is free, runs in your browser and sends nothing anywhere.</p><h2>Calculator</h2>
+<p>Change any number and the result updates as you type.</p>
+<p><label for="mc-people">People in the meeting</label><br><input type="number" id="mc-people" min="1" step="1" value="8"></p>
+<p><label for="mc-salary">Average yearly salary (your currency)</label><br><input type="number" id="mc-salary" min="0" step="1000" value="80000"></p>
+<p><label for="mc-load">Load factor for benefits and payroll costs</label><br><input type="number" id="mc-load" min="1" step="0.05" value="1.4"></p>
+<p><label for="mc-hours">Paid hours per year</label><br><input type="number" id="mc-hours" min="1" step="10" value="2080"></p>
+<p><label for="mc-length">Meeting length (minutes)</label><br><input type="number" id="mc-length" min="0" step="5" value="60"></p>
+<p><label for="mc-extra">Prep and follow-up per person (minutes)</label><br><input type="number" id="mc-extra" min="0" step="5" value="15"></p>
+<p><label for="mc-times">Times held per year</label><br><input type="number" id="mc-times" min="1" step="1" value="48"></p>
+<p><b><output id="mc-out" aria-live="polite">Per meeting: 538 · Per year: 25,846 · Hours per year: 480</output></b></p>
+<h3>Live meeting timer</h3>
+<p>Press Start when the meeting begins. It uses the people, salary, load and hours above, and leaves out preparation.</p>
+<p><button type="button" id="mc-start">Start</button> <button type="button" id="mc-reset">Reset</button></p>
+<p><b><output id="mc-live" aria-live="off">0:00 · cost so far: 0.00 · 7.18 a minute</output></b></p>
+<script>
+(function () {
+  var ids = ["people", "salary", "load", "hours", "length", "extra", "times"];
+  var out = document.getElementById("mc-out"), live = document.getElementById("mc-live"), btn = document.getElementById("mc-start");
+  var perSecond = 0, cost = 0, elapsed = 0, last = 0, timer = null;
+  function fmt(n) { return Math.round(n).toLocaleString("en-US"); }
+  function money(n) { return n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function show() {
+    var s = Math.floor(elapsed), h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60, r = s % 60;
+    live.textContent = (h ? h + ":" + (m < 10 ? "0" : "") : "") + m + ":" + (r < 10 ? "0" : "") + r + " · cost so far: " + money(cost) + " · " + money(perSecond * 60) + " a minute";
+  }
+  function tick() {
+    var now = Date.now(), gone = Math.max(0, (now - last) / 1000);
+    last = now; elapsed += gone; cost += gone * perSecond; show();
+  }
+  function update() {
+    if (timer) tick();
+    var v = {};
+    for (var i = 0; i < ids.length; i++) {
+      var x = parseFloat(document.getElementById("mc-" + ids[i]).value);
+      if (!isFinite(x) || x < 0) { out.textContent = "Fill in every box with a number of zero or more."; return; }
+      v[ids[i]] = x;
+    }
+    if (v.hours === 0) { out.textContent = "Paid hours per year must be more than zero."; return; }
+    var rate = v.salary * v.load / v.hours;
+    var hoursEach = (v.length + v.extra) / 60;
+    var one = v.people * rate * hoursEach;
+    out.textContent = "Per meeting: " + fmt(one) + " · Per year: " + fmt(one * v.times) + " · Hours per year: " + fmt(v.people * hoursEach * v.times);
+    perSecond = v.people * rate / 3600;
+    show();
+  }
+  for (var j = 0; j < ids.length; j++) document.getElementById("mc-" + ids[j]).addEventListener("input", update);
+  btn.addEventListener("click", function () {
+    if (timer) { tick(); clearInterval(timer); timer = null; btn.textContent = "Resume"; }
+    else { last = Date.now(); timer = setInterval(tick, 1000); btn.textContent = "Pause"; }
+  });
+  document.getElementById("mc-reset").addEventListener("click", function () {
+    clearInterval(timer); timer = null; cost = 0; elapsed = 0; btn.textContent = "Start"; show();
+  });
+  update();
+})();
+</script>
+
+<h2>The formula, worked through</h2>
+<blockquote class="copy">Cost of one hour = yearly salary × load factor ÷ paid hours per year<br>Cost of one meeting = people × cost of one hour × (meeting + prep minutes) ÷ 60<br>Cost per year = cost of one meeting × times held</blockquote>
+<p>With the starting figures, 80,000 × 1.4 ÷ 2,080 is 53.85 an hour. Eight people for 75 minutes is ten hours of work, so 538. Held 48 times, that's 25,846 and 480 hours.</p>
+<p>For a quick estimate, here is one meeting at 50 an hour per person, with no preparation:</p>
+<div class="table"><table>
+<tr><th>People</th><th>30 minutes</th><th>60 minutes</th><th>90 minutes</th><th>Weekly hour, 48 weeks</th></tr>
+<tr><td>3</td><td>75</td><td>150</td><td>225</td><td>7,200</td></tr>
+<tr><td>5</td><td>125</td><td>250</td><td>375</td><td>12,000</td></tr>
+<tr><td>8</td><td>200</td><td>400</td><td>600</td><td>19,200</td></tr>
+<tr><td>12</td><td>300</td><td>600</td><td>900</td><td>28,800</td></tr>
+<tr><td>20</td><td>500</td><td>1,000</td><td>1,500</td><td>48,000</td></tr>
+</table></div>
+
+<h2>Which load factor to use</h2>
+<p>The load factor turns pay into what the employer really spends. In September 2026, wages were 70.0% of what US private employers paid per hour worked, <a href="https://www.bls.gov/news.release/ecec.nr0.htm">according to the Bureau of Labor Statistics</a>: $33.17 of $47.39. Divide 1 by 0.70 and you get 1.43. We worked out the others the same way from the wage shares in <a href="https://www.bls.gov/news.release/PDF/ecec.pdf">the full tables</a>:</p>
+<div class="table"><table>
+<tr><th>US workers</th><th>Wages as a share of cost</th><th>Load factor</th></tr>
+<tr><td>Private industry, all</td><td>70.0%</td><td>1.43</td></tr>
+<tr><td>Management and professional</td><td>68.6%</td><td>1.46</td></tr>
+<tr><td>Sales and office</td><td>71.5%</td><td>1.40</td></tr>
+<tr><td>Service</td><td>76.8%</td><td>1.30</td></tr>
+<tr><td>State and local government</td><td>61.3%</td><td>1.63</td></tr>
+</table></div>
+<p><b>Elsewhere:</b> costs other than wages averaged 24.8% of hourly labour costs across the EU in 2025, <a href="https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260331-2">Eurostat reports</a>, from 4.8% in Romania to 32.3% in France. The average works out at 1.33. In the UK, <a href="https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027">employer National Insurance is 15% above £5,000 a year</a>, so a £40,000 salary adds £5,250, or 13%, before any pension. Your finance team's own number beats all of these.</p>
+<h3>Don't count holidays twice</h3>
+<p>Some guides tell you to cut 2,080 hours to about 1,800 to allow for leave. With the US factors above, don't. <a href="https://www.bls.gov/opub/hom/ecec/concepts.htm">The Bureau counts paid leave as a benefit</a> and divides by hours actually worked, so holidays are already inside the 1.43. Reduce the hours as well and you charge for them twice. Eurostat's wage figure already includes pay for days off, so with an EU factor you should use hours actually worked.</p>
+<p>Official tools differ too. A <a href="https://www.dhs.gov/sites/default/files/publications/MeetingCostEstimatorForm508rb.pdf">US Homeland Security meeting cost form</a> uses salary alone, with no benefits, and divides by four 40-hour weeks a month, which is 1,920 hours a year.</p>
+
+<h2>"Meetings waste $37 billion a year": where that comes from</h2>
+<p>We'd leave this one out of your slides. Lucid Meetings, a software company in this field, <a href="https://www.lucidmeetings.com/sites/default/files/hubfs/Number-Effectiveness-Cost-LucidMeetings.pdf">went looking for its origin</a>. They turned up a 1989 article in the magazine Industry Week with the figure in its headline, and found no sources in it. Elsewhere the same report says the number first surfaced in 1986. It's often repeated with a claim that up to half of meetings are wasted. The study usually credited with that second claim, by Verizon in 1998, found something else: its respondents rated about 93% of their meetings at least somewhat productive.</p>
+<p>Newer big numbers need care too. The $100 million a year that large companies are said to waste comes from <a href="https://www.cbsnews.com/news/shopify-meeting-cost-calculator-tool">a report produced for Otter</a>, which sells meeting software, and rests on employees' own view of which meetings they didn't need. Your own figure, from your own calendar, is more convincing than any of them.</p>
+
+<div class="cta"><div><h3>Meeting over. It's off your mind.</h3><p>Press record, and VoiceVault remembers what was said, writes it up and drafts the follow-up, on your phone. Free to start, no account.</p></div><a href="https://play.google.com/store/apps/details?id=com.azai.voicevault&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dguide%26utm_campaign%3Dmeeting-cost">Get it on Google Play</a></div>
+
+<h2>Should you show the cost on screen?</h2>
+<p>Shopify did. In 2023 it put an estimate in staff calendars for meetings of three or more, and said a typical half hour with three people cost $700 to $1,600. <a href="https://fortune.com/2023/07/13/shopify-meeting-cost-calculator-expert-warning/">People interviewed by Fortune</a> were split. One worried that staff would feel like numbers. Another recalled a drug company whose "meeting clocks" were taken down within a week.</p>
+<p>We'd use the live timer alone or with a team that asked for it. With a clock running, the person with an awkward question may keep it to themselves, and that question may be why you met.</p>
+
+<h2>What the number leaves out</h2>
+<ul>
+<li><b>Meetings that feed the meeting.</b> Bain followed one company's weekly executive meeting and counted <a href="https://www.bain.com/insights/the-300000-hour-meeting-fm-blog/">300,000 hours a year</a> once the unit, team and preparation meetings behind it were added. The executives' own time was 7,000 of those. It's one unnamed large company, but the question suits any size: what else happens because this meeting exists?</li>
+<li><b>Late starts.</b> Eight people waiting five minutes is 40 minutes of work, or about 36 at the starting rate.</li>
+<li><b>What the meeting is worth.</b> An hour that prevents a month of rework is cheap at any price. And cancelling a meeting doesn't put cash in the bank. Salaries stay the same, and the hours go to something else.</li>
+</ul>
+
+<h2>How to use it without a row</h2>
+<p>Give the organizer the figure privately, with an option attached. An invented example:</p>
+<blockquote class="copy">Our Thursday review takes about 40 hours of our time a month, roughly 2,150 in salary and benefits. It made two decisions last month. Could we send status in writing and meet every other week for decisions? We can check after eight weeks whether anything slipped.</blockquote>
+<p>State your assumptions: "an average of 80,000 with a 1.4 load factor" is something people can challenge or accept. If the meeting should shrink, <a href="too-many-meetings.html">the meeting audit</a> has wording for that.</p>
+
+<h2>Get what you paid for</h2>
+<p>One of the easiest wastes to prevent is meeting again because nobody wrote down the answer. <a href="end-a-meeting-well.html">Close with owners and dates</a>, and keep them where people can find them.</p>
+<p>For meetings around a table, VoiceVault can write that record. Once everyone agrees, an Android phone records the discussion and sets out what was decided, the next steps and the dates, and you can play the moment behind any line. That can shrink the follow-up box in the calculator. Recaps are free for your first three meetings, then a one-time US$19.99. It works on the phone and doesn't join video calls, so it's no help to a fully remote team.</p>
+<h2>Questions</h2><details><summary>Does it work with Teams, Outlook or Google Calendar?</summary><p>It isn't connected to them. Copy the number of guests and the length from the invite. To run it during a call, keep this page open in another tab and press Start.</p></details><details><summary>Can I use it for the UK or Canada?</summary><p>Yes. Type salaries in your own currency and change the load factor. For the UK, employer National Insurance is 15% of pay above £5,000 a year, before pension and other benefits. With a factor built from that, enter the hours people actually work, not 2,080, because salary already covers their holidays. For Canada, ask payroll for the total employer cost as a share of salary.</p></details><details><summary>Should I use the average salary or each person&#x27;s?</summary><p>The average is enough, and it keeps individual pay private. If one or two people earn far more than the rest, run them separately and add the results.</p></details><details><summary>Does the meeting cost include the recorder or room?</summary><p>No. It counts people's time only. Add travel, room hire and catering yourself where they apply.</p></details><h2>Sources</h2><ul class="sources"><li><a href="https://www.bls.gov/news.release/ecec.nr0.htm" rel="nofollow noopener">US Bureau of Labor Statistics: Employer Costs for Employee Compensation, September 2026</a></li><li><a href="https://www.bls.gov/news.release/PDF/ecec.pdf" rel="nofollow noopener">Bureau of Labor Statistics: full release with tables (PDF)</a></li><li><a href="https://www.bls.gov/opub/hom/ecec/concepts.htm" rel="nofollow noopener">Bureau of Labor Statistics Handbook of Methods: employer cost concepts</a></li><li><a href="https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260331-2" rel="nofollow noopener">Eurostat: hourly labour costs in 2025</a></li><li><a href="https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027" rel="nofollow noopener">GOV.UK: rates and thresholds for employers 2026 to 2027</a></li><li><a href="https://www.dhs.gov/sites/default/files/publications/MeetingCostEstimatorForm508rb.pdf" rel="nofollow noopener">US Department of Homeland Security: Meeting Cost Estimator form</a></li><li><a href="https://www.lucidmeetings.com/sites/default/files/hubfs/Number-Effectiveness-Cost-LucidMeetings.pdf" rel="nofollow noopener">Lucid Meetings: the origins of the common meeting statistics (PDF)</a></li><li><a href="https://www.cbsnews.com/news/shopify-meeting-cost-calculator-tool" rel="nofollow noopener">CBS News: Shopify&#x27;s meeting cost calculator</a></li><li><a href="https://fortune.com/2023/07/13/shopify-meeting-cost-calculator-expert-warning/" rel="nofollow noopener">Fortune: experts on Shopify&#x27;s meeting cost calculator (2023)</a></li><li><a href="https://www.bain.com/insights/the-300000-hour-meeting-fm-blog/" rel="nofollow noopener">Bain: the 300,000-hour meeting</a></li></ul><p class="note">Wage figures come from the US Bureau of Labor Statistics release of 16 December 2026, the newest available. We checked every link on 28 December 2026 and tested the calculator against sums worked by hand.</p></article><h2 style="font-size:24px;margin-top:40px">More guides</h2><div class="more"><a href="too-many-meetings.html">Too many meetings at work: which to cut first, and what to say<span>A two-week meeting audit, evidence on which meetings people tune out of, scripts for saying no to your boss or team, and how many is too many.</span></a><a href="no-meeting-day.html">No-meeting day: does it work, and how do you run one?<span>What studies of meeting-free days and quiet hours really show, including the problem with the 71% figure, plus rules and an announcement to copy.</span></a><a href="end-a-meeting-well.html">How to end a meeting: the last five minutes<span>A word-for-word closing script, phrases for meetings that won&#x27;t end, how to adjourn formally, and how to end a Teams or Google Meet call for everyone.</span></a><a href="meeting-agenda-template.html">Meeting agenda template: how to write one, with 15, 30 and 60 minute examples<span>How to write a meeting agenda in seven steps, with copyable templates for 15, 30 and 60 minutes, a formal version, and what research says.</span></a><a href="stand-up-meeting-format.html">Stand-up meeting format: a 15-minute agenda, and the question to drop<span>A 15-minute stand-up meeting agenda with a script, what to say, a weekly version, and what studies of real stand-ups recommend.</span></a><a href="back-to-back-meetings.html">Back-to-back meetings all day: how to get through them<span>A plan for a day with no gaps: one-minute handover notes, breaks that hold, Outlook and Google Calendar buffer settings, and what the brain study shows.</span></a></div>
+<footer>VoiceVault is made by Kan Canada Trading Corp., British Columbia, Canada · <a href="/voicevault/privacy.html">Privacy policy</a> · <a href="mailto:asoni@kancanada.com">asoni@kancanada.com</a></footer>
+</div>
+</body>
+</html>

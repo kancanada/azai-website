@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Meeting Notes: Prompt and Setup | VoiceVault</title>
+<meta name="description" content="A Claude prompt for meeting notes based on Anthropic&#x27;s own guidance, a project setup for repeat meetings, and what Claude can and can&#x27;t do.">
+<link rel="canonical" href="https://azai.ca/voicevault/guides/claude-meeting-notes.html">
+<link rel="icon" type="image/png" href="../icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="VoiceVault">
+<meta property="og:url" content="https://azai.ca/voicevault/guides/claude-meeting-notes.html">
+<meta property="og:title" content="Claude Meeting Notes: Prompt and Setup | VoiceVault">
+<meta property="og:description" content="A Claude prompt for meeting notes based on Anthropic&#x27;s own guidance, a project setup for repeat meetings, and what Claude can and can&#x27;t do.">
+<meta property="og:image" content="https://azai.ca/voicevault/og-v13.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Claude Meeting Notes: Prompt and Setup | VoiceVault">
+<meta name="twitter:description" content="A Claude prompt for meeting notes based on Anthropic&#x27;s own guidance, a project setup for repeat meetings, and what Claude can and can&#x27;t do.">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "How to use Claude for meeting notes", "description": "A Claude prompt for meeting notes based on Anthropic's own guidance, a project setup for repeat meetings, and what Claude can and can't do.", "dateModified": "2026-12-28", "datePublished": "2026-12-28", "mainEntityOfPage": "https://azai.ca/voicevault/guides/claude-meeting-notes.html", "image": "https://azai.ca/voicevault/og-v13.jpg", "author": {"@type": "Organization", "name": "Kan Canada Trading Corp."}, "publisher": {"@type": "Organization", "name": "Kan Canada Trading Corp.", "url": "https://azai.ca/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Claude free for meeting notes?", "acceptedAnswer": {"@type": "Answer", "text": "You can do everything in the one-meeting prompt on a free account, within its usage limits. Longer transcripts use up more of the allowance."}}, {"@type": "Question", "name": "Can Claude transcribe a recording?", "acceptedAnswer": {"@type": "Answer", "text": "Audio isn't on Anthropic's list of supported uploads. Make the transcript with a recorder app or another tool, then bring the text."}}, {"@type": "Question", "name": "Is Claude better than ChatGPT for meeting notes?", "acceptedAnswer": {"@type": "Answer", "text": "We found no independent test on current models that settles it. Use the one your workplace allows, and spend the time on checking the result."}}, {"@type": "Question", "name": "How do I get minutes instead of notes?", "acceptedAnswer": {"@type": "Answer", "text": "Finish the check first. Then ask Claude to turn the checked notes into minutes with date, attendees, decisions and actions, in a neutral tone and without quotes."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "VoiceVault", "item": "https://azai.ca/voicevault/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://azai.ca/voicevault/guides/"}, {"@type": "ListItem", "position": 3, "name": "How to use Claude for meeting notes", "item": "https://azai.ca/voicevault/guides/claude-meeting-notes.html"}]}]</script>
+<style>
+@font-face{font-family:Geist;src:url(../geist.ttf);font-weight:100 900;font-display:swap}
+:root{--bg:#F4F2FA;--ink:#121214;--ink2:#4A4A57;--ink3:#8A8A98;--violet:#6D4AFF;--line:rgba(18,18,20,.1)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Geist,-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;
+ background:radial-gradient(1000px 700px at 0% 0%,#E4DCFF 0%,transparent 65%),var(--bg) no-repeat}
+a{color:var(--violet)}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;text-decoration:none;color:var(--ink)}
+.brand img{width:30px;height:30px;border-radius:8px}
+nav .links a{color:var(--ink2);text-decoration:none;font-size:14px;margin-left:18px}
+.crumbs{font-size:14px;color:var(--ink3);margin:18px 0 10px}.crumbs a{color:var(--ink3)}
+h1{font-size:clamp(34px,5vw,48px);line-height:1.08;letter-spacing:-.03em;font-weight:700;margin-bottom:14px}
+.meta{font-size:14px;color:var(--ink3);margin-bottom:28px}
+.answer{background:#fff;border-radius:20px;padding:22px 24px;margin:0 0 30px;border-left:4px solid var(--violet)}
+.answer b{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--violet);margin-bottom:6px}
+article h2{font-size:28px;line-height:1.2;letter-spacing:-.02em;margin:42px 0 12px}
+article h3{font-size:20px;margin:28px 0 8px}
+article p,article li{font-size:18px;color:#26262e}
+article p{margin:0 0 16px}
+article ul,article ol{margin:0 0 18px 22px}article li{margin-bottom:8px}
+.table{overflow-x:auto;margin:10px 0 24px;background:#fff;border-radius:16px}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink2)}
+blockquote.copy{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:10px 0 24px;font-size:17px}
+.topics{margin:18px 0 6px}.topics a{display:inline-block;margin:0 14px 8px 0}
+article input[type=number]{font:inherit;color:inherit;width:100%;max-width:260px;padding:10px 14px;margin-top:4px;border:1px solid var(--line);border-radius:12px;background:#fff}
+article button{font:inherit;font-size:16px;font-weight:600;color:#fff;background:var(--violet);border:0;border-radius:999px;padding:12px 24px;margin:0 8px 8px 0;cursor:pointer}article button+button{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.note{font-size:15px;color:var(--ink2)}
+.disclose{font-size:15px;color:var(--ink2);background:rgba(109,74,255,.07);border-radius:14px;padding:14px 18px;margin:0 0 26px}
+.cta{background:#121214;color:#fff;border-radius:26px;padding:30px;margin:44px 0;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.cta div{flex:1 1 300px}.cta h3{font-size:22px;margin-bottom:6px;color:#fff}.cta p{color:#C9C9D6;font-size:16px;margin:0}
+.cta a{background:#E5392F;color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:14px 26px;white-space:nowrap}
+details{border-top:1px solid var(--line);padding:16px 0}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;font-size:18px}
+details p{margin-top:8px}
+.sources li{font-size:15px}
+.more{display:grid;gap:12px;margin:20px 0 40px}
+.more a{display:block;background:#fff;border-radius:16px;padding:16px 20px;text-decoration:none;color:var(--ink);font-weight:600}
+.more a span{display:block;font-weight:400;color:var(--ink2);font-size:15px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:14px;color:var(--ink3)}footer a{color:var(--ink3)}
+</style>
+<script src="/consent.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="brand" href="/voicevault/"><img src="../icon.png" alt="">VoiceVault</a>
+<div class="links"><a href="/voicevault/guides/">Guides</a><a href="/voicevault/">The app</a></div></nav>
+<div class="crumbs"><a href="/voicevault/">VoiceVault</a> › <a href="/voicevault/guides/">Guides</a></div><article><h1>How to use Claude for meeting notes</h1><div class="meta">Updated 28 December 2026 · 6 min read</div><div class="answer"><b>Short answer</b>Paste or attach the transcript first, then ask Claude to copy out every passage with a decision, promise, date or amount, and to write the notes only from those. For a repeating meeting, keep the instructions and the action list in a project. Claude doesn't list audio among the files it accepts, so transcribe the recording before you start.</div><p class="disclose">We make VoiceVault, an Android app that records and transcribes meetings. We haven't run a test of these prompts. They follow Anthropic's published guidance.</p><p>Claude is good company for a long transcript: it can hold a whole meeting at once and answer questions about it afterwards. It needs the transcript as text, though, and it works best when you lay the request out in a particular order. Here is a prompt built on Anthropic's own advice, then a setup that saves you repeating yourself every week.</p>
+
+<h2>A prompt for one meeting</h2>
+<p>The transcript goes first and the request last.</p>
+<blockquote class="copy">&lt;transcript&gt;<br>[paste the transcript, or attach the file and delete these tags]<br>&lt;/transcript&gt;<br><br>&lt;context&gt;<br>Meeting: [name, date]<br>People: [names and roles, spelled correctly]<br>Readers: [who gets the notes, and what they need to do]<br>&lt;/context&gt;<br><br>First, copy out word for word every passage where someone decides, promises, refuses, or gives a date or an amount. Number them and include the time if there is one.<br><br>Then, using only those passages, write:<br>1. Result, in two sentences<br>2. Decisions, with passage numbers<br>3. Actions: who, what, by when, with passage numbers<br>4. Still open<br><br>If an owner or date wasn't said, write "not stated". If you aren't sure something was agreed, put it under "Still open" and say why. If a point has no passage behind it, leave it out.</blockquote>
+<p>Why it's built like this:</p>
+<ul>
+<li><b>Transcript on top.</b> For long inputs, Anthropic says to <a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices">put documents above the instructions</a>, and reports that ending with the question improved answers by up to 30% in its own tests, especially with several documents. That's a vendor's figure and it's for inputs above about 20,000 tokens, more than a typical one-hour meeting. For short ones the order matters less.</li>
+<li><b>Tags around each part.</b> The same guide recommends them, so that Claude doesn't confuse your instructions with something said in the meeting.</li>
+<li><b>Quotes before notes, and permission to be unsure.</b> Both are in <a href="https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations">Anthropic's guide to reducing made-up answers</a>, which also says plainly that these steps don't remove the risk.</li>
+</ul>
+
+<h2>Worked example</h2>
+<p>A made-up exchange about a café refit:</p>
+<blockquote class="copy">[21:10] Kofi: The electrician can start on the 9th.<br>[21:15] Dana: Fine, the 9th then. Who's telling the landlord?<br>[21:19] Kofi: I normally deal with him.<br>[21:24] Dana: Okay. And the counter, are we still saying oak?<br>[21:30] Kofi: Unless it's over two thousand.</blockquote>
+<p>What good notes look like:</p>
+<blockquote class="copy">Decision: Electrician starts on the 9th. [1, 2]<br>Still open: Who tells the landlord. Kofi said he normally deals with him, but didn't say he would this time. [3]<br>Still open: Counter in oak, only if it costs no more than two thousand. No price given yet. [4, 5]</blockquote>
+<p>Weak notes would give Kofi a task he never accepted, and record "oak counter agreed" without the condition. Both are easy to write and easy to miss, because each is nearly true. So follow up in the same chat:</p>
+<blockquote class="copy">For each decision and action, find the passage that supports it. If the passage has a condition, a "normally" or a question in it, move the item to "Still open". Then list anything agreed or promised in the transcript that you left out.</blockquote>
+<p>That last sentence earns its place. In <a href="https://arxiv.org/html/2404.11124v2">a hand check of 35 meeting summaries by GPT-3.5</a>, an older model from another company asked only for a TL;DR, 34 left something out, while only five made something up. A wrong line may catch your eye. A missing one won't.</p>
+
+<h2>For a meeting that repeats: use a project</h2>
+<p>A <a href="https://support.claude.com/en/articles/9517075-what-are-projects">project</a> keeps instructions and files together, so each new chat starts with them. Free accounts can have up to five. For a weekly meeting, we'd set it up once:</p>
+<ol>
+<li>Name it after the meeting.</li>
+<li>In the instructions, put the request part of the prompt, the usual people and their roles, and any words transcripts get wrong: product names, surnames, abbreviations.</li>
+<li>Add the running action list as a file.</li>
+<li>Start a new chat for each meeting and add that week's transcript.</li>
+</ol>
+<p>Then you can ask what one meeting can't tell you:</p>
+<blockquote class="copy">Compare this transcript with the action list. Which items were reported done, which were discussed but not finished, and which weren't mentioned at all? Quote the line for each. Don't mark anything as done unless someone said it was.</blockquote>
+<p>Anthropic is also testing a new version of projects in beta, so your screen may not match older guides. In the new version a project is one running conversation, so add each week's transcript to that.</p>
+
+<h2>Getting the transcript in</h2>
+<ul>
+<li><b>As a file.</b> Claude accepts <a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude">PDF, Word, TXT, RTF and more, up to 20 files a chat</a>. Its list has no audio formats, so transcribe an MP3 or M4A first.</li>
+<li><b>From Google Drive.</b> The <a href="https://support.claude.com/en/articles/10166901-use-google-workspace-connectors">Google Workspace connectors</a> are on every plan, though on Team and Enterprise an owner may need to switch them on. Claude reads the text of a Google Doc, not its images. A Doc added to a chat is a copy from that moment. In a project it stays in sync.</li>
+<li><b>Will it fit?</b> On a paid plan, almost certainly. Anthropic puts <a href="https://support.claude.com/en/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans">200,000 tokens at about 500 pages</a>, and the newest models take more. What runs out first is <a href="https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work">your usage allowance</a>, which resets over time.</li>
+</ul>
+<p>On the web and in the desktop app, Claude can now edit a Google Doc with you, so notes can go straight into your team's running document. Read them before you let that happen.</p>
+
+<h2>Can Claude take the notes itself?</h2>
+<p>In one case. <a href="https://support.claude.com/en/articles/18325154-use-claude-meetings">Claude Meetings</a>, in beta, joins a Google Meet call as a visible participant and saves a transcript, summary and action items. It keeps the transcript, not the audio. As of 28 December 2026 it's for Team and Enterprise plans only. On Free or Pro, or for a meeting in a room, you bring the transcript. Either way, everyone should know and agree.</p>
+
+<h2>Does Claude remember earlier meetings?</h2>
+<p>Partly. <a href="https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context">Memory is on by default</a> for Free, Pro, Max and Ultra, and carries some context from past chats. Searching your past chats is a paid feature. Each project has its own separate memory. We wouldn't trust any of that with a commitment. What was agreed in March belongs in a file in the project, where you can both see it.</p>
+
+<div class="cta"><div><h3>Meeting over. It's off your mind.</h3><p>Press record, and VoiceVault remembers what was said, writes it up and drafts the follow-up, on your phone. Free to start, no account.</p></div><a href="https://play.google.com/store/apps/details?id=com.azai.voicevault&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dguide%26utm_campaign%3Dclaude-meeting-notes">Get it on Google Play</a></div>
+<h2>Where the transcript comes from</h2>
+<p>That's the part our Android app, VoiceVault, does. Put the phone on the table and it records the meeting, transcribes it on the phone, and keeps the audio behind every line, so when Claude quotes a passage you can search those words and hear them. It also writes its own recap of decisions and next steps, free for the first three meetings. Sharing a transcript as text is free. With the US$19.99 one-time unlock, you can back up to your Google Drive, and Claude can read it there through the connector. It doesn't label speakers.</p>
+
+<h2>Privacy, before you paste</h2>
+<p>On personal plans, Anthropic uses chats to improve Claude <a href="https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training">if you allow it</a>, so look at that setting first. Conversations flagged for a safety review can also be used. Incognito chats aren't used for improving models. Rating an answer with a thumb sends the whole conversation as feedback, so don't rate a chat with a client's meeting in it. Work accounts have different terms.</p>
+<p>None of that replaces asking the people who were in the meeting. If the content shouldn't leave your phone at all, read about <a href="private-ai-note-taker.html">note takers that work on the device</a>.</p>
+<p>Prefer ChatGPT? <a href="chatgpt-meeting-notes-prompt.html">Its prompt is arranged differently</a>. If you need a formal record, start from a <a href="meeting-minutes-template.html">minutes template</a> and ask Claude to fill it in.</p>
+<h2>Questions</h2><details><summary>Is Claude free for meeting notes?</summary><p>You can do everything in the one-meeting prompt on a free account, within its usage limits. Longer transcripts use up more of the allowance.</p></details><details><summary>Can Claude transcribe a recording?</summary><p>Audio isn't on Anthropic's list of supported uploads. Make the transcript with a recorder app or another tool, then bring the text.</p></details><details><summary>Is Claude better than ChatGPT for meeting notes?</summary><p>We found no independent test on current models that settles it. Use the one your workplace allows, and spend the time on checking the result.</p></details><details><summary>How do I get minutes instead of notes?</summary><p>Finish the check first. Then ask Claude to turn the checked notes into minutes with date, attendees, decisions and actions, in a neutral tone and without quotes.</p></details><h2>Sources</h2><ul class="sources"><li><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices" rel="nofollow noopener">Anthropic: prompting best practices</a></li><li><a href="https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations" rel="nofollow noopener">Anthropic: reduce hallucinations</a></li><li><a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude" rel="nofollow noopener">Claude Help Center: upload files</a></li><li><a href="https://support.claude.com/en/articles/9517075-what-are-projects" rel="nofollow noopener">Claude Help Center: what are projects</a></li><li><a href="https://support.claude.com/en/articles/10166901-use-google-workspace-connectors" rel="nofollow noopener">Claude Help Center: Google Workspace connectors</a></li><li><a href="https://support.claude.com/en/articles/18325154-use-claude-meetings" rel="nofollow noopener">Claude Help Center: Claude Meetings</a></li><li><a href="https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context" rel="nofollow noopener">Claude Help Center: chat search and memory</a></li><li><a href="https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work" rel="nofollow noopener">Claude Help Center: usage and length limits</a></li><li><a href="https://support.claude.com/en/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans" rel="nofollow noopener">Claude Help Center: context window size</a></li><li><a href="https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training" rel="nofollow noopener">Anthropic Privacy Center: model training</a></li><li><a href="https://arxiv.org/html/2404.11124v2" rel="nofollow noopener">Kirstein et al. (2024): meeting summarization errors</a></li></ul><p class="note">Anthropic's help centre, privacy centre and developer documentation were checked on 28 December 2026. Several of the features described are in beta and may change.</p></article><h2 style="font-size:24px;margin-top:40px">More guides</h2><div class="more"><a href="chatgpt-meeting-notes-prompt.html">ChatGPT prompts for meeting notes, and how to check the result<span>Copy a ChatGPT prompt for meeting notes, minutes or a follow-up email, see where notes go wrong, and check each decision before you send it.</span></a><a href="summarize-meeting-transcript.html">How to summarize a meeting transcript<span>Turn a long meeting transcript into a one-page summary by hand or with AI, with a template, a worked example and the errors to look for.</span></a><a href="meeting-minutes-template.html">How to write meeting minutes, with a template<span>A free meeting minutes template to copy, a worked example, and how to write minutes: what to include, what to leave out, and how to get them done for you.</span></a><a href="action-items-template.html">Action items template<span>A free action items table to copy into Word, Excel, Sheets or email, with agenda and minutes versions, a filled example and how to run the list.</span></a><a href="private-ai-note-taker.html">AI notes for confidential meetings<span>What a cloud AI note taker does with your recordings, what to ask before using one for HR, legal, board or medical meetings, and how on-device apps differ.</span></a><a href="offline-speech-to-text-android.html">Speech-to-text on Android without internet: what actually works<span>Which Android apps really do speech to text offline, from voice typing to full meeting transcripts, and a two-minute test to check any app yourself.</span></a></div>
+<footer>VoiceVault is made by Kan Canada Trading Corp., British Columbia, Canada · <a href="/voicevault/privacy.html">Privacy policy</a> · <a href="mailto:asoni@kancanada.com">asoni@kancanada.com</a></footer>
+</div>
+</body>
+</html>

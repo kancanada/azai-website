@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transcribe Spanish Audio to Text | VoiceVault</title>
+<meta name="description" content="Turn Spanish audio into Spanish text, then English. Tools and limits, error rates by country, and the dialect words software quietly rewrites.">
+<link rel="canonical" href="https://azai.ca/voicevault/guides/transcribe-spanish-audio.html">
+<link rel="icon" type="image/png" href="../icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="VoiceVault">
+<meta property="og:url" content="https://azai.ca/voicevault/guides/transcribe-spanish-audio.html">
+<meta property="og:title" content="Transcribe Spanish Audio to Text | VoiceVault">
+<meta property="og:description" content="Turn Spanish audio into Spanish text, then English. Tools and limits, error rates by country, and the dialect words software quietly rewrites.">
+<meta property="og:image" content="https://azai.ca/voicevault/og-v13.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Transcribe Spanish Audio to Text | VoiceVault">
+<meta name="twitter:description" content="Turn Spanish audio into Spanish text, then English. Tools and limits, error rates by country, and the dialect words software quietly rewrites.">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "How to transcribe Spanish audio, and get it into English", "description": "Turn Spanish audio into Spanish text, then English. Tools and limits, error rates by country, and the dialect words software quietly rewrites.", "dateModified": "2026-12-28", "datePublished": "2026-12-28", "mainEntityOfPage": "https://azai.ca/voicevault/guides/transcribe-spanish-audio.html", "image": "https://azai.ca/voicevault/og-v13.jpg", "author": {"@type": "Organization", "name": "Kan Canada Trading Corp."}, "publisher": {"@type": "Organization", "name": "Kan Canada Trading Corp.", "url": "https://azai.ca/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I translate Spanish audio to English free?", "acceptedAnswer": {"@type": "Answer", "text": "For live speech, Google Translate's Transcribe. For a file of up to 10 minutes, Gemini: ask for the Spanish transcript first, then the English. For something longer, make the Spanish text with any tool you have, and paste it into a translator."}}, {"@type": "Question", "name": "Can Google Translate take an audio file?", "acceptedAnswer": {"@type": "Answer", "text": "Its help page for Transcribe describes speech picked up by the microphone, not an upload. You could play the file aloud near the phone, at some cost in accuracy."}}, {"@type": "Question", "name": "Do I need a different setting for Mexico and Spain?", "acceptedAnswer": {"@type": "Answer", "text": "Choose the closest one if the tool offers it, but don't expect much. In a 2024 study of read sentences, Alexa's Spain and Mexico settings performed about alike, while its US Spanish setting did worse."}}, {"@type": "Question", "name": "Is an automatic transcript enough for a court or an immigration case?", "acceptedAnswer": {"@type": "Answer", "text": "Don't assume so. Ask the office that will receive it what it accepts; many ask for a certified human translation. Use the automatic text to find your way around the recording."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "VoiceVault", "item": "https://azai.ca/voicevault/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://azai.ca/voicevault/guides/"}, {"@type": "ListItem", "position": 3, "name": "How to transcribe Spanish audio, and get it into English", "item": "https://azai.ca/voicevault/guides/transcribe-spanish-audio.html"}]}]</script>
+<style>
+@font-face{font-family:Geist;src:url(../geist.ttf);font-weight:100 900;font-display:swap}
+:root{--bg:#F4F2FA;--ink:#121214;--ink2:#4A4A57;--ink3:#8A8A98;--violet:#6D4AFF;--line:rgba(18,18,20,.1)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Geist,-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;
+ background:radial-gradient(1000px 700px at 0% 0%,#E4DCFF 0%,transparent 65%),var(--bg) no-repeat}
+a{color:var(--violet)}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;text-decoration:none;color:var(--ink)}
+.brand img{width:30px;height:30px;border-radius:8px}
+nav .links a{color:var(--ink2);text-decoration:none;font-size:14px;margin-left:18px}
+.crumbs{font-size:14px;color:var(--ink3);margin:18px 0 10px}.crumbs a{color:var(--ink3)}
+h1{font-size:clamp(34px,5vw,48px);line-height:1.08;letter-spacing:-.03em;font-weight:700;margin-bottom:14px}
+.meta{font-size:14px;color:var(--ink3);margin-bottom:28px}
+.answer{background:#fff;border-radius:20px;padding:22px 24px;margin:0 0 30px;border-left:4px solid var(--violet)}
+.answer b{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--violet);margin-bottom:6px}
+article h2{font-size:28px;line-height:1.2;letter-spacing:-.02em;margin:42px 0 12px}
+article h3{font-size:20px;margin:28px 0 8px}
+article p,article li{font-size:18px;color:#26262e}
+article p{margin:0 0 16px}
+article ul,article ol{margin:0 0 18px 22px}article li{margin-bottom:8px}
+.table{overflow-x:auto;margin:10px 0 24px;background:#fff;border-radius:16px}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink2)}
+blockquote.copy{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:10px 0 24px;font-size:17px}
+.topics{margin:18px 0 6px}.topics a{display:inline-block;margin:0 14px 8px 0}
+article input[type=number]{font:inherit;color:inherit;width:100%;max-width:260px;padding:10px 14px;margin-top:4px;border:1px solid var(--line);border-radius:12px;background:#fff}
+article button{font:inherit;font-size:16px;font-weight:600;color:#fff;background:var(--violet);border:0;border-radius:999px;padding:12px 24px;margin:0 8px 8px 0;cursor:pointer}article button+button{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.note{font-size:15px;color:var(--ink2)}
+.disclose{font-size:15px;color:var(--ink2);background:rgba(109,74,255,.07);border-radius:14px;padding:14px 18px;margin:0 0 26px}
+.cta{background:#121214;color:#fff;border-radius:26px;padding:30px;margin:44px 0;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.cta div{flex:1 1 300px}.cta h3{font-size:22px;margin-bottom:6px;color:#fff}.cta p{color:#C9C9D6;font-size:16px;margin:0}
+.cta a{background:#E5392F;color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:14px 26px;white-space:nowrap}
+details{border-top:1px solid var(--line);padding:16px 0}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;font-size:18px}
+details p{margin-top:8px}
+.sources li{font-size:15px}
+.more{display:grid;gap:12px;margin:20px 0 40px}
+.more a{display:block;background:#fff;border-radius:16px;padding:16px 20px;text-decoration:none;color:var(--ink);font-weight:600}
+.more a span{display:block;font-weight:400;color:var(--ink2);font-size:15px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:14px;color:var(--ink3)}footer a{color:var(--ink3)}
+</style>
+<script src="/consent.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="brand" href="/voicevault/"><img src="../icon.png" alt="">VoiceVault</a>
+<div class="links"><a href="/voicevault/guides/">Guides</a><a href="/voicevault/">The app</a></div></nav>
+<div class="crumbs"><a href="/voicevault/">VoiceVault</a> › <a href="/voicevault/guides/">Guides</a></div><article><h1>How to transcribe Spanish audio, and get it into English</h1><div class="meta">Updated 28 December 2026 · 5 min read</div><div class="answer"><b>Short answer</b>Transcribe in Spanish first, check it, then translate the text into English. Word for Microsoft 365, the Gemini app, ChatGPT on paid plans and many phone recorders can write Spanish down. For someone speaking live, Google Translate's Transcribe shows English as they talk. Expect more mistakes with some accents, and with Spanish and English mixed.</div><p class="disclose">We make VoiceVault, an Android app that transcribes Spanish and doesn't translate. We have not tested the other tools here.</p><p>There are two jobs here, and mixing them up causes most of the trouble. Transcribing turns Spanish speech into Spanish text. Translating turns that text into English. Do them in that order and you can check each one. Ask for English straight from the audio, and a misheard word becomes a fluent, wrong sentence with nothing to compare it to.</p>
+
+<h2>Spanish audio to English text, in three steps</h2>
+<ol>
+<li><b>Get the Spanish text</b> with one of the tools below. Set the language to Spanish yourself where you can.</li>
+<li><b>Check the risky words</b> against the sound: names, numbers, dates and "no".</li>
+<li><b>Translate the text.</b> Keep the Spanish beside it. If you use an AI assistant, this request is a sensible start:</li>
+</ol>
+<blockquote class="copy">Translate this Spanish transcript into English, line by line.<br>Keep the Spanish line above each English line.<br>The speaker is from [country]. If a word is regional or has two meanings, say so in brackets.<br>Don't smooth over anything unclear. Mark it [check].</blockquote>
+
+<div class="table"><table>
+<tr><th>Tool</th><th>Spanish audio</th><th>Know before you start</th></tr>
+<tr><td>Word for Microsoft 365</td><td><a href="https://support.microsoft.com/en-us/word/transcribe-your-recordings">21 country versions</a>, from Argentina to Venezuela</td><td>5 hours of uploads a month; <a href="word-transcribe-audio.html">who has the button</a></td></tr>
+<tr><td>Gemini app</td><td>Upload the file and ask</td><td><a href="https://support.google.com/gemini/answer/14903178?co=GENIE.Platform%3DAndroid">10 minutes of audio</a>, or 3 hours with Google AI Pro or Ultra</td></tr>
+<tr><td>ChatGPT, paid</td><td>Upload the file and ask</td><td><a href="https://help.openai.com/en/articles/8555545-file-uploads-faq">6 minutes a recording</a> in Chat with GPT-6 at Instant</td></tr>
+<tr><td>Google Translate app</td><td><a href="https://support.google.com/translate/answer/9724492?hl=en">Transcribe</a> translates speech as it's spoken</td><td>Live speech, not files</td></tr>
+<tr><td>Pixel Recorder</td><td><a href="https://support.google.com/pixelphone/answer/16267698?hl=en">Live Spanish on Pixel 6 and later</a></td><td>Its own recordings</td></tr>
+<tr><td>Samsung Voice Recorder</td><td><a href="https://www.samsung.com/us/support/answer/ANS10000942/">Spanish for Spain, Mexico and the US</a>, with translation</td><td>Supported Galaxy models</td></tr>
+<tr><td>WhatsApp voice messages</td><td>Spanish is one of <a href="https://faq.whatsapp.com/241617298315321/?cms_platform=android">four languages on Android</a></td><td>Text in Spanish only</td></tr>
+</table></div>
+
+<h2>How accurate is it? It depends on who is speaking</h2>
+<p>A team from Stanford and Google <a href="https://www.isca-archive.org/interspeech_2026/nieto26_interspeech.pdf">compared speech tools on Spanish podcasts</a> at Interspeech 2026, using ten hours of audio from 34 speakers in five countries. People checked every transcript and kept regional wording. These are the shares of words each tool got wrong:</p>
+<div class="table"><table>
+<tr><th>Speakers</th><th>Otter: men / women</th><th>GPT-4o Transcribe: men / women</th><th>Whisper v3: men / women</th></tr>
+<tr><td>Dominican Republic</td><td>4.9% / 8.2%</td><td>4.0% / 5.6%</td><td>2.6% / 4.0%</td></tr>
+<tr><td>Argentina</td><td>7.7% / 4.5%</td><td>7.8% / 3.2%</td><td>4.8% / 1.9%</td></tr>
+<tr><td>Mexico</td><td>10.6% / 8.2%</td><td>11.1% / 5.9%</td><td>7.5% / 4.7%</td></tr>
+<tr><td>Spain</td><td>9.3% / 8.4%</td><td>14.3% / 9.4%</td><td>6.1% / 5.3%</td></tr>
+<tr><td>Chile</td><td>17.2% / 7.7%</td><td>16.0% / 9.6%</td><td>9.1% / 5.6%</td></tr>
+</table></div>
+<p>Two cautions. These were well-recorded podcasts with one voice at a time, so a noisy kitchen will do worse. And with only a few speakers for each country, one person can move a number.</p>
+<p>Nor is there a fixed ranking of accents. A <a href="https://arxiv.org/html/2602.24002v1">2026 study of YouTube's captions</a> found Argentine Spanish the hardest, at 24%, and Puerto Rican women the easiest, at 16%. It used other recordings, mostly read sentences, and stricter scoring that counted capital letters. What the two agree on is that the speaker's country changes the result. Test a minute of your own recording before you trust an hour.</p>
+<p>Old field recordings are harder still: on archive interviews with <a href="https://aclanthology.org/2026.nlpcss-1.8.pdf">elderly rural speakers across Spain</a>, averaging 73 years old, Whisper got 31% of words wrong. Don't put that down to age alone, because it got 29% wrong for the interviewers on the same recordings. Some of the "mistakes" are spelling too: the archive writes "comprao" and "pa" where the software writes "comprado" and "para".</p>
+
+<h2>What the software changes without telling you</h2>
+<p>That spelling point matters more than it looks. Some tools don't mishear dialect; they correct it. The podcast study shows how Whisper did it:</p>
+<div class="table"><table>
+<tr><th>Said</th><th>Often written</th><th>Why you'd care</th></tr>
+<tr><td>"tenís" (Chile)</td><td>"tenés" or similar</td><td>Reads like another country's Spanish</td></tr>
+<tr><td>"tenés", "podés" (Argentina)</td><td>"tienes", "puedes"</td><td>The quote is no longer what they said</td></tr>
+<tr><td>"cachai", "weón" (Chile)</td><td>A wrong word, or none</td><td>Tone and meaning go missing</td></tr>
+<tr><td>"pues", as a filler</td><td>Nothing</td><td>Fine in notes, not in a verbatim quote</td></tr>
+</table></div>
+<p>For meeting notes, that tidying is harmless. For an interview, research or a dispute, put the regional forms back by ear and note that you did. Our guide to <a href="interview-transcription-format.html">interview transcript formats</a> covers how to mark such edits.</p>
+
+<h3>Spanish mixed with English</h3>
+<p>"Mándame el invoice antes del Friday" is an ordinary way to talk in a bilingual office, and awkward for software. In a <a href="https://huggingface.co/blog/ServiceNow-AI/code-switching">company benchmark using synthetic voices</a>, Whisper's turbo version, left to detect the language itself, tended to translate mixed speech into English instead of writing down what was said. So set the language to Spanish, then check every English word, name and brand.</p>
+
+<h2>Check these before you translate</h2>
+<ul>
+<li><b>Sesenta and setenta.</b> 60 and 70 differ by one consonant. Replay both.</li>
+<li><b>Billón.</b> In standard Spanish it's a million million. Spain's language advisers at Fundéu <a href="https://www.bbva.com/es/fundeu-bbva-recomienda-milmillonario-mejor-billonario/">recommend "milmillonario"</a>, not "billonario", for what Americans call a billionaire. An English "billion" is "mil millones".</li>
+<li><b>1.500 or 1,500.</b> The decimal sign varies by country, as a <a href="https://theobjective.com/sociedad/2025-09-01/coma-punto-signo-correcto-escribir-decimales/">news report of the Royal Spanish Academy's guidance</a> sets out: usually a comma in Spain, Argentina, Chile and Colombia, and a point in Mexico and Central America. Write the amount in words if money depends on it.</li>
+<li><b>Accents that change meaning.</b> "Pago" is I pay; "pagó" is he, she or you paid.</li>
+<li><b>Ahora and ahorita.</b> Depending on the country, "ahorita" can mean this second or some time later. Ask for a clock time.</li>
+</ul>
+
+<div class="cta"><div><h3>Meeting over. It's off your mind.</h3><p>Press record, and VoiceVault remembers what was said, writes it up and drafts the follow-up, on your phone. Free to start, no account.</p></div><a href="https://play.google.com/store/apps/details?id=com.azai.voicevault&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dguide%26utm_campaign%3Dtranscribe-spanish-audio">Get it on Google Play</a></div>
+<h2>For Spanish meetings on an Android phone</h2>
+<p>VoiceVault, our app, is for meetings you'd rather take part in than write down. It records on an Android 10 or newer phone and writes the transcript there, in Spanish. The recap of decisions, next steps and dates comes in Spanish too, and so does the draft follow-up you edit and send. Tap a line to hear whether it was "sesenta" or "setenta". Recording and transcribing are free, with recaps for your first three meetings. It does not translate, so for English text you'd share the Spanish and use a translator.</p>
+
+<h2>Worked example: an order by phone message</h2>
+<p>Made-up case. Ortega, a supplier, leaves a message. The software writes:</p>
+<blockquote class="copy">sí mira al final son setenta cajas no sesenta y el pago lo hacemos el martes trece si te parece</blockquote>
+<ol>
+<li>Replay "setenta cajas no sesenta". It's 70, correcting an earlier 60.</li>
+<li>Check the calendar. If the 13th isn't a Tuesday, ask which one Ortega meant.</li>
+<li>Add punctuation, because it carries the meaning: "Son setenta cajas, no sesenta."</li>
+<li>Translate: "In the end it's 70 boxes, not 60, and we'll make the payment on Tuesday the 13th, if that suits you."</li>
+<li>Reply in Spanish with the figures: "Confirmo: 70 cajas, pago el martes 13. ¿Correcto?"</li>
+</ol>
+<p>The last step beats any amount of proofreading. The person who said it checks it for you. If you're recording a conversation yourself, ask everyone first, in the language they're most comfortable in.</p>
+<p>Working in French as well? See <a href="transcribe-french-audio.html">transcribing French audio</a>.</p>
+<h2>Questions</h2><details><summary>Can I translate Spanish audio to English free?</summary><p>For live speech, Google Translate's Transcribe. For a file of up to 10 minutes, Gemini: ask for the Spanish transcript first, then the English. For something longer, make the Spanish text with any tool you have, and paste it into a translator.</p></details><details><summary>Can Google Translate take an audio file?</summary><p>Its help page for <a href="https://support.google.com/translate/answer/9724492?hl=en">Transcribe</a> describes speech picked up by the microphone, not an upload. You could play the file aloud near the phone, at some cost in accuracy.</p></details><details><summary>Do I need a different setting for Mexico and Spain?</summary><p>Choose the closest one if the tool offers it, but don't expect much. In a <a href="https://www.mdpi.com/2076-3417/14/11/4734">2024 study</a> of read sentences, Alexa's Spain and Mexico settings performed about alike, while its US Spanish setting did worse.</p></details><details><summary>Is an automatic transcript enough for a court or an immigration case?</summary><p>Don't assume so. Ask the office that will receive it what it accepts; many ask for a certified human translation. Use the automatic text to find your way around the recording.</p></details><h2>Sources</h2><ul class="sources"><li><a href="https://support.microsoft.com/en-us/word/transcribe-your-recordings" rel="nofollow noopener">Microsoft Support: transcribe your recordings</a></li><li><a href="https://support.google.com/gemini/answer/14903178?co=GENIE.Platform%3DAndroid" rel="nofollow noopener">Gemini Apps Help: attach and analyze files (Android)</a></li><li><a href="https://help.openai.com/en/articles/8555545-file-uploads-faq" rel="nofollow noopener">OpenAI Help: uploading files, audio and videos to ChatGPT</a></li><li><a href="https://support.google.com/translate/answer/9724492?hl=en" rel="nofollow noopener">Google Translate Help: Transcribe</a></li><li><a href="https://support.google.com/pixelphone/answer/16267698?hl=en" rel="nofollow noopener">Pixel Phone Help: create, edit and manage transcriptions</a></li><li><a href="https://www.samsung.com/us/support/answer/ANS10000942/" rel="nofollow noopener">Samsung: Voice Recorder with Galaxy AI</a></li><li><a href="https://faq.whatsapp.com/241617298315321/?cms_platform=android" rel="nofollow noopener">WhatsApp Help Center: voice message transcripts (Android)</a></li><li><a href="https://www.isca-archive.org/interspeech_2026/nieto26_interspeech.pdf" rel="nofollow noopener">Nieto et al., Interspeech 2026: dialect bias across Spanish and French varieties</a></li><li><a href="https://arxiv.org/html/2602.24002v1" rel="nofollow noopener">Jimenez and Kern 2026: YouTube&#x27;s Spanish captions by dialect</a></li><li><a href="https://aclanthology.org/2026.nlpcss-1.8.pdf" rel="nofollow noopener">Bonilla 2026: Whisper on rural Spanish recordings</a></li><li><a href="https://huggingface.co/blog/ServiceNow-AI/code-switching" rel="nofollow noopener">ServiceNow 2026: benchmark on mixed-language speech</a></li><li><a href="https://www.bbva.com/es/fundeu-bbva-recomienda-milmillonario-mejor-billonario/" rel="nofollow noopener">BBVA and Fundéu: milmillonario, not billonario</a></li><li><a href="https://theobjective.com/sociedad/2025-09-01/coma-punto-signo-correcto-escribir-decimales/" rel="nofollow noopener">The Objective: the RAE on decimal comma or point</a></li><li><a href="https://www.mdpi.com/2076-3417/14/11/4734" rel="nofollow noopener">Applied Sciences 2024: Alexa and Whisper on Spanish accents</a></li></ul><p class="note">Product steps and languages were read on 28 December 2026. Error rates come from the linked studies, each with its own recordings and scoring.</p></article><h2 style="font-size:24px;margin-top:40px">More guides</h2><div class="more"><a href="word-transcribe-audio.html">How to transcribe audio to text in Word<span>Word&#x27;s Transcribe on Windows, Mac and the web: steps, who has the button, the 5-hour limit, languages, and what older versions and phones can&#x27;t do.</span></a><a href="transcribe-french-audio.html">How to transcribe French audio to text, including Quebec French<span>Free ways to transcribe French audio, published error rates for Quebec French, and the silent endings and missing &#x27;ne&#x27; to check before you rely on it.</span></a><a href="whatsapp-voice-message-to-text.html">How to turn a WhatsApp voice message into text on Android<span>Turn on WhatsApp&#x27;s own transcripts, see which languages Android supports, fix a missing Transcribe option, and handle other languages.</span></a><a href="transcribe-interview-android.html">How to record and transcribe an interview on Android, privately<span>For journalists, researchers and hiring managers: get consent, record clean audio, check every quote, and keep sensitive interviews off cloud services.</span></a><a href="offline-speech-to-text-android.html">Speech-to-text on Android without internet: what actually works<span>Which Android apps really do speech to text offline, from voice typing to full meeting transcripts, and a two-minute test to check any app yourself.</span></a><a href="transcribe-voice-memo-android.html">How to transcribe voice memos on Android<span>Turn a voice memo into text on a Pixel, a Galaxy or any other Android phone: steps, languages, free limits, and what makes the text accurate.</span></a></div>
+<footer>VoiceVault is made by Kan Canada Trading Corp., British Columbia, Canada · <a href="/voicevault/privacy.html">Privacy policy</a> · <a href="mailto:asoni@kancanada.com">asoni@kancanada.com</a></footer>
+</div>
+</body>
+</html>

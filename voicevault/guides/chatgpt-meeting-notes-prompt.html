@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ChatGPT Meeting Notes Prompts to Copy | VoiceVault</title>
+<meta name="description" content="Copy a ChatGPT prompt for meeting notes, minutes or a follow-up email, see where notes go wrong, and check each decision before you send it.">
+<link rel="canonical" href="https://azai.ca/voicevault/guides/chatgpt-meeting-notes-prompt.html">
+<link rel="icon" type="image/png" href="../icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="VoiceVault">
+<meta property="og:url" content="https://azai.ca/voicevault/guides/chatgpt-meeting-notes-prompt.html">
+<meta property="og:title" content="ChatGPT Meeting Notes Prompts to Copy | VoiceVault">
+<meta property="og:description" content="Copy a ChatGPT prompt for meeting notes, minutes or a follow-up email, see where notes go wrong, and check each decision before you send it.">
+<meta property="og:image" content="https://azai.ca/voicevault/og-v13.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ChatGPT Meeting Notes Prompts to Copy | VoiceVault">
+<meta name="twitter:description" content="Copy a ChatGPT prompt for meeting notes, minutes or a follow-up email, see where notes go wrong, and check each decision before you send it.">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "ChatGPT prompts for meeting notes, and how to check the result", "description": "Copy a ChatGPT prompt for meeting notes, minutes or a follow-up email, see where notes go wrong, and check each decision before you send it.", "dateModified": "2026-12-28", "datePublished": "2026-12-28", "mainEntityOfPage": "https://azai.ca/voicevault/guides/chatgpt-meeting-notes-prompt.html", "image": "https://azai.ca/voicevault/og-v13.jpg", "author": {"@type": "Organization", "name": "Kan Canada Trading Corp."}, "publisher": {"@type": "Organization", "name": "Kan Canada Trading Corp.", "url": "https://azai.ca/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What should ChatGPT meeting notes include?", "acceptedAnswer": {"@type": "Answer", "text": "The outcome, decisions, actions with owner and date, and open questions. We'd leave out the list of topics discussed, or keep each to one line."}}, {"@type": "Question", "name": "Can I use the same prompt every time?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Save it as a note or put it in a project's instructions, and change only the names, date and purpose."}}, {"@type": "Question", "name": "What if the transcript is too long to paste?", "acceptedAnswer": {"@type": "Answer", "text": "Upload it as a file. If the notes come back thin, split the transcript at the agenda items, run the prompt on each part, then ask for one combined list of decisions and actions."}}, {"@type": "Question", "name": "Can ChatGPT tell who said what?", "acceptedAnswer": {"@type": "Answer", "text": "Only if the transcript shows it. With no speaker labels, ask for \"speaker not shown\" instead of a guess, and fill in the names yourself."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "VoiceVault", "item": "https://azai.ca/voicevault/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://azai.ca/voicevault/guides/"}, {"@type": "ListItem", "position": 3, "name": "ChatGPT prompts for meeting notes, and how to check the result", "item": "https://azai.ca/voicevault/guides/chatgpt-meeting-notes-prompt.html"}]}]</script>
+<style>
+@font-face{font-family:Geist;src:url(../geist.ttf);font-weight:100 900;font-display:swap}
+:root{--bg:#F4F2FA;--ink:#121214;--ink2:#4A4A57;--ink3:#8A8A98;--violet:#6D4AFF;--line:rgba(18,18,20,.1)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Geist,-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;
+ background:radial-gradient(1000px 700px at 0% 0%,#E4DCFF 0%,transparent 65%),var(--bg) no-repeat}
+a{color:var(--violet)}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;text-decoration:none;color:var(--ink)}
+.brand img{width:30px;height:30px;border-radius:8px}
+nav .links a{color:var(--ink2);text-decoration:none;font-size:14px;margin-left:18px}
+.crumbs{font-size:14px;color:var(--ink3);margin:18px 0 10px}.crumbs a{color:var(--ink3)}
+h1{font-size:clamp(34px,5vw,48px);line-height:1.08;letter-spacing:-.03em;font-weight:700;margin-bottom:14px}
+.meta{font-size:14px;color:var(--ink3);margin-bottom:28px}
+.answer{background:#fff;border-radius:20px;padding:22px 24px;margin:0 0 30px;border-left:4px solid var(--violet)}
+.answer b{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--violet);margin-bottom:6px}
+article h2{font-size:28px;line-height:1.2;letter-spacing:-.02em;margin:42px 0 12px}
+article h3{font-size:20px;margin:28px 0 8px}
+article p,article li{font-size:18px;color:#26262e}
+article p{margin:0 0 16px}
+article ul,article ol{margin:0 0 18px 22px}article li{margin-bottom:8px}
+.table{overflow-x:auto;margin:10px 0 24px;background:#fff;border-radius:16px}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink2)}
+blockquote.copy{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:10px 0 24px;font-size:17px}
+.topics{margin:18px 0 6px}.topics a{display:inline-block;margin:0 14px 8px 0}
+article input[type=number]{font:inherit;color:inherit;width:100%;max-width:260px;padding:10px 14px;margin-top:4px;border:1px solid var(--line);border-radius:12px;background:#fff}
+article button{font:inherit;font-size:16px;font-weight:600;color:#fff;background:var(--violet);border:0;border-radius:999px;padding:12px 24px;margin:0 8px 8px 0;cursor:pointer}article button+button{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.note{font-size:15px;color:var(--ink2)}
+.disclose{font-size:15px;color:var(--ink2);background:rgba(109,74,255,.07);border-radius:14px;padding:14px 18px;margin:0 0 26px}
+.cta{background:#121214;color:#fff;border-radius:26px;padding:30px;margin:44px 0;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.cta div{flex:1 1 300px}.cta h3{font-size:22px;margin-bottom:6px;color:#fff}.cta p{color:#C9C9D6;font-size:16px;margin:0}
+.cta a{background:#E5392F;color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:14px 26px;white-space:nowrap}
+details{border-top:1px solid var(--line);padding:16px 0}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;font-size:18px}
+details p{margin-top:8px}
+.sources li{font-size:15px}
+.more{display:grid;gap:12px;margin:20px 0 40px}
+.more a{display:block;background:#fff;border-radius:16px;padding:16px 20px;text-decoration:none;color:var(--ink);font-weight:600}
+.more a span{display:block;font-weight:400;color:var(--ink2);font-size:15px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:14px;color:var(--ink3)}footer a{color:var(--ink3)}
+</style>
+<script src="/consent.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="brand" href="/voicevault/"><img src="../icon.png" alt="">VoiceVault</a>
+<div class="links"><a href="/voicevault/guides/">Guides</a><a href="/voicevault/">The app</a></div></nav>
+<div class="crumbs"><a href="/voicevault/">VoiceVault</a> › <a href="/voicevault/guides/">Guides</a></div><article><h1>ChatGPT prompts for meeting notes, and how to check the result</h1><div class="meta">Updated 28 December 2026 · 6 min read</div><div class="answer"><b>Short answer</b>Give ChatGPT the transcript, the attendees and the purpose, then ask for decisions, actions and open questions, each with its time and exact words. Tell it to write "not stated" when no owner or date was given. Then send a second prompt asking what the notes missed. Look up every quote behind a decision before you share anything.</div><p class="disclose">We make VoiceVault, which writes meeting recaps on Android phones. We haven't run a test of these prompts. They follow OpenAI's guidance and the published research linked here.</p><p>You have a transcript and you want notes you can send without rereading the whole thing. The prompt below does that. What makes it useful isn't clever wording. It asks for something you can check: a time and the exact words behind every line that commits somebody to something.</p>
+
+<h2>The prompt</h2>
+<p>Paste it into ChatGPT, fill in the brackets, and put your transcript between the two lines.</p>
+<blockquote class="copy">Write meeting notes from the transcript below, for [who will read them].<br><br>Meeting: [name, date]<br>People and roles: [names, spelled correctly]<br>Purpose: [what the meeting was meant to settle]<br><br>Use this structure:<br>1. Outcome, in two sentences<br>2. Decisions: what was decided, who agreed, time in transcript, exact words<br>3. Actions: who, what, by when, time, exact words<br>4. Open questions, and who can answer each<br>5. Facts and figures mentioned<br><br>Rules:<br>- Use only the transcript.<br>- A suggestion, a "maybe" or a "let me check" is not a decision or an action. List it under open questions.<br>- If no owner or date was said, write "not stated".<br>- If a passage is garbled, write "unclear" and give the time.<br><br>--- TRANSCRIPT ---<br>[paste here]<br>--- END ---<br><br>Now write the notes using the structure and rules above. Every decision and action needs its exact words.</blockquote>
+<p>Two choices in there come from OpenAI. Its help centre advises being <a href="https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt">clear and specific and giving enough context</a>, which is why the names, reader and purpose are at the top. And its developer guide for GPT-4.1 found that with long material, <a href="https://developers.openai.com/cookbook/examples/gpt4-1_prompting_guide">instructions work best both before and after it</a>, so the last line repeats the main rules. That guide was written for one older model, but repeating yourself costs nothing.</p>
+<p>If your transcript has no times, delete those parts. Don't leave them in, or you invite made-up ones.</p>
+
+<h2>Why "be accurate" isn't in it</h2>
+<p>It's the line most people would add. In <a href="https://arxiv.org/pdf/2504.00025">a 2025 study of 4,900 AI summaries</a>, it backfired. Researchers had AI models summarize scientific papers, and in the tests where they added a request to avoid inaccuracies, it made the summaries more likely to claim more than the paper did, not less. GPT-3.5, for one, stated broad conclusions in 61% of its summaries with a plain request and 70% with that one (the original abstracts: 54%). Science papers aren't meetings, and those were 2023 to 2025 models. Still, a plea for accuracy is no safeguard. A quote you can look up is.</p>
+
+<h2>The second prompt: find what's missing</h2>
+<p>In the meeting research we read, notes go wrong by leaving things out more often than by making things up. When researchers <a href="https://arxiv.org/html/2404.11124v2">checked GPT-3.5's summaries of 35 meetings</a> by hand, made with nothing more than a request for a TL;DR, 34 had missing information and five contained something invented. That model is old and today's are better, so take the pattern, not the numbers. It's the reason to send this next, in the same chat:</p>
+<blockquote class="copy">Go through the transcript again from start to finish. Don't rewrite the notes. List only:<br>1. Anything agreed, promised or refused that isn't in the notes<br>2. Any decision that was changed or reversed later in the meeting<br>3. Any line in the notes whose quote doesn't fully support it<br>4. Dates, amounts and names that appear in more than one version<br>Give the time and exact words for each. If a list is empty, say so.</blockquote>
+<p>This helps, but it isn't proof. In <a href="https://arxiv.org/html/2407.11919v1">a test on 200 meeting summaries with known mistakes</a>, GPT-4 Turbo judged errors correctly about 89% of the time on average, but only about 72% for invented content. The last check is yours.</p>
+
+<h2>Worked example</h2>
+<p>A made-up piece of transcript:</p>
+<blockquote class="copy">[14:02] Noor: So are we going with the Leeds venue?<br>[14:06] Ben: I like it. I'd want to see the deposit terms first.<br>[14:11] Noor: Okay. I can ask them for the terms.<br>[14:15] Ben: Great, let's do that then.</blockquote>
+<p>A plausible but wrong set of notes:</p>
+<blockquote class="copy">Decision: The team chose the Leeds venue.<br>Action: Noor to confirm the booking by Friday.</blockquote>
+<p>Every word sounds right. Nobody chose the venue, nobody mentioned Friday, and Noor offered to ask for terms, not to book. With quotes demanded, the notes should look like this:</p>
+<blockquote class="copy">Decisions: none.<br>Actions: Noor to ask the Leeds venue for its deposit terms. Date: not stated. [14:11] "I can ask them for the terms."<br>Open: Whether to book Leeds. Ben wants to see the deposit terms first. [14:06]</blockquote>
+<p>"Let's do that then" is the trap. It answers the line just before it, not the question at the top.</p>
+
+<h2>Shorter prompts for one job</h2>
+<p><b>Formal minutes</b></p>
+<blockquote class="copy">Turn the checked notes above into minutes. Include date, attendees, apologies, and for each agenda item: the matter, the decision, any vote as stated, and actions with owner and date. Neutral tone, past tense, no quotes, no account of who argued what. Leave a blank where something wasn't stated.</blockquote>
+<p><b>The follow-up email</b></p>
+<blockquote class="copy">Write a follow-up email from the checked notes. Under 120 words. Start with what was decided. Then one line per person with their action and date. End by asking people to correct anything I have wrong. Don't add anything that isn't in the notes.</blockquote>
+<p><b>Only what I owe</b></p>
+<blockquote class="copy">My name is [name]. From the transcript, list what I said I would do and what others said they would do for me. Exact words and time for each. Separate firm promises from "I'll try".</blockquote>
+<p>Run these after the notes are checked. An email built on a wrong decision spreads it.</p>
+
+<h2>Getting the transcript in</h2>
+<ul>
+<li><b>As text or a file.</b> ChatGPT takes Word, PDF and TXT files <a href="https://help.openai.com/en/articles/8555545-file-uploads-faq">on the free plan as well as paid ones</a>. Free accounts are limited to three file uploads a day, so pasting saves an upload.</li>
+<li><b>As audio.</b> Audio uploads aren't on the free plan. On eligible paid plans, one model setting handles <a href="https://help.openai.com/en/articles/8555545-file-uploads-faq">up to six minutes per recording</a>, and OpenAI calls longer files best effort. For a normal meeting, transcribe first. <a href="chatgpt-transcribe-audio.html">What ChatGPT can do with audio</a> has the details.</li>
+</ul>
+
+<h2>Can ChatGPT take the notes itself?</h2>
+<p>On a Mac, with some paid plans, yes. These were the routes on 28 December 2026.</p>
+<ul>
+<li><a href="https://help.openai.com/en/articles/11487532-chatgpt-record">Record</a>, in the ChatGPT Classic app for macOS, on Plus, Pro, Business, Enterprise and Edu. Up to two hours a session, and OpenAI says it works best in English.</li>
+<li><a href="https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt">The Meetings plugin</a>, in the newer macOS desktop app. It captures the microphone and the computer's sound without joining the call. It's in beta on Pro and Business, with a more limited test on Enterprise, and a session stops at four hours. The same page says note-taking through "your dot" is also rolling out to eligible Business and Enterprise users.</li>
+</ul>
+<p>Neither help page offers it on Android or Windows. OpenAI's own instructions are to get consent and review the result. So on a phone, the prompt above plus a transcript is the way.</p>
+
+<h2>What to check before you send</h2>
+<ol>
+<li>Look up the quote behind each decision and action. Read two lines either side.</li>
+<li>Check who said it. Many transcripts have no speaker names, and ChatGPT may still offer an owner.</li>
+<li>Check names, amounts and dates against the invitation or the document.</li>
+<li>Read the last ten minutes of the transcript yourself. A late change of mind is easy to miss.</li>
+<li>Remove what the reader shouldn't see: health, pay, remarks about people not in the room.</li>
+</ol>
+
+<div class="cta"><div><h3>Meeting over. It's off your mind.</h3><p>Press record, and VoiceVault remembers what was said, writes it up and drafts the follow-up, on your phone. Free to start, no account.</p></div><a href="https://play.google.com/store/apps/details?id=com.azai.voicevault&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dguide%26utm_campaign%3Dchatgpt-meeting-notes-prompt">Get it on Google Play</a></div>
+<h2>If you'd rather not write a prompt</h2>
+<p>We make VoiceVault, an Android app for the documenting part of this job. It records the meeting in the room or on speaker, transcribes it on the phone, and writes the decisions, next steps and dates. Each line plays the moment it came from, which is the same check as the quotes above, by ear. The first three meetings include recaps and a drafted follow-up. After that, unlimited recaps cost US$19.99 once. For rewriting in a particular style, ChatGPT is the better tool, and you can share the transcript to it as text.</p>
+
+<h2>Is it all right to paste a meeting in?</h2>
+<p>That's two questions. The first is whether your employer, client and colleagues allow it, so ask. The second is what OpenAI does with it. On Free, Plus and Pro, chats can be used to improve its models <a href="https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt">unless you turn that off</a>: Settings, Data controls, "Improve the model for everyone". A temporary chat isn't used for training and stays out of your history, though OpenAI may keep it for up to 30 days. Business, Enterprise and Edu data isn't used for training by default.</p>
+<p>Using Claude instead? It prefers the transcript first and the question last, so <a href="claude-meeting-notes.html">the prompt is laid out differently</a>. For the method without any particular tool, see <a href="summarize-meeting-transcript.html">how to summarize a transcript</a>.</p>
+<h2>Questions</h2><details><summary>What should ChatGPT meeting notes include?</summary><p>The outcome, decisions, actions with owner and date, and open questions. We'd leave out the list of topics discussed, or keep each to one line.</p></details><details><summary>Can I use the same prompt every time?</summary><p>Yes. Save it as a note or put it in a project's instructions, and change only the names, date and purpose.</p></details><details><summary>What if the transcript is too long to paste?</summary><p>Upload it as a file. If the notes come back thin, split the transcript at the agenda items, run the prompt on each part, then ask for one combined list of decisions and actions.</p></details><details><summary>Can ChatGPT tell who said what?</summary><p>Only if the transcript shows it. With no speaker labels, ask for "speaker not shown" instead of a guess, and fill in the names yourself.</p></details><h2>Sources</h2><ul class="sources"><li><a href="https://help.openai.com/en/articles/8555545-file-uploads-faq" rel="nofollow noopener">OpenAI Help: file uploads FAQ</a></li><li><a href="https://help.openai.com/en/articles/11487532-chatgpt-record" rel="nofollow noopener">OpenAI Help: ChatGPT Record</a></li><li><a href="https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt" rel="nofollow noopener">OpenAI Help: the Meetings plugin in ChatGPT</a></li><li><a href="https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt" rel="nofollow noopener">OpenAI Help: data controls in ChatGPT</a></li><li><a href="https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt" rel="nofollow noopener">OpenAI Help: prompt engineering best practices</a></li><li><a href="https://developers.openai.com/cookbook/examples/gpt4-1_prompting_guide" rel="nofollow noopener">OpenAI: GPT-4.1 prompting guide</a></li><li><a href="https://arxiv.org/pdf/2504.00025" rel="nofollow noopener">Peters and Chin-Yee (2025): generalization bias in LLM summaries of science</a></li><li><a href="https://arxiv.org/html/2404.11124v2" rel="nofollow noopener">Kirstein et al. (2024): What&#x27;s under the hood, meeting summarization errors</a></li><li><a href="https://arxiv.org/html/2407.11919v1" rel="nofollow noopener">Kirstein et al. (2025): error detection in meeting summaries</a></li></ul><p class="note">OpenAI's help pages, its GPT-4.1 prompting guide and the three studies were checked on 28 December 2026. Plans and limits change, so look at the linked page.</p></article><h2 style="font-size:24px;margin-top:40px">More guides</h2><div class="more"><a href="claude-meeting-notes.html">How to use Claude for meeting notes<span>A Claude prompt for meeting notes based on Anthropic&#x27;s own guidance, a project setup for repeat meetings, and what Claude can and can&#x27;t do.</span></a><a href="chatgpt-transcribe-audio.html">Can ChatGPT transcribe audio? What it can and can&#x27;t do<span>Yes on paid plans, no on Free. Formats, the 6-minute limit, video, live recording, why it fails, and how to catch invented text.</span></a><a href="summarize-meeting-transcript.html">How to summarize a meeting transcript<span>Turn a long meeting transcript into a one-page summary by hand or with AI, with a template, a worked example and the errors to look for.</span></a><a href="meeting-action-items.html">How to write action items people actually do<span>Why meeting action items get dropped, the four things each one needs, before-and-after examples, and how to follow up without nagging.</span></a><a href="follow-up-email-after-meeting.html">Follow up email after a meeting: examples and a template<span>A short template, six worked examples (business, vendor, event, recruiter, virtual, undecided), and what email research says about timing and length.</span></a><a href="offline-speech-to-text-android.html">Speech-to-text on Android without internet: what actually works<span>Which Android apps really do speech to text offline, from voice typing to full meeting transcripts, and a two-minute test to check any app yourself.</span></a></div>
+<footer>VoiceVault is made by Kan Canada Trading Corp., British Columbia, Canada · <a href="/voicevault/privacy.html">Privacy policy</a> · <a href="mailto:asoni@kancanada.com">asoni@kancanada.com</a></footer>
+</div>
+</body>
+</html>

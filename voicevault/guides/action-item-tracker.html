@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Action Item Tracker Template for Excel | VoiceVault</title>
+<meta name="description" content="Copy an action item tracker for Excel or Google Sheets: headers, status list, and formulas that flag overdue items and show which dates keep slipping.">
+<link rel="canonical" href="https://azai.ca/voicevault/guides/action-item-tracker.html">
+<link rel="icon" type="image/png" href="../icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="VoiceVault">
+<meta property="og:url" content="https://azai.ca/voicevault/guides/action-item-tracker.html">
+<meta property="og:title" content="Action Item Tracker Template for Excel | VoiceVault">
+<meta property="og:description" content="Copy an action item tracker for Excel or Google Sheets: headers, status list, and formulas that flag overdue items and show which dates keep slipping.">
+<meta property="og:image" content="https://azai.ca/voicevault/og-v13.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Action Item Tracker Template for Excel | VoiceVault">
+<meta name="twitter:description" content="Copy an action item tracker for Excel or Google Sheets: headers, status list, and formulas that flag overdue items and show which dates keep slipping.">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "Action item tracker for Excel and Google Sheets", "description": "Copy an action item tracker for Excel or Google Sheets: headers, status list, and formulas that flag overdue items and show which dates keep slipping.", "dateModified": "2026-12-28", "datePublished": "2026-12-28", "mainEntityOfPage": "https://azai.ca/voicevault/guides/action-item-tracker.html", "image": "https://azai.ca/voicevault/og-v13.jpg", "author": {"@type": "Organization", "name": "Kan Canada Trading Corp."}, "publisher": {"@type": "Organization", "name": "Kan Canada Trading Corp.", "url": "https://azai.ca/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there a free action item tracker template for Excel?", "acceptedAnswer": {"@type": "Answer", "text": "The headers and formulas on this page are free to copy, and work without add-ins. If you want a finished file, Vertex42 offers free Excel and Google Sheets versions for private use."}}, {"@type": "Question", "name": "What formula shows overdue tasks in Excel?", "acceptedAnswer": {"@type": "Answer", "text": "With the due date in F2 and the status in G2: =AND(F2&lt;&gt;\"\",F2&lt;TODAY(),G2&lt;&gt;\"Done\",G2&lt;&gt;\"Dropped\"). It returns TRUE only for live items whose date has passed."}}, {"@type": "Question", "name": "Should I add a priority column?", "acceptedAnswer": {"@type": "Answer", "text": "Only if you'd act on it. If most rows end up High, sort by date instead."}}, {"@type": "Question", "name": "How do I track tasks across several meetings?", "acceptedAnswer": {"@type": "Answer", "text": "Use one tracker and add a Meeting column at the far right, after the formulas, so nothing shifts. Then filter by it."}}, {"@type": "Question", "name": "What's the difference between an action tracker and an action log?", "acceptedAnswer": {"@type": "Answer", "text": "In practice, none. Boards tend to say action log, project teams say tracker. Some logs keep closed items for the record, which this one does too."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "VoiceVault", "item": "https://azai.ca/voicevault/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://azai.ca/voicevault/guides/"}, {"@type": "ListItem", "position": 3, "name": "Action item tracker for Excel and Google Sheets", "item": "https://azai.ca/voicevault/guides/action-item-tracker.html"}]}]</script>
+<style>
+@font-face{font-family:Geist;src:url(../geist.ttf);font-weight:100 900;font-display:swap}
+:root{--bg:#F4F2FA;--ink:#121214;--ink2:#4A4A57;--ink3:#8A8A98;--violet:#6D4AFF;--line:rgba(18,18,20,.1)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Geist,-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;
+ background:radial-gradient(1000px 700px at 0% 0%,#E4DCFF 0%,transparent 65%),var(--bg) no-repeat}
+a{color:var(--violet)}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;text-decoration:none;color:var(--ink)}
+.brand img{width:30px;height:30px;border-radius:8px}
+nav .links a{color:var(--ink2);text-decoration:none;font-size:14px;margin-left:18px}
+.crumbs{font-size:14px;color:var(--ink3);margin:18px 0 10px}.crumbs a{color:var(--ink3)}
+h1{font-size:clamp(34px,5vw,48px);line-height:1.08;letter-spacing:-.03em;font-weight:700;margin-bottom:14px}
+.meta{font-size:14px;color:var(--ink3);margin-bottom:28px}
+.answer{background:#fff;border-radius:20px;padding:22px 24px;margin:0 0 30px;border-left:4px solid var(--violet)}
+.answer b{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--violet);margin-bottom:6px}
+article h2{font-size:28px;line-height:1.2;letter-spacing:-.02em;margin:42px 0 12px}
+article h3{font-size:20px;margin:28px 0 8px}
+article p,article li{font-size:18px;color:#26262e}
+article p{margin:0 0 16px}
+article ul,article ol{margin:0 0 18px 22px}article li{margin-bottom:8px}
+.table{overflow-x:auto;margin:10px 0 24px;background:#fff;border-radius:16px}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink2)}
+blockquote.copy{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:10px 0 24px;font-size:17px}
+.topics{margin:18px 0 6px}.topics a{display:inline-block;margin:0 14px 8px 0}
+article input[type=number]{font:inherit;color:inherit;width:100%;max-width:260px;padding:10px 14px;margin-top:4px;border:1px solid var(--line);border-radius:12px;background:#fff}
+article button{font:inherit;font-size:16px;font-weight:600;color:#fff;background:var(--violet);border:0;border-radius:999px;padding:12px 24px;margin:0 8px 8px 0;cursor:pointer}article button+button{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.note{font-size:15px;color:var(--ink2)}
+.disclose{font-size:15px;color:var(--ink2);background:rgba(109,74,255,.07);border-radius:14px;padding:14px 18px;margin:0 0 26px}
+.cta{background:#121214;color:#fff;border-radius:26px;padding:30px;margin:44px 0;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.cta div{flex:1 1 300px}.cta h3{font-size:22px;margin-bottom:6px;color:#fff}.cta p{color:#C9C9D6;font-size:16px;margin:0}
+.cta a{background:#E5392F;color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:14px 26px;white-space:nowrap}
+details{border-top:1px solid var(--line);padding:16px 0}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;font-size:18px}
+details p{margin-top:8px}
+.sources li{font-size:15px}
+.more{display:grid;gap:12px;margin:20px 0 40px}
+.more a{display:block;background:#fff;border-radius:16px;padding:16px 20px;text-decoration:none;color:var(--ink);font-weight:600}
+.more a span{display:block;font-weight:400;color:var(--ink2);font-size:15px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:14px;color:var(--ink3)}footer a{color:var(--ink3)}
+</style>
+<script src="/consent.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="brand" href="/voicevault/"><img src="../icon.png" alt="">VoiceVault</a>
+<div class="links"><a href="/voicevault/guides/">Guides</a><a href="/voicevault/">The app</a></div></nav>
+<div class="crumbs"><a href="/voicevault/">VoiceVault</a> › <a href="/voicevault/guides/">Guides</a></div><article><h1>Action item tracker for Excel and Google Sheets</h1><div class="meta">Updated 28 December 2026 · 6 min read</div><div class="answer"><b>Short answer</b>Copy these headers into Excel or Google Sheets: ID, Action, Owner, Raised, First due, Due now, Status, Done date, Days late, Flag, Slipped. The formulas below flag overdue, ownerless and undated items by themselves. Keep the first due date and never overwrite it, so everyone can see which tasks keep slipping.</div><p class="disclose">We make VoiceVault, a meeting recorder for Android. The tracker needs nothing from us and no add-in.</p><p>The list has outgrown the document. There are thirty rows, six owners, and someone asks every week what's late. A spreadsheet can answer that by itself, and it can also show the thing most trackers hide: which dates keep moving.</p>
+<h2>The tracker: copy these headers</h2>
+<p>There is no file to download here. Select this row, copy it, and paste it into cell A1 of an empty Excel or Google Sheets page. Then add the formulas below.</p>
+<div class="table"><table>
+<tr><th>ID</th><th>Action</th><th>Owner</th><th>Raised</th><th>First due</th><th>Due now</th><th>Status</th><th>Done date</th><th>Days late</th><th>Flag</th><th>Slipped</th></tr>
+</table></div>
+<p>That puts ID in column A and Slipped in column K. You type in A to H. Columns I, J and K are formulas. If you'd rather start from a ready-made file, <a href="https://www.vertex42.com/ExcelTemplates/action-items-template.html">Vertex42 has free Excel and Google Sheets action trackers</a> for private use.</p>
+<ul>
+<li><b>ID</b> is a number that never changes and is never reused, so "where's 41?" still works in June.</li>
+<li><b>Action</b> starts with a verb and names the finished result. Our <a href="action-items-examples.html">40 rewritten examples</a> show how.</li>
+<li><b>Owner</b> is one name, spelled the same way every time, or the counts break.</li>
+<li><b>First due</b> is the date agreed on day one. Nobody edits it.</li>
+<li><b>Due now</b> starts as a copy of First due, and is the only date that moves.</li>
+</ul>
+<h2>Set up the status drop-down</h2>
+<p>Select G2:G200. In Excel, choose <a href="https://support.microsoft.com/en-us/excel/get-started/apply-data-validation-to-cells">Data, then Data Validation, allow List, and type the values separated by commas</a>:</p>
+<blockquote class="copy">Open,Blocked,Done,Dropped</blockquote>
+<p>In Google Sheets, <a href="https://support.google.com/docs/answer/186103?hl=en">use Insert, then Dropdown</a>, and add the four values one at a time.</p>
+<h2>Formulas for overdue, due soon and slipped</h2>
+<p><b>Days late</b>, in I2:</p>
+<blockquote class="copy">=IF(OR(F2="",G2="Done",G2="Dropped"),"",MAX(0,TODAY()-F2))</blockquote>
+<p><b>Flag</b>, in J2:</p>
+<blockquote class="copy">=IF(B2="","",IF(G2="Dropped","Dropped",IF(G2="Done",IF(H2="","Add done date",IF(F2="","Done",IF(H2&gt;F2,"Done late","Done on time"))),IF(C2="","No owner",IF(F2="","No date",IF(F2&lt;TODAY(),"Overdue",IF(F2&lt;=WORKDAY(TODAY(),2),"Due soon","On track")))))))</blockquote>
+<p><b>Slipped</b>, in K2. This counts the calendar days between the first promise and the current one:</p>
+<blockquote class="copy">=IF(OR(E2="",F2=""),"",F2-E2)</blockquote>
+<p>Copy all three down to row 200 and format columns I and K as plain numbers. The flag checks closed items first, then missing owners, then missing dates, and only then the calendar. An item is overdue the day after its date. "Due soon" is today or the next two working days, because <a href="https://support.microsoft.com/en-us/excel/functions/workday-function">WORKDAY skips weekends</a>. It also takes a list of holidays: put yours on a sheet named Holidays and use WORKDAY(TODAY(),2,Holidays!$A$2:$A$20).</p>
+<p>The same formulas suit Google Sheets, whose <a href="https://support.google.com/docs/table/25273">function list</a> has TODAY, WORKDAY and COUNTIFS with the same arguments in the same order.</p>
+<h2>Turn late rows red</h2>
+<p>Select A2:K200 and add a conditional formatting rule. In Excel, pick <a href="https://support.microsoft.com/en-us/excel/use-conditional-formatting-to-highlight-information-in-excel">"Use a formula to determine which cells to format"</a>. In Sheets, pick <a href="https://support.google.com/docs/answer/78413?hl=en">"Custom formula is"</a>. Both take this:</p>
+<blockquote class="copy">=AND($B2&lt;&gt;"",$F2&lt;&gt;"",$F2&lt;TODAY(),$G2&lt;&gt;"Done",$G2&lt;&gt;"Dropped")</blockquote>
+<h2>Count what each person is carrying</h2>
+<p>List owners from M2 down. Put live items in N2 and overdue ones in O2. <a href="https://support.microsoft.com/en-us/excel/functions/countifs-function">COUNTIFS counts only the rows that meet every condition</a>.</p>
+<blockquote class="copy">=COUNTIFS($C$2:$C$200,M2,$G$2:$G$200,"&lt;&gt;Done",$G$2:$G$200,"&lt;&gt;Dropped")</blockquote>
+<blockquote class="copy">=COUNTIFS($C$2:$C$200,M2,$J$2:$J$200,"Overdue")</blockquote>
+<h2>Build the meeting view</h2>
+<p>On a second sheet, pull only the rows that need talking about. This assumes your list is on a sheet named Actions. In Excel, FILTER takes a third argument for "nothing found", and <a href="https://support.microsoft.com/en-us/excel/functions/filter-function">a plus sign means "or"</a>:</p>
+<blockquote class="copy">=FILTER(Actions!A2:K200,(Actions!J2:J200="Overdue")+(Actions!J2:J200="No owner")+(Actions!J2:J200="No date"),"Nothing to chase")</blockquote>
+<p>That formula will not carry over to Google Sheets as it stands. There, <a href="https://support.google.com/docs/answer/3093197?hl=en">everything after the range is treated as another condition, and an empty result gives #N/A</a>. Wrap it instead:</p>
+<blockquote class="copy">=IFERROR(FILTER(Actions!A2:K200,(Actions!J2:J200="Overdue")+(Actions!J2:J200="No owner")+(Actions!J2:J200="No date")),"Nothing to chase")</blockquote>
+<p>Excel 2019 and 2016 aren't on Microsoft's list for FILTER. Use the ordinary filter arrows on the Flag column there. Format the date columns in the new view as dates. Excel shows empty cells as 0 in a view like this, so a missing date can read as January 0, 1900.</p>
+<h2>Test it before you trust it</h2>
+<p>Made-up rows, as if today is Monday, January 18, 2027. Shift the dates to fit your own today, and put any text in column B.</p>
+<div class="table"><table>
+<tr><th>Owner</th><th>First due</th><th>Due now</th><th>Status</th><th>Done date</th><th>Days late</th><th>Flag</th><th>Slipped</th></tr>
+<tr><td>Ana</td><td>Jan 8</td><td>Jan 15</td><td>Open</td><td></td><td>3</td><td>Overdue</td><td>7</td></tr>
+<tr><td>Ana</td><td>Jan 18</td><td>Jan 18</td><td>Open</td><td></td><td>0</td><td>Due soon</td><td>0</td></tr>
+<tr><td>Ben</td><td>Jan 20</td><td>Jan 20</td><td>Blocked</td><td></td><td>0</td><td>Due soon</td><td>0</td></tr>
+<tr><td>Ben</td><td>Jan 21</td><td>Jan 21</td><td>Open</td><td></td><td>0</td><td>On track</td><td>0</td></tr>
+<tr><td>Ben</td><td>Jan 12</td><td>Jan 12</td><td>Done</td><td>Jan 14</td><td></td><td>Done late</td><td>0</td></tr>
+<tr><td></td><td>Jan 29</td><td>Jan 29</td><td>Open</td><td></td><td>0</td><td>No owner</td><td>0</td></tr>
+<tr><td>Ana</td><td></td><td></td><td>Open</td><td></td><td></td><td>No date</td><td></td></tr>
+</table></div>
+<p>Ana should show 3 live and 1 overdue. Ben should show 2 live and 0 overdue.</p>
+<h2>Why keep the first date?</h2>
+<p>Because the usual tracker overwrites it, and then a task that has slipped four times looks as healthy as a new one.</p>
+<p>You can see how it happens in public. In the <a href="https://northeastnorthcumbria.nhs.uk/media/gmhbedqt/item-6-20260331-board-public-action-log.pdf">public action log of an NHS board in north-east England, updated 22 July 2026</a>, one action has two timescales in the same cell: 2 June 2026, and below it September 2026. Its status reads "Not yet due". That's true of the new date. Only because someone left the old one in view can you tell that the first date had passed.</p>
+<p>Slipping is also normal, so plan to see it. In a <a href="https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf">1994 study of students finishing a thesis</a>, the average prediction was 33.9 days and the average result 55.5. Only 48.7% finished by the date they gave for everything going as badly as it possibly could. It was a small group doing one kind of work, so don't borrow the ratio for your team. Your own Slipped column will tell you more after two months.</p>
+<div class="cta"><div><h3>Meeting over. It's off your mind.</h3><p>Press record, and VoiceVault remembers what was said, writes it up and drafts the follow-up, on your phone. Free to start, no account.</p></div><a href="https://play.google.com/store/apps/details?id=com.azai.voicevault&amp;referrer=utm_source%3Dazai.ca%26utm_medium%3Dguide%26utm_campaign%3Daction-item-tracker">Get it on Google Play</a></div>
+<h2>What Blocked, Done and Dropped should mean</h2>
+<ul>
+<li><b>Blocked</b> needs a reason and a name in the Action cell or a comment: "waiting on Lena for the site plan".</li>
+<li><b>Done</b> needs a date, and ideally a word on what finished it. NHS Grampian's <a href="https://www.nhsgrampian.org/siteassets/about-us/nhsg-board/board-papers/2026/13.08.26/05.01boardopenmeetingactiontracker.pdf">open-session action log for August 2026</a> lists seven actions with a lead, a target date and a written update. Five updates end in "Closed", and most say what closed them, such as a briefing issued in July.</li>
+<li><b>Dropped</b> is a respectable ending. The US Government Accountability Office, which tracks its recommendations for years, has a <a href="https://files.gao.gov/reports/GAO-25-108008/index.html">separate closed category for ones never implemented</a> because time or events overtook them. Google engineers advise owners to <a href="https://sre.google/static/pdf/login_spring17_09_lunney.pdf">close actions they will never have time for</a>, because dead items distract from live ones.</li>
+</ul>
+<h2>Running it without becoming the nag</h2>
+<p>These are our suggestions, not findings:</p>
+<ul>
+<li>Open the meeting view first. Late, ownerless and undated rows are the agenda; skip the rest.</li>
+<li>Change Due now only in the meeting, with the owner there.</li>
+<li>When Slipped passes about 14 days, stop moving the date. Make the task smaller, change the owner, or drop it.</li>
+<li>Keep routines such as "send weekly figures" out. They stay open forever and hide real delays.</li>
+<li>Share one file by link. Copies drift.</li>
+</ul>
+<p>Under about ten live items, this is more machinery than you need. A <a href="action-items-template.html">plain action items table</a> under the notes will do.</p>
+<h2>If something looks wrong</h2>
+<ul>
+<li><b>Days late shows a date.</b> Change the format to Number.</li>
+<li><b>Dates behave oddly.</b> Microsoft warns that <a href="https://support.microsoft.com/en-us/excel/functions/workday-function">problems can occur if dates are entered as text</a>. Retype one and see if the row corrects itself.</li>
+<li><b>Yesterday's flags are still showing.</b> Check that <a href="https://support.microsoft.com/en-us/excel/functions/today-function">calculation is set to Automatic</a>.</li>
+<li><b>Someone's count is short.</b> Look for two spellings or a trailing space.</li>
+<li><b>The formula is rejected.</b> Your regional settings may want semicolons instead of commas.</li>
+</ul>
+<h2>Getting rows into it</h2>
+<p>A tracker only knows what someone typed. If your meetings are in a room and everyone agrees to be recorded, VoiceVault on an Android phone writes up the next steps and dates when you stop, and each line plays back the moment it was said. So you can talk instead of typing rows. It doesn't fill in the spreadsheet for you and it doesn't know who was speaking: check each item, add the owner, and paste it in. For video calls, use the notes in your meeting app.</p>
+<h2>Questions</h2><details><summary>Is there a free action item tracker template for Excel?</summary><p>The headers and formulas on this page are free to copy, and work without add-ins. If you want a finished file, Vertex42 offers free Excel and Google Sheets versions for private use.</p></details><details><summary>What formula shows overdue tasks in Excel?</summary><p>With the due date in F2 and the status in G2: =AND(F2&lt;&gt;"",F2&lt;TODAY(),G2&lt;&gt;"Done",G2&lt;&gt;"Dropped"). It returns TRUE only for live items whose date has passed.</p></details><details><summary>Should I add a priority column?</summary><p>Only if you'd act on it. If most rows end up High, sort by date instead.</p></details><details><summary>How do I track tasks across several meetings?</summary><p>Use one tracker and add a Meeting column at the far right, after the formulas, so nothing shifts. Then filter by it.</p></details><details><summary>What&#x27;s the difference between an action tracker and an action log?</summary><p>In practice, none. Boards tend to say action log, project teams say tracker. Some logs keep closed items for the record, which this one does too.</p></details><h2>Sources</h2><ul class="sources"><li><a href="https://support.microsoft.com/en-us/excel/functions/workday-function" rel="nofollow noopener">Microsoft Support: WORKDAY function</a></li><li><a href="https://support.microsoft.com/en-us/excel/functions/countifs-function" rel="nofollow noopener">Microsoft Support: COUNTIFS function</a></li><li><a href="https://support.microsoft.com/en-us/excel/functions/today-function" rel="nofollow noopener">Microsoft Support: TODAY function</a></li><li><a href="https://support.microsoft.com/en-us/excel/functions/filter-function" rel="nofollow noopener">Microsoft Support: FILTER function</a></li><li><a href="https://support.microsoft.com/en-us/excel/get-started/apply-data-validation-to-cells" rel="nofollow noopener">Microsoft Support: Apply data validation to cells</a></li><li><a href="https://support.microsoft.com/en-us/excel/use-conditional-formatting-to-highlight-information-in-excel" rel="nofollow noopener">Microsoft Support: Conditional formatting</a></li><li><a href="https://support.google.com/docs/table/25273" rel="nofollow noopener">Google: Sheets function list</a></li><li><a href="https://support.google.com/docs/answer/186103?hl=en" rel="nofollow noopener">Google: Create an in-cell dropdown list</a></li><li><a href="https://support.google.com/docs/answer/78413?hl=en" rel="nofollow noopener">Google: Conditional formatting rules in Sheets</a></li><li><a href="https://support.google.com/docs/answer/3093197?hl=en" rel="nofollow noopener">Google: FILTER function</a></li><li><a href="https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf" rel="nofollow noopener">Buehler, Griffin and Ross (1994): Exploring the planning fallacy</a></li><li><a href="https://northeastnorthcumbria.nhs.uk/media/gmhbedqt/item-6-20260331-board-public-action-log.pdf" rel="nofollow noopener">North East and North Cumbria ICB: public board action log, July 2026</a></li><li><a href="https://www.nhsgrampian.org/siteassets/about-us/nhsg-board/board-papers/2026/13.08.26/05.01boardopenmeetingactiontracker.pdf" rel="nofollow noopener">NHS Grampian: Board open session action log, August 2026</a></li><li><a href="https://files.gao.gov/reports/GAO-25-108008/index.html" rel="nofollow noopener">US GAO: GAO-25-108008, status of recommendations</a></li><li><a href="https://sre.google/static/pdf/login_spring17_09_lunney.pdf" rel="nofollow noopener">Lunney, Lueder and Beyer (2017): Postmortem Action Items, ;login:</a></li><li><a href="https://www.vertex42.com/ExcelTemplates/action-items-template.html" rel="nofollow noopener">Vertex42: Action items templates</a></li></ul><p class="note">Checked on 28 December 2026: function syntax against Microsoft and Google help pages, and the studies and public logs linked above. We ran the Days late, Flag, Slipped, red-row and count formulas on the seven sample rows in HyperFormula, an open-source spreadsheet engine, not in Excel or Sheets themselves; the results matched the table. That engine can't filter several columns at once, so we checked the FILTER conditions one column at a time and the full formulas against documentation.</p></article><h2 style="font-size:24px;margin-top:40px">More guides</h2><div class="more"><a href="action-items-template.html">Action items template<span>A free action items table to copy into Word, Excel, Sheets or email, with agenda and minutes versions, a filled example and how to run the list.</span></a><a href="action-items-examples.html">Action items examples, weak to strong<span>40 vague action items rewritten so you can tell when they&#x27;re done, by department, plus sprint retrospective examples and the test behind them.</span></a><a href="meeting-action-items.html">How to write action items people actually do<span>Why meeting action items get dropped, the four things each one needs, before-and-after examples, and how to follow up without nagging.</span></a><a href="waiting-for-list.html">How to keep a waiting-for list<span>A waiting-for list tracks what others owe you. Copy the line format, see a filled-in GTD example, and pick check dates based on evidence.</span></a><a href="project-meeting-minutes.html">Project meeting minutes template: decisions, risks, issues, actions<span>A project meeting minutes template with decisions, risks, issues and actions, a filled sample over two meetings, and what project inquiries recommend.</span></a><a href="assign-tasks-in-a-meeting.html">What to say to assign tasks in a meeting<span>Phrases that get one owner and a date before the topic closes, what research says about naming people, and how to assign action items in Teams and OneNote.</span></a></div>
+<footer>VoiceVault is made by Kan Canada Trading Corp., British Columbia, Canada · <a href="/voicevault/privacy.html">Privacy policy</a> · <a href="mailto:asoni@kancanada.com">asoni@kancanada.com</a></footer>
+</div>
+</body>
+</html>
