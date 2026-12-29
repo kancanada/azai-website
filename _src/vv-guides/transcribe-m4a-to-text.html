@@ -1,0 +1,127 @@
+<!--{
+ "order": 100,
+ "topic": "Transcribing",
+ "updated": "2026-12-28",
+ "title": "Transcribe M4A to Text: Every Option | VoiceVault",
+ "h1": "How to transcribe an M4A file to text",
+ "description": "What an M4A file is and how to turn one into text on Android, iPhone, Windows or the web, with limits checked in December 2026.",
+ "minutes": 4,
+ "answer": "M4A is an audio file in the MPEG-4 wrapper, usually holding AAC sound. Most current transcription tools accept it as it is, so don't convert first. Word for Microsoft 365 can upload it, ChatGPT accepts it on paid plans with length limits, and on Android an app with import can transcribe it on the phone.",
+ "disclose": "We make VoiceVault, one of the Android options below. We have not tested the other products hands-on; their limits come from their own help pages.",
+ "note": "Format facts and product limits were checked on 28 December 2026 on the pages listed. Limits change often.",
+ "related": [
+  "transcribe-mp3-to-text",
+  "word-transcribe-audio",
+  "transcribe-voice-memo-android",
+  "chatgpt-transcribe-audio",
+  "transcribe-meeting-android"
+ ],
+ "faq": [
+  [
+   "Should I convert M4A to MP3 first?",
+   "Usually not. Converting from one compressed format to another can only throw more detail away. Convert only if a tool refuses the file, and then WAV is the safer target."
+  ],
+  [
+   "Why does my M4A play but fail to upload?",
+   "The file name can end in .m4a while the sound inside uses a format the tool does not read, or the file may be damaged or protected. Try exporting it again from the app that made it."
+  ],
+  [
+   "Is M4A the same as MP4?",
+   "They use the same kind of container. M4A is the name normally used when the file holds only audio."
+  ],
+  [
+   "Can a tool tell speakers apart in an M4A?",
+   "Some can. Word's Transcribe labels speakers as Speaker 1, Speaker 2 and so on. VoiceVault does not label speakers."
+  ]
+ ],
+ "sources": [
+  [
+   "Library of Congress: QuickTime Audio, AAC codec (describes .m4a)",
+   "https://www.loc.gov/preservation/digital/formats/fdd/fdd000110.shtml"
+  ],
+  [
+   "Microsoft Support: transcribe your recordings",
+   "https://support.microsoft.com/en-us/word/transcribe-your-recordings"
+  ],
+  [
+   "OpenAI Help: uploading files and audio to ChatGPT",
+   "https://help.openai.com/en/articles/8555545-file-uploads-faq"
+  ],
+  [
+   "Gemini Apps Help: upload and analyze files (Android)",
+   "https://support.google.com/gemini/answer/14903178?hl=en&co=GENIE.Platform%3DAndroid"
+  ],
+  [
+   "Apple: view a Voice Memos transcription on iPhone",
+   "https://support.apple.com/guide/iphone/view-a-transcription-iph00953a982/ios"
+  ],
+  [
+   "Google Cloud Speech-to-Text: best practices",
+   "https://docs.cloud.google.com/speech-to-text/docs/best-practices"
+  ]
+ ]
+}
+-->
+<p>Someone sends you "Recording_0412.m4a". Or your phone made it and now you need the words. The good news is that M4A is one of the easiest formats to deal with.</p>
+
+<h2>What an M4A file is</h2>
+<p>Think of a box and its contents. The box is the MPEG-4 container. Inside is sound encoded in one of two ways: AAC, which compresses by discarding detail you're unlikely to hear, or Apple Lossless, which keeps everything. The Library of Congress format description notes that the .m4a extension is used for both.</p>
+<p>For transcription this means two things. Two files with the same extension can differ a lot in size. And a tool that "supports M4A" may still reject an unusual one.</p>
+
+<h3>Check the file before you start</h3>
+<ul>
+<li>Play ten seconds from the middle. Can you follow the words yourself?</li>
+<li>Look at length and size. An AAC recording at 64 kbps is about 29 MB an hour; at 128 kbps, about 58 MB.</li>
+<li>Note the language and roughly how many people speak.</li>
+<li>Decide whether the content may leave your device at all.</li>
+</ul>
+
+<h2>Options by device</h2>
+<div class="table"><table>
+<tr><th>Where you are</th><th>Option</th><th>Limits worth knowing</th></tr>
+<tr><td>Windows, Microsoft 365</td><td>Word, Transcribe, Upload audio</td><td>5 hours of uploads a month on a Microsoft 365 subscription; plan restrictions below</td></tr>
+<tr><td>ChatGPT, paid plan</td><td>Attach the file</td><td>Up to 512 MB; length limits by model</td></tr>
+<tr><td>Gemini app</td><td>Attach the file</td><td>10 minutes of audio, or 3 hours with AI Pro or Ultra</td></tr>
+<tr><td>iPhone</td><td>Voice Memos transcript</td><td>Apple lists iPhone 12 or later and certain languages; for recordings in Voice Memos</td></tr>
+<tr><td>Android 10 or newer</td><td>VoiceVault import</td><td>On the phone; no speaker labels</td></tr>
+</table></div>
+
+<h3>On a computer with Word</h3>
+<p>Go to Home, open the Dictate menu, choose <b>Transcribe</b>, then <b>Upload audio</b>. Word saves the file to a Transcribed Files folder in OneDrive. Microsoft's page carries a note that the feature is currently only available in Word for Windows in commercial tenants (with government tenants using Word for the web), so check that you have the button before you plan around it. More detail in <a href="word-transcribe-audio.html">transcribing audio in Word</a>.</p>
+
+<h3>In ChatGPT</h3>
+<p>OpenAI lists M4A among accepted audio formats, on eligible paid plans only. In Chat with its Instant model, recordings can be up to 6 minutes; longer ones may be processed in sections when Data Analysis is available, which OpenAI calls best-effort. So for an hour-long file, expect to split it. See <a href="chatgpt-transcribe-audio.html">what ChatGPT can do with audio</a>.</p>
+
+<h3>On an Android phone</h3>
+<p>VoiceVault is our app. For an M4A, it handles the writing-up job: import the file and the phone makes a transcript itself, then a recap of decisions, next steps and dates where each line plays the moment it was said. It also reads MP3, WAV, FLAC and Opus. Import, transcription and search are free, with recaps for your first three meetings and US$19.99 once after that for unlimited recaps. Speech can be in 25 European languages. It won't tell you who said what.</p>
+
+<h2>Getting the file from there to here</h2>
+<ul>
+<li><b>From an email or chat:</b> save the attachment to your phone or computer first. Opening it in a preview player doesn't always give other apps access to it.</li>
+<li><b>From an iPhone to Android:</b> share it from Voice Memos by email or a cloud folder, then download it. Sending through a messaging app may compress it again.</li>
+<li><b>From a recorder app:</b> use Share or Export on the recording itself. Sharing the "transcript" sends text, not the sound.</li>
+<li><b>Very large files:</b> a cloud folder is safer than email, which often limits attachment size. Think about who can open the link, and remove it afterwards.</li>
+</ul>
+
+<!--CTA-->
+<h2>Worked example: a 47 minute M4A</h2>
+<p>Made-up case. Tomas records a supplier visit and gets a 27 MB file, 47 minutes long.</p>
+<ol>
+<li>He plays a minute from the middle. Two voices, some forklift noise, readable.</li>
+<li>The supplier mentioned prices, so he decides it should not go to a consumer chat tool.</li>
+<li>He imports it on his Android phone and reads the transcript once through.</li>
+<li>He searches "euro", "per", "week" and "Friday", taps each hit and listens again.</li>
+<li>He corrects the supplier's name, which came out two different ways, and sends only the summary and prices to his manager.</li>
+</ol>
+<p>The search step is the useful one. You don't need to proofread 47 minutes to get the facts you'll act on right.</p>
+
+<h2>If the result is poor</h2>
+<ul>
+<li><b>Wrong language:</b> set the language by hand if the tool allows it.</li>
+<li><b>Gaps where people overlap:</b> Google's speech documentation warns that people talking at once may be treated as noise. Listen to those stretches yourself.</li>
+<li><b>Muffled audio:</b> no converter brings detail back. Keep the original and type the hard part by ear.</li>
+<li><b>Upload fails:</b> re-export from the source app, or convert to WAV. OpenAI suggests WAV when a file uploads but won't transcribe.</li>
+</ul>
+<p>Have an MP3 instead? The questions there are mostly about quality: see <a href="transcribe-mp3-to-text.html">transcribing MP3 to text</a>.</p>
+<h2>Before you pass the text on</h2>
+<p>Say that it was machine transcribed and how far you checked it: "names and prices checked against the audio, the rest unchecked" is one honest line that saves arguments. Keep the M4A until everyone who relies on the text has had a chance to question it, then follow your workplace's rule on keeping recordings. If the file came from a meeting, make sure the people in it knew it was recorded before you circulate anything from it.</p>

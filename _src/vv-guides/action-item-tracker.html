@@ -1,0 +1,136 @@
+<!--{
+ "order": 100,
+ "topic": "Follow-ups and action items",
+ "updated": "2026-12-28",
+ "title": "Action Item Tracker Template for Excel | VoiceVault",
+ "h1": "Action item tracker template for Excel",
+ "description": "Build an action item tracker in Excel: columns, status rules, formulas that flag overdue items, highlighting and a count per owner.",
+ "minutes": 4,
+ "answer": "Use these columns: ID, Action, Owner, Raised, Due, Status, Done date, Days late and Flag. Make Status a drop-down of Open, Blocked, Done and Dropped. A formula in Flag compares the due date with TODAY() and marks items Overdue or Due soon, and ignores anything done or dropped.",
+ "disclose": "We make VoiceVault, a meeting recorder for Android. The formulas are for Excel and need no add-in.",
+ "note": "Checked on 28 December 2026: function syntax and features against Microsoft's help pages. The Flag formula was run against ten test cases in a spreadsheet engine, not in a copy of Excel.",
+ "related": [
+  "action-items-template",
+  "meeting-action-items",
+  "action-items-examples",
+  "waiting-for-list",
+  "project-meeting-minutes"
+ ],
+ "faq": [
+  [
+   "What formula shows overdue items in Excel?",
+   "The core test is =AND(E2<>\"\",E2&lt;TODAY(),F2&lt;&gt;\"Done\",F2&lt;&gt;\"Dropped\"), with the due date in E and status in F. It is TRUE only for live items whose date has passed."
+  ],
+  [
+   "Is an item overdue on its due date?",
+   "Not with these formulas. It becomes overdue the day after. Change < to <= if your team treats the due date as a morning deadline."
+  ],
+  [
+   "Do the formulas work in Google Sheets?",
+   "They use common functions, TODAY, WORKDAY, COUNTIFS and IF, which Sheets also has. Menu names for drop-downs and formatting differ, so test with a few rows."
+  ],
+  [
+   "How do I handle public holidays?",
+   "WORKDAY takes an optional list of holiday dates. Put them on a second tab and add that range as the third argument."
+  ]
+ ],
+ "sources": [
+  [
+   "Microsoft Support: WORKDAY function",
+   "https://support.microsoft.com/en-us/excel/functions/workday-function"
+  ],
+  [
+   "Microsoft Support: COUNTIFS function",
+   "https://support.microsoft.com/en-us/excel/functions/countifs-function"
+  ],
+  [
+   "Microsoft Support: Apply data validation to cells",
+   "https://support.microsoft.com/en-us/excel/get-started/apply-data-validation-to-cells"
+  ],
+  [
+   "Microsoft Support: Use conditional formatting in Excel",
+   "https://support.microsoft.com/en-us/office/use-conditional-formatting-to-highlight-information-in-excel-fed60dfa-1d3f-4e13-9ecb-f1951ff89d7f"
+  ]
+ ]
+}-->
+<p>A meeting list has outgrown the document: thirty rows, several owners, and someone keeps asking what's late. A small spreadsheet answers that by itself. Below is the whole build, about ten minutes of work.</p>
+<h2>Columns</h2>
+<p>Type these headers in row 1, starting at A1.</p>
+<div class="table"><table>
+<tr><th>Col</th><th>Header</th><th>What goes in it</th></tr>
+<tr><td>A</td><td>ID</td><td>A number that never changes</td></tr>
+<tr><td>B</td><td>Action</td><td>Verb and finished result</td></tr>
+<tr><td>C</td><td>Owner</td><td>One name, spelled the same every time</td></tr>
+<tr><td>D</td><td>Raised</td><td>Meeting date</td></tr>
+<tr><td>E</td><td>Due</td><td>A real date, not "next week"</td></tr>
+<tr><td>F</td><td>Status</td><td>Open, Blocked, Done or Dropped</td></tr>
+<tr><td>G</td><td>Done date</td><td>Filled when marked Done</td></tr>
+<tr><td>H</td><td>Days late</td><td>Formula</td></tr>
+<tr><td>I</td><td>Flag</td><td>Formula</td></tr>
+</table></div>
+<h2>Status drop-down</h2>
+<p>Select F2:F200, open Data Validation on the Data tab, choose List and type <b>Open,Blocked,Done,Dropped</b> as the source. A drop-down stops "done", "Complete" and "finished" from breaking the counts.</p>
+<h2>Formulas</h2>
+<p>Put this in H2 and copy it down to row 200. Format column H as a number, or Excel may show it as a date.</p>
+<blockquote class="copy">=IF(OR(E2="",F2="Done",F2="Dropped"),"",MAX(0,TODAY()-E2))</blockquote>
+<p>Put this in I2 and copy it down.</p>
+<blockquote class="copy">=IF(B2="","",IF(F2="Dropped","Dropped",IF(F2="Done",IF(G2="","Add done date",IF(E2="","Done",IF(G2&gt;E2,"Done late","Done on time"))),IF(C2="","No owner",IF(E2="","No date",IF(E2&lt;TODAY(),"Overdue",IF(E2&lt;=WORKDAY(TODAY(),2),"Due soon","On track")))))))</blockquote>
+<p>It reads in order: empty row, then closed items, then missing owner or date, then the date test. "Due soon" means due within the next two working days, weekends skipped. A blank status counts as open.</p>
+<h3>What each flag means</h3>
+<div class="table"><table>
+<tr><th>Flag</th><th>Meaning</th><th>What to do in the meeting</th></tr>
+<tr><td>Overdue</td><td>Live, date passed</td><td>New date, help, or drop it</td></tr>
+<tr><td>Due soon</td><td>Today or within two working days</td><td>Ask if anything is in the way</td></tr>
+<tr><td>On track</td><td>Later than that</td><td>Skip it</td></tr>
+<tr><td>No owner</td><td>Nobody's name</td><td>Assign it before moving on</td></tr>
+<tr><td>No date</td><td>No due date</td><td>Agree one</td></tr>
+<tr><td>Add done date</td><td>Marked Done, G empty</td><td>Fill in the date</td></tr>
+<tr><td>Done late / on time</td><td>Closed</td><td>Nothing</td></tr>
+</table></div>
+<h2>Highlight late rows</h2>
+<p>Select A2:I200, add a conditional formatting rule, choose to use a formula, and enter this with a light red fill:</p>
+<blockquote class="copy">=AND($B2&lt;&gt;"",$E2&lt;&gt;"",$E2&lt;TODAY(),$F2&lt;&gt;"Done",$F2&lt;&gt;"Dropped")</blockquote>
+<p>The dollar signs lock the column while the row moves, so the whole row colours.</p>
+<h2>Count by owner</h2>
+<p>List owner names in K2 downward. In L2, live items; in M2, overdue ones.</p>
+<blockquote class="copy">=COUNTIFS($C$2:$C$200,K2,$F$2:$F$200,"&lt;&gt;Done",$F$2:$F$200,"&lt;&gt;Dropped")<br><br>=COUNTIFS($C$2:$C$200,K2,$I$2:$I$200,"Overdue")</blockquote>
+<h2>Test it before you trust it</h2>
+<p>Enter these made-up rows as if today is Monday, January 18, 2027. Because TODAY() moves, shift the dates to match your own today when you check.</p>
+<div class="table"><table>
+<tr><th>Owner</th><th>Due</th><th>Status</th><th>Done date</th><th>Days late</th><th>Flag</th></tr>
+<tr><td>Ana</td><td>Jan 15</td><td>Open</td><td></td><td>3</td><td>Overdue</td></tr>
+<tr><td>Ana</td><td>Jan 18</td><td>Open</td><td></td><td>0</td><td>Due soon</td></tr>
+<tr><td>Ben</td><td>Jan 20</td><td>Blocked</td><td></td><td>0</td><td>Due soon</td></tr>
+<tr><td>Ben</td><td>Jan 21</td><td>Open</td><td></td><td>0</td><td>On track</td></tr>
+<tr><td>Ben</td><td>Jan 12</td><td>Done</td><td>Jan 14</td><td></td><td>Done late</td></tr>
+<tr><td></td><td>Jan 29</td><td>Open</td><td></td><td>0</td><td>No owner</td></tr>
+<tr><td>Ana</td><td></td><td>Open</td><td></td><td></td><td>No date</td></tr>
+</table></div>
+<p>Each row also needs text in column B. Ana should show 3 live and 1 overdue; Ben 2 live and 0 overdue.</p>
+<h2>If something looks wrong</h2>
+<ul>
+<li><b>Everything says Overdue.</b> The Due column may hold text. Real dates align to the right by default; retype any that sit on the left.</li>
+<li><b>A date appears under Days late.</b> Change the format of column H to Number.</li>
+<li><b>An owner's count is short.</b> Look for trailing spaces or two spellings, such as "Sam" and "Sam K".</li>
+<li><b>Nothing highlights.</b> Check that the rule starts at row 2, matching the top of your selection.</li>
+<li><b>The formula won't paste.</b> Some regional settings use semicolons between arguments instead of commas.</li>
+</ul>
+<h2>A view for the meeting</h2>
+<p>Turn on filtering for row 1. Filter Flag to Overdue, No owner and No date, then sort by Due, and you have the agenda for the first five minutes. Freeze the top row so headers stay put. Keep one file for the team and share a link rather than copies, or you'll be merging versions by Friday.</p>
+<!--CTA-->
+<h2>Recurring actions</h2>
+<p>"Send the weekly figures" doesn't belong in this tracker. It will sit Open forever and hide real slippage. Put routines on a calendar or checklist, and list only the one-off change, such as "Move the weekly figures to the new template by March 5".</p>
+<h2>Archiving</h2>
+<p>When the sheet gets long, copy rows closed more than a quarter ago to a second tab and remove them from the first. Paste as values, so the formulas don't recalculate against missing references. Keep IDs as they are, so an old email that mentions action 41 still points at something. Never reuse a number.</p>
+<p>Protect the H and I columns if several people edit, so a stray keystroke doesn't replace a formula with a typed word that then never changes.</p>
+<p>Before the team starts using it, ask one colleague to add a row without help. Wherever they hesitate, such as which status to pick or how to type a date, add a one-line note at the top of the sheet.</p>
+<h2>Rules that keep it honest</h2>
+<ul>
+<li>Move a due date only in a meeting, and note the old one in a comment.</li>
+<li>Review Overdue, No owner and No date first.</li>
+<li>Never delete rows. Mark them Dropped.</li>
+<li>If you add rows past 200, extend every range.</li>
+</ul>
+<p>If a table in a document is all you need, use the simpler <a href="action-items-template.html">action items template</a>. For wording column B, see <a href="meeting-action-items.html">how to write action items</a>.</p>
+<h2>Getting rows in</h2>
+<p>A tracker is only as good as what reaches it. For in-person meetings where everyone's agreed to recording, VoiceVault lists the next steps and dates on your Android phone when you stop, so capturing them is off your mind while you talk. It doesn't write into Excel: check each one, add the owner, and type or paste it into your sheet.</p>

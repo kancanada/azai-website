@@ -1,0 +1,112 @@
+<!--{
+ "order": 100,
+ "topic": "Recording on Android",
+ "updated": "2026-12-28",
+ "title": "How Long Can Android Record Audio? | VoiceVault",
+ "h1": "How long can an Android phone record audio?",
+ "description": "Storage per hour of audio for common formats, with the arithmetic, plus app limits, battery checks and how to plan a full-day recording.",
+ "minutes": 4,
+ "answer": "Usually many hours, limited by the app, free storage and battery. At 128 kbps an hour takes about 58 MB; at 48 kbps about 22 MB; uncompressed CD-quality WAV about 635 MB. Google states 18 hours per recording for Pixel Recorder. Test your own app for 10 minutes and multiply by six.",
+ "disclose": "We make VoiceVault, an Android recorder and note taker, which appears below as one option. Steps for other products come from their makers' help pages; we haven't tested them hands-on.",
+ "note": "Menu steps and limits were checked against the pages below on 28 December 2026. Names and options vary by phone, app version and Android version.",
+ "related": [
+  "voice-recorder-screen-off",
+  "android-recording-stops-by-itself",
+  "transfer-recordings-from-android",
+  "record-lecture-android",
+  "google-recorder-pixel-guide"
+ ],
+ "faq": [
+  [
+   "How many hours fit in 1 GB?",
+   "About 17 hours at 128 kbps, 46 hours at 48 kbps, or 1.6 hours of CD-quality stereo WAV, using 1 GB as 1,000 MB."
+  ],
+  [
+   "Does higher quality give better transcripts?",
+   "Placement and noise matter far more. Very low bitrates or phone-call style formats can hurt, but raising an already clear recording to studio settings won't fix a distant speaker."
+  ],
+  [
+   "Can I record while charging?",
+   "Yes, and it's sensible for long sessions. Listen to a test clip, because some chargers add a hum."
+  ],
+  [
+   "Is there a time limit on Samsung Voice Recorder?",
+   "We couldn't find an official maximum for Standard recordings. Samsung's older Speech-to-text mode is limited to 10 minutes."
+  ]
+ ],
+ "sources": [
+  [
+   "Google: Create, edit and delete a recording on Pixel",
+   "https://support.google.com/pixelphone/answer/16267367?hl=en"
+  ],
+  [
+   "Android Developers: Supported media formats",
+   "https://developer.android.com/media/platform/supported-formats"
+  ],
+  [
+   "Samsung UK: How to use the Voice Recorder app",
+   "https://www.samsung.com/uk/support/mobile-devices/how-do-i-use-the-voice-recorder/"
+  ],
+  [
+   "Google: Free up storage on your Android device",
+   "https://support.google.com/android/answer/7431795?hl=en"
+  ]
+ ]
+}-->
+<p>You have a full-day workshop, or a phone that's nearly full, and you need to know whether the recording will make it to the end. Three things set the limit: the app, the space and the battery.</p>
+<h2>The storage arithmetic</h2>
+<p>Compressed audio is measured in kilobits per second (kbps). To get megabytes per hour:</p>
+<blockquote class="copy">kbps x 3,600 seconds / 8 / 1,000 = MB per hour<br>Short version: kbps x 0.45</blockquote>
+<p>Uncompressed WAV is samples per second x bytes per sample x channels x 3,600.</p>
+<div class="table"><table>
+<tr><th>Format</th><th>Working</th><th>Per hour</th><th>8-hour day</th></tr>
+<tr><td>AMR-WB, 23.85 kbps (speech)</td><td>23.85 x 0.45</td><td>about 11 MB</td><td>about 86 MB</td></tr>
+<tr><td>AAC or MP3, 48 kbps</td><td>48 x 0.45</td><td>about 22 MB</td><td>about 173 MB</td></tr>
+<tr><td>AAC or MP3, 128 kbps</td><td>128 x 0.45</td><td>about 58 MB</td><td>about 461 MB</td></tr>
+<tr><td>AAC or MP3, 256 kbps</td><td>256 x 0.45</td><td>about 115 MB</td><td>about 922 MB</td></tr>
+<tr><td>WAV, 16 kHz, 16-bit, mono</td><td>16,000 x 2 x 1 x 3,600</td><td>about 115 MB</td><td>about 922 MB</td></tr>
+<tr><td>WAV, 44.1 kHz, 16-bit, stereo</td><td>44,100 x 2 x 2 x 3,600</td><td>about 635 MB</td><td>about 5.1 GB</td></tr>
+</table></div>
+<p>These are audio data only; real files add a little. "High", "Medium" and "Low" mean different things in different apps, so measure yours: record 10 minutes, check the file size and multiply by six.</p>
+<h2>App limits</h2>
+<p>Google says a single Pixel Recorder recording can be up to 18 hours. Other apps have their own caps, sometimes by plan, so check the help page. Also check what happens to the transcript or summary: Pixel summaries, for instance, cover 5 minutes to 1 hour of speech, far less than the recording limit.</p>
+<h2>Battery</h2>
+<p>There's no honest single figure, since phone age, screen, live transcription and signal all matter. Measure it:</p>
+<ol>
+<li>Note the battery level.</li>
+<li>Record for 30 minutes as you will on the day, screen off.</li>
+<li>Note the drop and double it for an hourly rate.</li>
+</ol>
+<p>A made-up result: 84% to 79% in 30 minutes means 10% an hour, so an eight-hour day needs 80% plus a margin. That's too tight without a charger.</p>
+<h2>Planning a full day</h2>
+<ul>
+<li>Record one file per session instead of one giant file. A failure then costs an hour, not the day.</li>
+<li>Keep free space at least double your estimate.</li>
+<li>Plug in, and make sure the cable can't be kicked out.</li>
+<li>Switch on Do Not Disturb.</li>
+<li>Check the timer at every break.</li>
+<li>Stop the battery saver cutting you off: see <a href="voice-recorder-screen-off.html">recording with the screen off</a>.</li>
+</ul>
+<h2>Other things that use space</h2>
+<p>The audio is often the small part. Transcripts are text and take very little. Video is the big consumer, so check what else is on the phone before blaming the recorder. Under Settings, Storage, open each category and clear what you can; Google's help suggests moving files to a computer or removing apps you don't use. If your recorder keeps a second copy, for file managers or exports, count that too.</p>
+<h2>A quick planning table at 58 MB per hour</h2>
+<div class="table"><table>
+<tr><th>Session</th><th>Audio size</th><th>Free space to keep</th></tr>
+<tr><td>1-hour meeting</td><td>58 MB</td><td>at least 120 MB</td></tr>
+<tr><td>3-hour workshop</td><td>173 MB</td><td>at least 350 MB</td></tr>
+<tr><td>Full day (8 hours)</td><td>461 MB</td><td>at least 1 GB</td></tr>
+<tr><td>Working week of 20 meeting hours</td><td>1.16 GB</td><td>at least 2.5 GB</td></tr>
+</table></div>
+<h2>Choosing a quality setting for speech</h2>
+<p>If your app offers High, Medium and Low, record the same sentence on each from two metres away and listen. Keep the lowest setting where names and numbers are still clear. Stereo takes more space than mono at the same sample rate in uncompressed formats, and helps little if you only want the words. For anything you might publish as audio, such as an oral history, stay on the higher setting and accept the size.</p>
+
+<!--CTA-->
+<h2>What VoiceVault uses</h2>
+<p>Our app saves compressed audio at about 22 MB per hour, so eight hours is under 200 MB for the audio; its one-time AI download needs space too. It records with the screen off on Android 10 and newer. The bigger saving on a long day is time afterwards: you search a word and tap the line instead of scrubbing through hours, and it writes up decisions, next steps and dates for you to check.</p>
+<h2>Worked example: a two-day training course</h2>
+<p>A made-up case. Rosa will record 6 hours a day for two days in an app set to 128 kbps. That's 12 x 58 = about 700 MB. Rosa has 2.1 GB free, so space is fine, with room for a margin. Battery measures 9% an hour, or 54% a day, so Rosa brings a charger anyway, records four 90-minute files per day, and asks the trainer on the first morning before recording anything. To move the files off afterwards, see <a href="transfer-recordings-from-android.html">transferring recordings from Android</a>.</p>
+<h2>Don't keep what you don't need</h2>
+<p>Long recordings pile up, and each one is something to protect. Decide at the start how long you'll keep it. For most working meetings, once the notes have been sent and nobody has disputed them, the audio has done its job. Follow your organization's retention rule where there is one, and tell people if you plan to keep it longer than they'd expect.</p>
+<h2>The check to run the night before</h2>
+<p>Free space noted, charger packed, a 10-minute test done with the screen off, Do Not Disturb ready. If any one of those fails, you still have time to fix it.</p>
+<p>Write the results next to your estimate so you have real numbers for your phone next time.</p>

@@ -1,0 +1,82 @@
+<!--{
+"order": 100,
+"topic": "Comparing apps",
+"updated": "2026-12-28",
+"title": "Stop Otter AI From Joining Meetings | VoiceVault",
+"h1": "How to stop Otter AI from joining your meetings",
+"description": "Turn off Otter auto-join on web and phone, remove the Notetaker from a live Zoom, Teams or Meet call, disconnect your calendar and handle leftovers.",
+"minutes": 4,
+"answer": "Set auto-join to manual. On the web, open Integrations, Meetings, Default auto-join settings and choose \"Meetings I manually select\". On the phone, look under Account, Account Settings, Meetings. To eject it from a meeting that's running, type \"stop otter\" in the chat. Then check individual calendar events, which keep their own setting.",
+"disclose": "We make VoiceVault, an Android meeting recorder mentioned once at the end. We aren't connected with Otter. The steps come from Otter's help centre; we haven't tested Otter hands-on.",
+"note": "Steps were checked on 28 December 2026 against Otter's help centre. Otter's articles give slightly different web paths, so if one doesn't match your screen try the other.",
+"related": ["remove-read-ai", "is-otter-ai-safe", "otter-alternative-offline", "fireflies-vs-otter", "record-meeting-us-consent-laws"],
+"faq": [
+ ["Why does Otter join meetings I didn't organise?", "If your calendar is connected and auto-join is on, it can act on any event in that calendar with a meeting link, including ones you were only invited to."],
+ ["Someone else's Otter is in my meeting. Can I remove it?", "Yes. Otter says any participant, with or without an account, can type stop otter in the chat. A Zoom host or co-host can also remove it from the participant list."],
+ ["Does uninstalling the phone app stop it?", "No. The auto-join setting and calendar connection live in your account, so change them there first."],
+ ["Will stop otter remove only mine?", "No. Otter says that if several Notetakers are present, the command removes all of them."]
+],
+"sources": [
+ ["Otter help: stop Notetaker from automatically joining", "https://help.otter.ai/hc/en-us/articles/12906714508823-Stop-Otter-Notetaker-from-automatically-joining-your-meetings"],
+ ["Otter help: remove Notetaker from a meeting", "https://help.otter.ai/hc/en-us/articles/14288936562199-Remove-Otter-Notetaker-from-your-Zoom-Google-Meet-or-Microsoft-Teams-meeting"],
+ ["Otter help: disconnect your calendar", "https://help.otter.ai/hc/en-us/articles/12905677109655-Disconnect-your-calendar-Google-Microsoft-Apple-Calendar"],
+ ["Otter help: manage Notetaker for a workspace", "https://help.otter.ai/hc/en-us/articles/13352888993815-Manage-Otter-Notetaker-for-your-workspace"],
+ ["Otter help: block by meeting title keywords", "https://help.otter.ai/hc/en-us/articles/40395809941015-Block-Otter-Notetaker-from-joining-meetings-based-on-meeting-title-keywords"],
+ ["Google: third-party access to your account", "https://support.google.com/accounts/answer/3466521"]
+]
+}-->
+<p>The Notetaker arrives before you do, a client asks who it is, and you realise you connected your calendar months ago. The fix takes about five minutes. Do the steps in this order so nothing slips through.</p>
+
+<h2>1. Remove it from the meeting you're in</h2>
+<p>Type this in the Zoom, Teams or Google Meet chat:</p>
+<blockquote class="copy">stop otter</blockquote>
+<p>Otter says any participant can use it. You can also stop it from the conversation's page in Otter if it's yours. Then say something, briefly: "That was my note taker, it's gone now." If it recorded any of the meeting, open Otter afterwards, check who the notes were shared with, and delete what you shouldn't keep.</p>
+
+<h2>2. Turn off auto-join</h2>
+<h3>On the web</h3>
+<ol>
+<li>Open <b>Integrations</b>.</li>
+<li>Go to the <b>Meetings</b> tab, then <b>Default auto-join settings</b>.</li>
+<li>Choose <b>Meetings I manually select</b>.</li>
+</ol>
+<p>There's also a shortcut: on the home page's Meetings tab, open the AI Notetaker settings and pick the same option.</p>
+<h3>In the phone app</h3>
+<ol>
+<li>Tap <b>Account</b>, then <b>Account Settings</b>.</li>
+<li>Open the <b>Meetings</b> settings and find the auto-join setting.</li>
+<li>Choose the manual option. If you can't see it in your version of the app, use the web steps above.</li>
+</ol>
+
+<h2>3. Check events you changed by hand</h2>
+<p>This is the step people miss. Otter says the default doesn't override events where you switched auto-join on or off yourself. Open the calendar inside Otter and look through the next few weeks, including recurring meetings.</p>
+
+<h2>4. Disconnect the calendar (the firmer fix)</h2>
+<p>If you don't use the Notetaker at all, disconnect. On the web it's under Integrations; in the phone app it's Account Settings, then Connect calendars. Otter says future events that were synced are removed and no new ones arrive. Also remove Otter's access from your Google or Microsoft account's list of connected apps.</p>
+<p>If it still joins, look for remaining future events on the Otter home page and recheck the meeting settings. Then think about a second Otter account under another email, and finally contact Otter support. Otter has a help article on deleting your account if you want to go all the way; save your transcripts first.</p>
+
+<h2>If you only want some meetings blocked</h2>
+<p>Otter's help centre describes blocking the Notetaker by words in the meeting title. A made-up list for a manager might be:</p>
+<blockquote class="copy">1:1<br>Performance<br>Interview<br>Grievance<br>Confidential</blockquote>
+<p>Then make sure those words actually appear in your event titles. Test with a dummy event before you trust it.</p>
+
+<h2>For teams</h2>
+<p>Workspace admins can set the default auto-join behaviour and lock it so members can't override it. If staff keep bringing bots to sensitive meetings, that lock is more reliable than a reminder email. Pair it with one line in your meeting guidance: say when a note taker is running, and switch it off if anyone objects. Recording laws differ, and <a href="record-meeting-us-consent-laws.html">several US states need everyone's consent</a>.</p>
+<p>For context, a proposed class action alleges Otter recorded meetings without all participants' consent. It's an allegation; we cover the privacy questions in <a href="is-otter-ai-safe.html">is Otter AI safe?</a></p>
+<h2>Confirm it worked</h2>
+<p>Don't wait for the next client call to find out. Create a test event in your own calendar with a meeting link, a few minutes ahead, join it and watch for two or three minutes. If nothing arrives, you're set. Then check the next recurring meeting in Otter's calendar and make sure its toggle is off.</p>
+<p>A made-up example: Ben switched to manual on Monday, and on Wednesday the Notetaker still joined the sales review. Ben had turned that series on by hand months earlier, so the new default never applied to it. One toggle fixed it.</p>
+
+<h2>What to say to the people it surprised</h2>
+<blockquote class="copy">Hi [name],<br>The Otter note taker that joined our call on [date] was added automatically from my calendar. I've turned that off. It captured [nothing / the first few minutes]. I've [deleted the recording and transcript / not shared it]. Sorry for the surprise, and tell me if you'd like anything else done.<br>[your name]</blockquote>
+<p>Only say you deleted something after you've checked. If the meeting involved HR, health or legal matters, tell your privacy contact too.</p>
+
+<h2>If it's your whole company</h2>
+<p>When several people's bots keep appearing, ask IT to do two things: set and lock the Workspace default if you have an Otter Workspace, and review which outside apps may connect to company calendars in Google or Microsoft. Personal Otter accounts connected to work calendars are the usual gap, because your Workspace settings don't govern them.</p>
+<h2>Before you reconnect anything</h2>
+<p>If you later turn auto-join back on, decide the rule first. A sensible one: manual by default, switched on event by event, and only after the host has agreed. It takes five seconds per meeting and means every appearance of the Notetaker is one you chose.</p>
+<p>Put a note in your calendar to check the setting again in a month, especially if you change jobs, add a second calendar or reinstall the app.</p>
+<!--CTA-->
+<h2>Notes without an uninvited guest</h2>
+<p>If you liked the notes and only disliked the bot, and your meetings are in a room, a recorder you start yourself avoids the problem. VoiceVault, our Android app, keeps the whole conversation so you don't have to remember it: you press record, search any word later and replay that line. There's no account and no bot, and it never starts recording by itself. It doesn't attend online calls, record phone calls or label speakers. For those, keep a bot and control when it joins.</p>
+
+<p>Also getting Read in your calls? Here's <a href="remove-read-ai.html">how to remove Read AI</a>.</p>

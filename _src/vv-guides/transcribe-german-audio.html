@@ -1,0 +1,121 @@
+<!--{
+ "order": 100,
+ "topic": "Transcribing",
+ "updated": "2026-12-28",
+ "title": "Transcribe German Audio to Text | VoiceVault",
+ "h1": "How to transcribe German audio to text",
+ "description": "Transcribing German: halb drei, reversed numbers, Sie and du, Austrian words, and the limits of software with Swiss German dialect.",
+ "minutes": 4,
+ "answer": "Choose German and get a German transcript before translating. Check times, two-digit numbers, verbs at the ends of long sentences and compound names by ear. Standard German, including with a mild accent, is well supported by many tools. Swiss German dialect is different: results, where you get them, tend to be a Standard German rendering, not the words as spoken.",
+ "disclose": "We make VoiceVault, which transcribes German on Android but does not translate and is not built for Swiss German dialect. Research and product facts are linked below.",
+ "note": "The research paper and product language lists were checked on 28 December 2026. The paper evaluates one model (Whisper large-v3), not the apps mentioned here.",
+ "related": [
+  "transcribe-french-audio",
+  "transcribe-spanish-audio",
+  "interview-transcription-format",
+  "transcribe-meeting-android",
+  "summarize-meeting-transcript"
+ ],
+ "faq": [
+  [
+   "Can software write Swiss German as it is spoken?",
+   "Swiss German has no standard spelling, so tools that handle it generally output Standard German. If you need the dialect wording, a person who speaks it has to type it."
+  ],
+  [
+   "Why are my compound words split?",
+   "Long compounds, especially made-up company ones, are often written as separate words or swapped for more common ones. Search and fix them with a term list."
+  ],
+  [
+   "Should Swiss transcripts use ß?",
+   "Swiss Standard German normally writes ss. Software trained mostly on German from Germany may insert ß, so replace it if your house style is Swiss."
+  ],
+  [
+   "How do I mark an unclear passage?",
+   "Use [unverständlich] with a timestamp. Don't reconstruct a sentence you couldn't hear."
+  ]
+ ],
+ "sources": [
+  [
+   "Dolev et al.: Does Whisper understand Swiss German? (arXiv 2404.19310)",
+   "https://arxiv.org/html/2404.19310v2"
+  ],
+  [
+   "Samsung: Voice Recorder with Galaxy AI",
+   "https://www.samsung.com/us/support/answer/ANS10000942/"
+  ],
+  [
+   "Pixel Phone Help: create, edit and manage transcriptions",
+   "https://support.google.com/pixelphone/answer/16267698?hl=en"
+  ],
+  [
+   "Microsoft Support: transcribe your recordings",
+   "https://support.microsoft.com/en-us/word/transcribe-your-recordings"
+  ]
+ ]
+}
+-->
+<p>German transcripts can look very tidy and still be wrong in the two places that matter at work: the time and the number. And if anyone in the room speaks Swiss German, you're dealing with a different problem altogether.</p>
+
+<h2>Times: the classic trap</h2>
+<div class="table"><table>
+<tr><th>Said</th><th>Means</th><th>Note</th></tr>
+<tr><td>halb drei</td><td>2:30</td><td>Half to three, not half past</td></tr>
+<tr><td>Viertel nach zwei</td><td>2:15</td><td>Widely understood</td></tr>
+<tr><td>viertel drei</td><td>2:15</td><td>Regional; confuses many Germans too</td></tr>
+<tr><td>dreiviertel drei</td><td>2:45</td><td>Regional</td></tr>
+<tr><td>Viertel vor drei</td><td>2:45</td><td>Widely understood</td></tr>
+</table></div>
+<p>Leave the words as said in the transcript and write digits in your summary.</p>
+
+<h2>Other things to check by ear</h2>
+<ul>
+<li><b>Two-digit numbers</b> are said units first: "einundzwanzig" is 21. "Fünfundsechzig" and "sechsundfünfzig" are easy to swap.</li>
+<li><b>"Zwei" and "drei"</b> rhyme; some people say "zwo" to separate them.</li>
+<li><b>Verb at the end:</b> in "wir werden den Vertrag diese Woche nicht unterschreiben", the meaning arrives last. If the recording cuts or overlaps there, you've lost it.</li>
+<li><b>Surnames:</b> Meier, Maier, Meyer and Mayer sound alike. Use the invite list.</li>
+<li><b>Sie and du:</b> keep what was said. In follow-ups, don't switch to du because the software or your own habit did.</li>
+<li><b>Austrian and Swiss words:</b> "Jänner" (January), "heuer" (this year), Swiss "Velo" (bicycle) and "Natel" (mobile phone) may be replaced or misread.</li>
+</ul>
+
+<h2>Swiss German: know the limit</h2>
+<p>Swiss German dialects differ from Standard German in sounds, words and grammar, and have no standard written form. A 2024 study of OpenAI's Whisper model found it usable for Swiss German <i>if Standard German output is what you want</i>. In other words, the result is closer to a translation. The authors also reported changed tenses and substituted words, dropped small words such as "halt" and "dann", errors concentrating around names and numbers, and in some interview transcripts, sentences that weren't in the audio at all.</p>
+<p>So for Swiss German:</p>
+<ul>
+<li>Treat the text as a gist, not a record.</li>
+<li>Never quote it as someone's exact words.</li>
+<li>Ask speakers to use Standard German for decisions, if that's comfortable for them.</li>
+<li>Have a dialect speaker check anything with consequences.</li>
+</ul>
+
+<h2>Compounds, abbreviations and English words</h2>
+<p>German builds long words on the spot, and every workplace has its own. A software team may say "Deployment-Fenster", a builder "Rohbauabnahme". Tools can split these, merge the wrong parts or substitute a common word that sounds close. Make a list of ten or twenty terms before you check, then search for each and for likely near misses. Letters read aloud are another weak spot: abbreviations and order codes often come out as words, so compare them with the paperwork.</p>
+
+<h2>Tools</h2>
+<p>Samsung lists German in Transcript assist, Pixel Recorder lists it even on older Pixels, and Word supports German variants. Our app, VoiceVault (Android 10 and newer), transcribes German speech on the phone from a live recording or an imported file, and keeps the whole conversation: search any word and tap the line to hear it, which is how you settle "halb drei" in a few seconds. It writes recaps in German. It does not translate, does not label speakers, and we make no claim that it handles Swiss German dialect.</p>
+
+<h2>A quick check for one hour of audio</h2>
+<ol>
+<li>Search "halb", "viertel" and "Uhr". Replay each and write the time in digits in your notes.</li>
+<li>Search digits and number words, especially anything ending in "-zig".</li>
+<li>Search "nicht" and "kein" near commitments, and listen for any that vanished.</li>
+<li>Fix surnames and company names against the invitation.</li>
+<li>Mark passages in dialect or crosstalk as [unverständlich] with the time, and ask the speaker.</li>
+<li>Read the decisions back to one person who was there.</li>
+</ol>
+<p>Note at the top of the file which parts were checked. A reader who knows the times and figures were verified, and the rest wasn't, will use the text sensibly.</p>
+
+<!--CTA-->
+<h2>Worked example</h2>
+<p>Made-up excerpt, as transcribed:</p>
+<blockquote class="copy">Frau Meyer, die Lieferung kommt am Dienstag um halb neun, sechsundfünfzig Stück.</blockquote>
+<p>On replay, the number was "fünfundsechzig", and the attendee list spells the name Maier. Corrected, with digits for the follow-up:</p>
+<blockquote class="copy">Guten Tag Frau Maier,<br>zur Bestätigung: Die Lieferung kommt am Dienstag um 8:30 Uhr, insgesamt 65 Stück.<br>Stimmt das so?<br>Freundliche Grüsse<br>[Ihr Name]</blockquote>
+<p>That sign-off is Swiss style. In Germany or Austria you'd write "Mit freundlichen Grüßen". Small, and people notice.</p>
+
+<h2>If you need English</h2>
+<p>Translate after you've corrected the German, and keep both. "Eventuell" means possibly, not eventually, and a translated summary should not turn a "maybe" into a commitment. For long transcripts, <a href="summarize-meeting-transcript.html">summarize in stages</a>. For laying out quotes, see <a href="interview-transcription-format.html">transcript formats</a>.</p>
+<h2>Verbatim or tidy?</h2>
+<p>If you may quote someone, keep what they said, including "na ja", "halt" and an unfinished sentence, and keep regional words. For meeting notes, write plain Standard German and put each decision in one complete sentence with a date and a name. Say which you did at the top of the file. Don't turn a dialect speaker's sentence into Standard German and then present it in quotation marks as their words.</p>
+
+<h2>Record German so it transcribes well</h2>
+<p>Ask people to say times as digits when it matters ("vierzehn Uhr dreißig" instead of "halb drei"), to spell surnames once, and to repeat decisions as one complete sentence. In a mixed room, agree that decisions are restated in Standard German. And ask before recording: "Ist es in Ordnung, wenn ich für die Notizen aufnehme?" Consent rules differ by country and can be strict, so don't treat silence as a yes, and get local advice if you're unsure.</p>

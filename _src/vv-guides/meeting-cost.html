@@ -1,0 +1,121 @@
+<!--{
+ "order": 100,
+ "topic": "Meeting overload",
+ "updated": "2026-12-28",
+ "title": "Meeting Cost Calculator: Time and Salary | VoiceVault",
+ "h1": "Meeting cost calculator: what a meeting really costs",
+ "description": "A free meeting cost calculator with the formula, a sourced load factor and a quick table by group size and length, per meeting and per year.",
+ "minutes": 4,
+ "answer": "Multiply the number of people by each person's hourly cost and by the hours the meeting takes, including preparation and follow-up. Hourly cost is yearly salary times a factor for benefits and payroll costs, divided by paid hours. Eight people on an 80,000 average for 75 minutes comes to about 538, or about 25,800 a year if weekly.",
+ "disclose": "We make VoiceVault, a meeting recorder for Android. The calculator runs in your browser and needs no app.",
+ "note": "The sources below were checked on 28 December 2026. ",
+ "related": [
+  "too-many-meetings",
+  "no-meeting-day",
+  "end-a-meeting-well",
+  "meeting-agenda-template",
+  "meeting-fatigue"
+ ],
+ "faq": [
+  [
+   "Should I use real salaries?",
+   "Use an average or a band midpoint. It is accurate enough for the decision and avoids exposing anyone's pay."
+  ],
+  [
+   "What about meetings with contractors or clients?",
+   "Use their hourly rate in place of the salary calculation, or work out their share separately and add it."
+  ],
+  [
+   "Does the cost include lost focus time?",
+   "No. Time spent getting back into work after a meeting is real but hard to measure. You can allow for it in the prep and follow-up box."
+  ],
+  [
+   "Which currency does the calculator use?",
+   "Whichever you type. The arithmetic is the same, so the result comes out in the currency of the salary you enter."
+  ]
+ ],
+ "sources": [
+  [
+   "US Bureau of Labor Statistics: Employer Costs for Employee Compensation, September 2026 (released 16 December 2026)",
+   "https://www.bls.gov/news.release/ecec.nr0.htm"
+  ]
+ ]
+}-->
+<p>Someone proposes a weekly one-hour meeting with nine people. Nobody would approve a purchase of that size without a question, yet the invite goes straight through. Putting a number on it gives the group something concrete to weigh.</p>
+
+<h2>Meeting cost calculator</h2>
+<p>Change any number. The result updates as you type, and nothing is sent anywhere.</p>
+<p><label for="mc-people">People in the meeting</label><br><input type="number" id="mc-people" min="1" step="1" value="8"></p>
+<p><label for="mc-salary">Average yearly salary (your currency)</label><br><input type="number" id="mc-salary" min="0" step="1000" value="80000"></p>
+<p><label for="mc-load">Load factor for benefits and payroll costs</label><br><input type="number" id="mc-load" min="1" step="0.05" value="1.4"></p>
+<p><label for="mc-hours">Paid hours per year</label><br><input type="number" id="mc-hours" min="1" step="10" value="2080"></p>
+<p><label for="mc-length">Meeting length (minutes)</label><br><input type="number" id="mc-length" min="0" step="5" value="60"></p>
+<p><label for="mc-extra">Prep and follow-up per person (minutes)</label><br><input type="number" id="mc-extra" min="0" step="5" value="15"></p>
+<p><label for="mc-times">Times held per year</label><br><input type="number" id="mc-times" min="1" step="1" value="48"></p>
+<p><b><output id="mc-out" aria-live="polite">Per meeting: 538 · Per year: 25,846 · Hours per year: 480</output></b></p>
+<script>
+(function () {
+  var ids = ["people", "salary", "load", "hours", "length", "extra", "times"];
+  var out = document.getElementById("mc-out");
+  function fmt(n) { return Math.round(n).toLocaleString("en-US"); }
+  function update() {
+    var v = {};
+    for (var i = 0; i < ids.length; i++) {
+      var x = parseFloat(document.getElementById("mc-" + ids[i]).value);
+      if (!isFinite(x) || x < 0) { out.textContent = "Fill in every box with a number of zero or more."; return; }
+      v[ids[i]] = x;
+    }
+    if (v.hours === 0) { out.textContent = "Paid hours per year must be more than zero."; return; }
+    var rate = v.salary * v.load / v.hours;
+    var hoursEach = (v.length + v.extra) / 60;
+    var one = v.people * rate * hoursEach;
+    out.textContent = "Per meeting: " + fmt(one) + " · Per year: " + fmt(one * v.times) + " · Hours per year: " + fmt(v.people * hoursEach * v.times);
+  }
+  for (var j = 0; j < ids.length; j++) document.getElementById("mc-" + ids[j]).addEventListener("input", update);
+  update();
+})();
+</script>
+
+<h2>The formula</h2>
+<blockquote class="copy">Hourly cost per person = yearly salary × load factor ÷ paid hours per year<br>Cost of one meeting = people × hourly cost × (meeting minutes + prep and follow-up minutes) ÷ 60<br>Cost per year = cost of one meeting × times held</blockquote>
+<p>With the starting figures: 80,000 × 1.4 ÷ 2,080 is about 53.85 an hour. Eight people for 75 minutes is 10 person-hours, or about 538 a meeting. Held 48 times, that is about 25,846 and 480 hours.</p>
+
+<h2>Where the load factor comes from</h2>
+<p>Salary is not the whole cost of an hour. In US private industry, wages and salaries were 70.0% of employer compensation costs in September 2026, according to the <a href="https://www.bls.gov/news.release/ecec.nr0.htm">Bureau of Labor Statistics</a>. Dividing by 0.70 gives about 1.43, so 1.4 is a fair starting point there. BLS "wages" and your "salary" aren't defined identically, and other countries differ, so ask finance for your organization's figure. Office space and equipment are not included.</p>
+
+<h2>Ready-made table</h2>
+<p>One meeting, no preparation time, at a loaded cost of 50 an hour per person.</p>
+<div class="table"><table>
+<tr><th>People</th><th>30 minutes</th><th>60 minutes</th><th>90 minutes</th><th>Weekly, 60 min, 48 weeks</th></tr>
+<tr><td>3</td><td>75</td><td>150</td><td>225</td><td>7,200</td></tr>
+<tr><td>5</td><td>125</td><td>250</td><td>375</td><td>12,000</td></tr>
+<tr><td>8</td><td>200</td><td>400</td><td>600</td><td>19,200</td></tr>
+<tr><td>12</td><td>300</td><td>600</td><td>900</td><td>28,800</td></tr>
+<tr><td>20</td><td>500</td><td>1,000</td><td>1,500</td><td>48,000</td></tr>
+</table></div>
+
+<h2>Use the number carefully</h2>
+<p>Cost is not waste. A meeting that settles a contract or stops three weeks of rework is cheap. The figure is also not money you get back: cancel a meeting and salaries stay the same, but the hours go to something else. So compare the cost with the outcome.</p>
+<p>A worked case with invented details: Elena's team holds the weekly meeting above. Elena proposes six people, 45 minutes and the same prep. That is 6 hours per meeting at 53.85, about 323, or about 15,500 a year. The difference is roughly 10,300 in time, and two people get their morning back. They still receive the decisions in writing.</p>
+<p>Avoid using the figure to shame an organizer in front of others. Bring it to them with a suggestion. Our <a href="too-many-meetings.html">meeting audit</a> gives you wording.</p>
+
+<h2>Three costs the calculator leaves out</h2>
+<ul>
+<li><b>Waiting.</b> If eight people wait five minutes for a late start, that is 40 person-minutes each time. At the example rate it is about 36 a meeting, or around 1,700 a year if weekly.</li>
+<li><b>Follow-on meetings.</b> A meeting that ends without a decision often books its own sequel. Count both.</li>
+<li><b>Travel and rooms.</b> Add them separately where they apply.</li>
+</ul>
+<h2>How to present the figure</h2>
+<p>Put it next to what the meeting produced over a month, then offer an option. An invented example:</p>
+<blockquote class="copy">Our Thursday review uses about 40 person-hours a month, roughly 2,150 in salary and benefit costs. In the last month it made two decisions. I suggest we move status to a written note and meet every other week for decisions, then check in eight weeks whether anything slipped.</blockquote>
+<p>Say which assumptions you used. Someone will ask about the salary figure, and "an average of 80,000 with a 1.4 load factor" is an answer they can challenge or accept. If a colleague puts in different numbers and reaches the same conclusion, your case is stronger.</p>
+
+<!--CTA-->
+
+<h2>A second worked case: the daily stand-up</h2>
+<p>Short meetings add up because they repeat. Take seven people, a 15-minute daily stand-up, no preparation and 230 working days, at a loaded 50 an hour. Each one costs 87.50. Across the year that is about 20,100 and 400 hours. The point isn't to scrap stand-ups, which can save far more than that by surfacing blockers early. It is to check that yours does. If most days nobody raises anything that changes what someone else does, try three days a week, or a written check-in on the other two, and see what gets missed over a month. Type those figures into the calculator with your own team size to compare.</p>
+<p>Do the same with any series that has drifted: when did it last change what somebody did? If nobody can remember, you have your answer and a number to go with it.</p>
+
+<h2>Get something for the money</h2>
+<p>A meeting's cost is wasted fastest when nobody can say a week later what it decided. End with owners and dates, using <a href="end-a-meeting-well.html">a five-minute close</a>.</p>
+<p>The write-up is also a cost, which is why the calculator has a follow-up box. For meetings in a room, VoiceVault on an Android phone records the discussion, writes up the decisions, next steps and dates, and drafts a follow-up message you can edit and send from your own email. Each line plays the moment it was said, so checking a figure is quick. It's made on the phone with no account. It won't join a video call, so it isn't the tool for fully remote teams. Ask everyone before you record.</p>

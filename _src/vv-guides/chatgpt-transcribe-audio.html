@@ -1,0 +1,124 @@
+<!--{
+ "order": 100,
+ "topic": "Transcribing",
+ "updated": "2026-12-28",
+ "title": "Can ChatGPT Transcribe Audio? (2026) | VoiceVault",
+ "h1": "Can ChatGPT transcribe audio? What it can and can't do",
+ "description": "ChatGPT audio uploads and Record mode: plans, formats, length limits and data settings, taken from OpenAI's help pages in December 2026.",
+ "minutes": 4,
+ "answer": "Yes, on eligible paid plans. You can attach M4A, MP3, WAV and several other formats up to 512 MB, but in Chat with the Instant model a recording can be up to 6 minutes; longer files may be handled in sections on a best-effort basis. Audio upload is not available on the Free plan. Record mode is only in ChatGPT Classic for Mac.",
+ "disclose": "We make VoiceVault, an Android app that transcribes on the phone, so we have an interest. Everything here about ChatGPT comes from OpenAI's help pages; we have not tested it.",
+ "note": "Checked on 28 December 2026 against OpenAI's help pages. Plans, models and limits change frequently.",
+ "related": [
+  "chatgpt-meeting-notes-prompt",
+  "transcribe-m4a-to-text",
+  "word-transcribe-audio",
+  "claude-meeting-notes",
+  "private-ai-note-taker"
+ ],
+ "faq": [
+  [
+   "Can free ChatGPT transcribe a file?",
+   "OpenAI says audio uploads are not available on the Free plan at this time. You can transcribe elsewhere and paste the text in."
+  ],
+  [
+   "Does ChatGPT label speakers?",
+   "OpenAI warns that speaker identification may be unreliable. Don't rely on it for who agreed to what."
+  ],
+  [
+   "Can it record my meeting on Windows or Android?",
+   "OpenAI says Record works only in ChatGPT Classic for macOS. Other desktop features may differ, so check OpenAI's current help."
+  ],
+  [
+   "Is my recording used for training?",
+   "It depends on your account and settings. Personal accounts have an Improve the model for everyone switch under Data controls. OpenAI says it does not use business content to improve models by default."
+  ]
+ ],
+ "sources": [
+  [
+   "OpenAI Help: uploading files and audio to ChatGPT",
+   "https://help.openai.com/en/articles/8555545-file-uploads-faq"
+  ],
+  [
+   "OpenAI Help: ChatGPT Record",
+   "https://help.openai.com/en/articles/11487532-chatgpt-record"
+  ],
+  [
+   "OpenAI Help: data controls in ChatGPT",
+   "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt"
+  ]
+ ]
+}
+-->
+<p>You've got a recording and a ChatGPT tab open. It's reasonable to drag one into the other. Whether it works depends on your plan, the model you've picked and how long the file is.</p>
+
+<h2>Short answer by situation</h2>
+<div class="table"><table>
+<tr><th>You want to</th><th>Does ChatGPT do it?</th></tr>
+<tr><td>Upload a short voice file and get text</td><td>Yes, on eligible paid plans with a supported model</td></tr>
+<tr><td>Upload a one hour meeting</td><td>Maybe, in sections; may time out</td></tr>
+<tr><td>Upload audio on the Free plan</td><td>No</td></tr>
+<tr><td>Record a meeting live</td><td>Record mode, Mac Classic app only</td></tr>
+<tr><td>Know reliably who spoke</td><td>No</td></tr>
+<tr><td>Upload a video-type MP4 or WebM as audio</td><td>No</td></tr>
+</table></div>
+
+<h2>Uploading a file</h2>
+<p>OpenAI lists these audio formats: WAV, MP3, OGG, audio-only WebM, PCM, FLAC, AAC, M4A and audio-only MP4. Files can be up to 512 MB.</p>
+<p>The model matters. OpenAI's page names GPT-6 at Instant for transcription in Chat, with a 6 minute limit for recordings, and says GPT-6.2 in Chat does not support audio. It also warns that attaching a file can succeed even when transcription isn't available. So if you get a vague reply, check which model is selected. If a file uploads but won't transcribe, OpenAI suggests converting it to WAV.</p>
+<p>For long recordings, split the audio yourself at natural pauses and label the parts. It's more predictable than hoping.</p>
+
+<h3>A request that limits guessing</h3>
+<blockquote class="copy">Transcribe this recording exactly as spoken. Do not summarize or tidy the wording.<br>Put [unclear] wherever you cannot make out a word, and do not fill it in.<br>Mark a change of voice with a new line. Only use a person's name if it is said in the audio; otherwise write "Speaker".<br>If you could not process the whole file, say where you stopped.</blockquote>
+<p>The last line is the one people forget. A transcript that stops halfway can look complete.</p>
+
+<h2>Common reasons it fails</h2>
+<div class="table"><table>
+<tr><th>What you see</th><th>Likely cause</th><th>Fix</th></tr>
+<tr><td>It says it can't listen to audio</td><td>Model without audio support, or Free plan</td><td>Check plan and model</td></tr>
+<tr><td>Upload works, no transcript</td><td>Transcription not available in that chat</td><td>Switch model; try WAV</td></tr>
+<tr><td>Text stops early</td><td>Recording too long</td><td>Split into shorter parts</td></tr>
+<tr><td>File refused</td><td>Read as video, or damaged</td><td>Export audio only</td></tr>
+<tr><td>Many wrong words</td><td>Noise, distance or language</td><td>Check by ear</td></tr>
+</table></div>
+
+<h2>Record mode</h2>
+<p>OpenAI says ChatGPT Record is available in ChatGPT Classic for macOS to Plus, Pro, Business, Enterprise and Edu users, with workspace owners able to switch it on or off (off by default for Enterprise and Edu). A session can run up to 2 hours, the audio is deleted after transcription, and it works best in English. OpenAI also says you are responsible for getting the consent the law requires where you are. Tell people and ask before you record.</p>
+
+<h2>Before you upload a meeting</h2>
+<ul>
+<li>Is this allowed by your employer's AI policy?</li>
+<li>Do the people in it know it was recorded, and would they expect it to go to an online service?</li>
+<li>Check Settings, Data controls, <b>Improve the model for everyone</b>. Turning it off stops future use for training; OpenAI notes that feedback you submit on a reply can still be used.</li>
+</ul>
+
+<h2>When the audio shouldn't leave your phone</h2>
+<p>Our app, VoiceVault, does the remembering and the writing up on an Android phone (10 and newer): it records or imports audio, transcribes it there, and drafts decisions, next steps and dates that link back to the sound. No account, and it runs in airplane mode after a one-time AI download. Recording, transcripts and search are free, with recaps for your first three meetings. It's not for video calls or phone calls, it has no speaker labels, and it has no iPhone or computer version. You can still copy the text into ChatGPT afterwards if that's allowed.</p>
+
+<!--CTA-->
+<h2>Worked example</h2>
+<p>Made-up case. Femi has a 22 minute M4A of a volunteer committee meeting and a Plus account.</p>
+<ol>
+<li>At a 6 minute cap per recording in Chat, that's four parts. Femi cuts at pauses: 0 to 5:50, 5:40 to 11:30, and so on, with ten seconds of overlap.</li>
+<li>Each part goes up with the request above.</li>
+<li>Femi pastes the four texts into one document and deletes the doubled lines at the joins.</li>
+<li>Then comes a second request, for decisions and actions, using <a href="chatgpt-meeting-notes-prompt.html">a meeting notes prompt</a>.</li>
+<li>Femi checks two sums and one name against the recording.</li>
+</ol>
+<p>Keeping transcription and summarizing as two steps helps. You can check the text before anything is built on it.</p>
+
+<h2>Check the result before you use it</h2>
+<p>A language model can produce text that reads smoothly where the audio was unclear, which makes errors hard to spot by eye. Check against the sound, not against your sense of what's plausible.</p>
+<ol>
+<li>Compare the first and last sentence with the audio, to make sure nothing was cut.</li>
+<li>Count the parts. If you uploaded four, you should have four.</li>
+<li>Replay every amount, date and name.</li>
+<li>Look for sentences that are suspiciously tidy in a noisy stretch.</li>
+<li>Check the joins between parts for repeated or missing lines.</li>
+</ol>
+<p>If you asked for "exactly as spoken" and received polished prose, say so and ask again, or use a tool made for transcripts.</p>
+
+<p>Keep the audio until the text has been checked and used, and delete uploaded files and chats you no longer need.</p>
+
+<h2>Other options</h2>
+<p>If you pay for Microsoft 365 through work, <a href="word-transcribe-audio.html">Word's Transcribe</a> may already be there, with speaker separation. For a comparison of format handling, see <a href="transcribe-m4a-to-text.html">transcribing M4A files</a>.</p>

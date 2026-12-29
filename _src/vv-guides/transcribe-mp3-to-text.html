@@ -1,0 +1,130 @@
+<!--{
+ "order": 100,
+ "topic": "Transcribing",
+ "updated": "2026-12-28",
+ "title": "Transcribe MP3 to Text: Quality Matters | VoiceVault",
+ "h1": "Transcribe MP3 to text, and get fewer mistakes",
+ "description": "How to turn an MP3 into text with Word, Gemini or on-device apps, and how bitrate, noise and re-saving change the number of errors.",
+ "minutes": 4,
+ "answer": "Upload the MP3 to a tool that takes it directly: Word for Microsoft 365, the Gemini app, ChatGPT on a paid plan, or an Android app with import. Accuracy depends mostly on what was captured: microphone distance, noise, overlap and how hard the file was compressed. Saving a poor MP3 at a higher bitrate does not repair it.",
+ "disclose": "We make VoiceVault, one of the options below. Limits for other products come from their own help pages; we have not tested them.",
+ "note": "Product limits and Google's recording advice were checked on 28 December 2026.",
+ "related": [
+  "transcribe-m4a-to-text",
+  "word-transcribe-audio",
+  "transcribe-interview-android",
+  "transcribe-meeting-android",
+  "summarize-meeting-transcript"
+ ],
+ "faq": [
+  [
+   "Does a higher bitrate make transcription better?",
+   "It helps when you choose it at recording time. Re-saving an existing low-bitrate file at a higher number only makes it bigger."
+  ],
+  [
+   "Will noise removal help?",
+   "Sometimes it makes speech easier for you to hear but not for the software. Keep the original, and compare a short section of both before processing the whole file."
+  ],
+  [
+   "How do I split a long MP3?",
+   "Use an audio editor and cut at pauses, with a few seconds of overlap between parts so no sentence is lost at the join."
+  ],
+  [
+   "Can I transcribe an MP3 of a phone call?",
+   "If you have the right to use the recording, yes. Phone audio carries less detail, so check names and numbers closely."
+  ]
+ ],
+ "sources": [
+  [
+   "Google Cloud Speech-to-Text: best practices",
+   "https://docs.cloud.google.com/speech-to-text/docs/best-practices"
+  ],
+  [
+   "Library of Congress: MP3 (MPEG Layer III audio encoding)",
+   "https://www.loc.gov/preservation/digital/formats/fdd/fdd000012.shtml"
+  ],
+  [
+   "Microsoft Support: transcribe your recordings",
+   "https://support.microsoft.com/en-us/word/transcribe-your-recordings"
+  ],
+  [
+   "Gemini Apps Help: upload and analyze files (Android)",
+   "https://support.google.com/gemini/answer/14903178?hl=en&co=GENIE.Platform%3DAndroid"
+  ],
+  [
+   "OpenAI Help: uploading files and audio to ChatGPT",
+   "https://help.openai.com/en/articles/8555545-file-uploads-faq"
+  ]
+ ]
+}
+-->
+<p>MP3 files arrive with a history. A downloaded webinar, an export from a voice recorder, a call recording that has been forwarded twice. The format opens everywhere. The trouble is what may have been lost along the way.</p>
+
+<h2>Judge the file in one minute</h2>
+<p>Open the file's details and note the bitrate (kbps) and sample rate (kHz). Then play thirty seconds from a busy part.</p>
+<div class="table"><table>
+<tr><th>What you find</th><th>What to expect</th></tr>
+<tr><td>Close voice, quiet room, 96 kbps or more</td><td>A good draft that needs light checking</td></tr>
+<tr><td>Meeting table, one phone, some echo</td><td>Usable, with errors at the far seats</td></tr>
+<tr><td>Very low bitrate, watery or metallic sound</td><td>Frequent wrong words; plan to check by ear</td></tr>
+<tr><td>Phone call audio, 8 kHz</td><td>Names and letters confused (F and S, M and N)</td></tr>
+<tr><td>You can't follow it yourself</td><td>Software will not do better</td></tr>
+</table></div>
+<p>These are rules of thumb from how lossy audio behaves, not measured scores.</p>
+
+<h2>Why compression matters</h2>
+<p>MP3 is lossy: it removes detail to save space. Google's speech-to-text guidance says that using MP3 and other lossy codecs during recording or transmission may reduce accuracy, recommends lossless formats such as FLAC, and suggests capturing at 16,000 Hz or higher. It also advises against resampling. In practice:</p>
+<ul>
+<li>If you still have the original recording, transcribe that, not the MP3 copy.</li>
+<li>Don't convert a file more often than you must.</li>
+<li>Don't "upgrade" 32 kbps to 320 kbps. Nothing comes back.</li>
+<li>Next time, record lossless or at a generous bitrate if the words matter.</li>
+</ul>
+
+<h2>Three ways to get the text</h2>
+<h3>Word for Microsoft 365</h3>
+<p>Choose Home, the Dictate menu, <b>Transcribe</b>, then <b>Upload audio</b>. MP3 is accepted. Microsoft separates speakers and gives timestamps you can click. A Microsoft 365 subscription includes 5 hours of uploaded audio a month. Microsoft's page also notes a restriction to certain organization accounts, explained in <a href="word-transcribe-audio.html">our Word guide</a>.</p>
+<h3>Google's Gemini app</h3>
+<p>Attach the MP3 and ask: "Transcribe this word for word. Write [unclear] where you cannot tell." Google lists a total audio length of 10 minutes, or 3 hours with AI Pro or Ultra, and files up to 100 MB. ChatGPT also takes MP3 on paid plans, with its own length limits.</p>
+<h3>On your Android phone</h3>
+<p>VoiceVault is our app for Android 10 and newer. It imports MP3 and writes the transcript on the phone, so the audio is not uploaded. Its strength for long files is remembering: search any word and tap the line to hear it again, which turns checking a poor file into a few short listens. Importing, transcribing and sharing as text are free. It covers speech in 25 European languages, does not label speakers, and like any tool it will struggle with audio you can barely hear yourself.</p>
+
+<h2>Record better MP3s next time</h2>
+<p>If you control the recording, a few choices matter more than any software setting.</p>
+<ul>
+<li>Put the recorder in the middle of the speakers, closer to the quietest one.</li>
+<li>Get it off a surface that drums or hums. A folded cloth under a phone helps with table knocks.</li>
+<li>Close the window and move away from projectors, fans and coffee machines.</li>
+<li>Ask people to take turns on the parts that matter, such as figures and decisions.</li>
+<li>Do a ten second test and play it back before the real thing.</li>
+<li>Avoid shouting straight into the mic: clipped, distorted peaks can't be repaired. Google's guidance also says to avoid clipping.</li>
+</ul>
+<p>More on placement in <a href="transcribe-meeting-android.html">recording an in-person meeting</a>.</p>
+
+<!--CTA-->
+<h2>Worked example: the forwarded training call</h2>
+<p>Made-up case. Grace receives "training_final_v2.mp3": 38 minutes, 9 MB. The arithmetic (9 MB over 2,280 seconds) is about 32 kbps. That's thin for speech with several people.</p>
+<ol>
+<li>She asks the sender for the original. It turns out to be a 36 MB file from the meeting recorder, and she uses that.</li>
+<li>Had there been no original, she would have transcribed the thin file, then listened again only where she needed facts.</li>
+<li>Either way she writes a short list of expected terms first (product names, the trainer's name), then searches the transcript for near misses and fixes them in one pass.</li>
+</ol>
+
+<h2>Which tool for which job</h2>
+<ul>
+<li><b>You need speaker names:</b> pick a tool that separates speakers, such as Word's Transcribe, and confirm each label by ear.</li>
+<li><b>You need it private:</b> pick something that transcribes on your own device, and check that claim in its own documentation.</li>
+<li><b>You need a quote to publish:</b> any draft will do, as long as you replay the exact words.</li>
+<li><b>You only need the gist:</b> transcribe, search for your topic and listen to those minutes. Proofreading the whole file is wasted effort.</li>
+</ul>
+
+<h2>Fix errors quickly</h2>
+<ul>
+<li><b>Find and replace</b> repeated mistakes, such as one product name spelled three ways.</li>
+<li><b>Listen for negatives.</b> "Can" and "can't" are easy to swap on compressed audio.</li>
+<li><b>Verify figures</b> against a slide or email if one exists.</li>
+<li><b>Mark, don't guess.</b> Write [inaudible 12:40] and move on.</li>
+</ul>
+<p>If you're holding an M4A rather than an MP3, the questions are different (what's inside the file and which tools open it), covered in <a href="transcribe-m4a-to-text.html">transcribing M4A to text</a>. Once you have clean text, <a href="summarize-meeting-transcript.html">here's how to cut it down to what matters</a>.</p>
+<h2>Know what you're allowed to do with it</h2>
+<p>An MP3 you downloaded may belong to someone else, and a recording of colleagues or customers carries their words. Transcribing a public talk for your own notes is different from republishing it. For work recordings, check that people were told, check where your employer allows audio to be uploaded, and delete copies you made along the way.</p>

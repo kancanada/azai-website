@@ -35,6 +35,9 @@ article ul,article ol{margin:0 0 18px 22px}article li{margin-bottom:8px}
 table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}
 th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
 th{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink2)}
+blockquote.copy{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:10px 0 24px;font-size:17px}
+.topics{margin:18px 0 6px}.topics a{display:inline-block;margin:0 14px 8px 0}
+article input[type=number]{font:inherit;color:inherit;width:100%;max-width:260px;padding:10px 14px;margin-top:4px;border:1px solid var(--line);border-radius:12px;background:#fff}
 .note{font-size:15px;color:var(--ink2)}
 .disclose{font-size:15px;color:var(--ink2);background:rgba(109,74,255,.07);border-radius:14px;padding:14px 18px;margin:0 0 26px}
 .cta{background:#121214;color:#fff;border-radius:26px;padding:30px;margin:44px 0;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
@@ -91,8 +94,33 @@ def load(path):
     meta["slug"] = os.path.splitext(os.path.basename(path))[0]
     return meta
 
-guides = sorted((load(os.path.join(HERE, f)) for f in os.listdir(HERE) if f.endswith(".html")), key=lambda g: g["order"])
+TOPICS = ["Minutes", "Agendas and meeting types", "Follow-ups and action items", "Meeting overload", "Recording on Android",
+          "Recording and the law", "Transcribing", "Comparing apps", "Private meetings"]
+OLD = {"meeting-minutes-template": "Minutes", "one-on-one-meeting-template": "Agendas and meeting types", "meeting-action-items": "Follow-ups and action items",
+       "how-to-take-meeting-notes": "Minutes", "transcribe-meeting-android": "Recording on Android", "record-lecture-android": "Recording on Android",
+       "record-meeting-canada-consent": "Recording and the law", "record-meeting-us-consent-laws": "Recording and the law",
+       "offline-speech-to-text-android": "Transcribing", "transcribe-interview-android": "Transcribing",
+       "keep-meetings-off-the-cloud": "Private meetings", "private-ai-note-taker": "Private meetings", "is-otter-ai-safe": "Private meetings"}
+
+guides = sorted((load(os.path.join(HERE, f)) for f in os.listdir(HERE) if f.endswith(".html")), key=lambda g: (g["order"], g["slug"]))
 os.makedirs(OUT, exist_ok=True)
+# held.txt lists guides written but not published yet, one slug a line
+held = os.path.join(HERE, "held.txt")
+held = set(open(held).read().split()) if os.path.exists(held) else set()
+guides = [g for g in guides if g["slug"] not in held]
+live = {g["slug"]: g for g in guides}
+for g in guides: g.setdefault("topic", OLD.get(g["slug"], "Comparing apps"))
+
+def related(g):
+    """The guide's own picks first, then others on the same topic. Six at most."""
+    picks = [live[s] for s in g.get("related", []) if s in live and s != g["slug"]]
+    same = [o for o in guides if o["topic"] == g["topic"] and o is not g and o not in picks]
+    i = next((n for n, o in enumerate(same) if o["slug"] > g["slug"]), 0)
+    return (picks + same[i:] + same[:i])[:6]
+
+def unlink(text):
+    """Drops links to guides that aren't published yet, keeping the words."""
+    return re.sub(r'<a href="([a-z0-9-]+)\.html">(.*?)</a>', lambda m: m.group(0) if m.group(1) in live else m.group(2), text, flags=re.S)
 
 def cta(slug):
     return (f'<div class="cta"><div><h3>Meeting over. It\'s off your mind.</h3>'
@@ -104,14 +132,14 @@ for g in guides:
     if len(g["title"]) > 60 or len(g["description"]) > 155:
         print(f'too long: {g["slug"]} (title {len(g["title"])}, description {len(g["description"])})')
     url = SITE + g["slug"] + ".html"
-    faq = "".join(f"<details><summary>{html.escape(q)}</summary><p>{a}</p></details>" for q, a in g["faq"])
+    faq = "".join(f"<details><summary>{html.escape(q)}</summary><p>{unlink(a)}</p></details>" for q, a in g["faq"])
     sources = "".join(f'<li><a href="{u}" rel="nofollow noopener">{html.escape(l)}</a></li>' for l, u in g["sources"])
-    others = "".join(f'<a href="{o["slug"]}.html">{html.escape(o["h1"])}<span>{html.escape(o["description"])}</span></a>' for o in guides if o is not g)
+    others = "".join(f'<a href="{o["slug"]}.html">{html.escape(o["h1"])}<span>{html.escape(o["description"])}</span></a>' for o in related(g))
     body = (f'<div class="crumbs"><a href="/voicevault/">VoiceVault</a> › <a href="/voicevault/guides/">Guides</a></div>'
             f'<article><h1>{html.escape(g["h1"])}</h1><div class="meta">Updated {nice(g.get("updated", UPDATED))} · {g["minutes"]} min read</div>'
             f'<div class="answer"><b>Short answer</b>{g["answer"]}</div>'
             + (f'<p class="disclose">{g["disclose"]}</p>' if g.get("disclose") else "")
-            + g["body"].replace("<!--CTA-->", cta(g["slug"]))
+            + unlink(g["body"]).replace("<!--CTA-->", cta(g["slug"]))
             + f'<h2>Questions</h2>{faq}'
             + (f'<h2>Sources</h2><ul class="sources">{sources}</ul><p class="note">{g.get("note", "Prices and features were checked on 31 October 2026 and change often; check each provider before you buy.")}</p>' if sources else "")
             + f'</article><h2 style="font-size:24px;margin-top:40px">More guides</h2><div class="more">{others}</div>')
@@ -127,11 +155,22 @@ for g in guides:
                   {"@type": "ListItem", "position": 3, "name": g["h1"], "item": url}]}]
     open(os.path.join(OUT, g["slug"] + ".html"), "w").write(page(g["title"], g["description"], url, body, schema))
 
-items = "".join(f'<a href="{g["slug"]}.html">{html.escape(g["h1"])}<span>{html.escape(g["description"])}</span></a>' for g in guides)
+used = [t for t in TOPICS if any(g["topic"] == t for g in guides)]
+anchor = lambda t: t.lower().replace(" ", "-")
+items = "".join(f'<h2 id="{anchor(t)}" style="font-size:24px;margin-top:34px">{t}</h2><div class="more">' + "".join(
+    f'<a href="{g["slug"]}.html">{html.escape(g["h1"])}<span>{html.escape(g["description"])}</span></a>' for g in guides if g["topic"] == t) + "</div>" for t in used)
+topics = '<p class="topics">' + "".join(f'<a href="#{anchor(t)}">{t}</a>' for t in used) + "</p>"
 index_body = (f'<div class="crumbs"><a href="/voicevault/">VoiceVault</a> › Guides</div><article><h1>Meeting notes guides</h1>'
               f'<p>For people whose week is full of meetings: how to remember what was said, write it up and act on it. From the team that makes VoiceVault. '
-              f'Where we compare other apps, we say where they\'re the better choice.</p></article><div class="more">{items}</div>{cta("guides-index")}')
+              f'Where we compare other apps, we say where they\'re the better choice.</p>{topics}</article>{items}{cta("guides-index")}')
 open(os.path.join(OUT, "index.html"), "w").write(page("Meeting notes guides for Android | VoiceVault",
      "How to record a meeting, write it up and follow it up on Android, with templates, consent rules and honest comparisons of AI note takers.",
      SITE, index_body, {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Meeting notes guides", "url": SITE}))
-print("built", len(guides), "guides")
+# Sitemap: one entry per published guide
+sm = os.path.join(HERE, "..", "..", "sitemap.xml"); x = open(sm).read()
+for g in guides:
+    u, d = SITE + g["slug"] + ".html", g.get("updated", UPDATED)
+    if u in x: x = re.sub(rf"(<loc>{re.escape(u)}</loc>\s*<lastmod>)[^<]+", rf"\g<1>{d}", x)
+    else: x = x.replace("</urlset>", f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{d}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>\n</urlset>")
+open(sm, "w").write(x)
+print("built", len(guides), "guides,", len(held), "held")

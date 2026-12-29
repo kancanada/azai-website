@@ -1,0 +1,110 @@
+<!--{
+ "order": 100,
+ "topic": "Transcribing",
+ "updated": "2026-12-28",
+ "title": "ChatGPT Meeting Notes Prompts to Copy | VoiceVault",
+ "h1": "ChatGPT prompts for meeting notes, ready to copy",
+ "description": "Complete prompts for minutes, action items, a follow-up email and a gap check, built to flag uncertainty instead of inventing owners.",
+ "minutes": 4,
+ "answer": "Give ChatGPT the transcript plus the meeting's purpose, the attendee list and the date. Ask for decisions, actions and open questions, and say plainly that a missing owner or date must be written as 'not stated'. Ask for a short quote beside each decision so you can check it, and read the draft against the transcript before sending.",
+ "disclose": "We make VoiceVault, which drafts meeting notes on an Android phone, so we have an interest. The prompts below are ours; we make no claim about how any ChatGPT model performs with them.",
+ "note": "ChatGPT's data settings and audio limits were checked on 28 December 2026 on OpenAI's help pages.",
+ "related": [
+  "chatgpt-transcribe-audio",
+  "claude-meeting-notes",
+  "summarize-meeting-transcript",
+  "meeting-action-items",
+  "follow-up-email-after-meeting"
+ ],
+ "faq": [
+  [
+   "Can I use my own notes instead of a transcript?",
+   "Yes. Paste them in and say they are incomplete notes, so the model should not fill gaps. Ask it to list what is missing."
+  ],
+  [
+   "Why does it invent deadlines?",
+   "A format with a due date column invites one. Tell it explicitly to write 'not stated' and to use only dates said in the text."
+  ],
+  [
+   "Should I paste confidential meetings into ChatGPT?",
+   "Only if your employer allows it and your data settings suit the content. Remove names and figures that the task doesn't need."
+  ],
+  [
+   "Do these prompts work in other assistants?",
+   "They are plain instructions, so you can paste them into other tools. Check the output the same way."
+  ]
+ ],
+ "sources": [
+  [
+   "OpenAI Help: data controls in ChatGPT",
+   "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt"
+  ],
+  [
+   "OpenAI Help: uploading files and audio to ChatGPT",
+   "https://help.openai.com/en/articles/8555545-file-uploads-faq"
+  ]
+ ]
+}
+-->
+<p>"Summarize this meeting" gets you a smooth paragraph that sounds right and may quietly assign your colleague a task nobody gave them. Better prompts ask for less polish and more evidence.</p>
+
+<h2>Prompt 1: the notes</h2>
+<blockquote class="copy">You are preparing notes from a meeting transcript.<br>Meeting: [name]. Date: [date]. Purpose: [one line].<br>Attendees: [names and roles].<br><br>Using only the transcript below, write:<br>1. Decisions (only things the group agreed). Under each, quote the sentence that shows agreement.<br>2. Actions: task, owner, due date. If no owner or date was said, write "not stated". Do not assign one.<br>3. Proposals discussed but not agreed.<br>4. Open questions.<br>5. A list of anything you are unsure about, including words that look mis-transcribed.<br><br>Do not add facts, causes or opinions that are not in the transcript. Keep names as I spelled them above.<br><br>Transcript:<br>[paste]</blockquote>
+
+<h2>Prompt 2: challenge the draft</h2>
+<blockquote class="copy">Check your notes against the transcript again.<br>For every decision and action, say "explicit" if someone clearly stated it, or "inferred" if you pieced it together.<br>Move anything inferred into a separate list.<br>Then name any later remark that changed or cancelled an earlier point.</blockquote>
+<p>That last line matters. Meetings reverse themselves ("actually, let's hold that until June"), and a summary can keep the first version.</p>
+
+<h2>Prompt 3: the follow-up email</h2>
+<blockquote class="copy">From the checked notes only, draft an email to [recipients].<br>Subject line first. Then: what we decided, who is doing what by when, and one question I need answered: [question].<br>Under 150 words. Plain, warm, no filler. Leave [square brackets] wherever information is missing.</blockquote>
+
+<h2>Prompt 4: just my commitments</h2>
+<blockquote class="copy">List what I, [name], said I would do, and what others said they would send me. Give the quote for each. If it was "I can try" or "maybe", label it as tentative.</blockquote>
+
+<h2>Worked example</h2>
+<p>Made-up transcript lines:</p>
+<blockquote class="copy">Noor: I think we should move the workshop to the 14th.<br>Ben: That could work. Let me check the room.<br>Noor: And someone needs to tell the speakers.</blockquote>
+<p>A careless summary says: "Workshop moved to the 14th. Ben to tell speakers." Neither is true. What you want back:</p>
+<blockquote class="copy">Decisions: none.<br>Proposal: move workshop to the 14th (Noor), depends on room.<br>Actions: check room availability. Owner: Ben. Due: not stated.<br>Open: who tells the speakers (not stated).</blockquote>
+<p>If you get the careless version, run prompt 2.</p>
+
+<h2>Prompts for other meeting types</h2>
+<p>Swap the list of sections in prompt 1 and keep the rules about "not stated" and quotes.</p>
+<blockquote class="copy">Client call: list what the client asked for, their concerns in their own words, what we promised, any price or date mentioned, and questions we did not answer.</blockquote>
+<blockquote class="copy">One-to-one: list topics, agreements on both sides and follow-ups. Leave out personal or health remarks. Do not judge performance or mood.</blockquote>
+<blockquote class="copy">Project status: for each workstream give status as stated, blockers, decisions needed and who was said to own them. If no status was given, write "not discussed".</blockquote>
+
+<h2>What to check before sending</h2>
+<div class="table"><table>
+<tr><th>Look for</th><th>How</th></tr>
+<tr><td>Invented owners and dates</td><td>Search the transcript for each</td></tr>
+<tr><td>Maybes turned into decisions</td><td>Read the quoted line</td></tr>
+<tr><td>Wrong numbers</td><td>Replay the audio</td></tr>
+<tr><td>Missing disagreement</td><td>Ask "what did anyone object to?"</td></tr>
+<tr><td>Only the start and end covered</td><td>Check a topic from the middle</td></tr>
+</table></div>
+
+<h2>Why these rules are in the prompts</h2>
+<ul>
+<li><b>Context first:</b> without the purpose and attendee list, the model can't tell a passing remark from the reason for the meeting.</li>
+<li><b>Quotes:</b> they turn checking from rereading everything into searching for a sentence. If a quote isn't in your transcript, treat the whole line as suspect.</li>
+<li><b>"Not stated":</b> it gives the model an honest option when the meeting itself left a gap. That gap is worth seeing, because someone has to close it.</li>
+<li><b>A separate list of doubts:</b> it puts likely mishearings where you'll look at them, instead of hiding them in fluent text.</li>
+</ul>
+
+<!--CTA-->
+<h2>Where the transcript comes from</h2>
+<p>ChatGPT takes audio only on eligible paid plans, with length limits (see <a href="chatgpt-transcribe-audio.html">what it can transcribe</a>). You can also turn off <b>Improve the model for everyone</b> under Data controls.</p>
+<p>If you'd rather skip the copy and paste, our Android app VoiceVault does the documenting on the phone: record the meeting and it writes up decisions, next steps and dates, with every line linked to the moment it was said, so checking is a tap. It drafts the follow-up too. Recording and transcribing are free, with recaps and follow-ups for the first three meetings. It's for meetings in the room or calls on speaker, and it doesn't label speakers.</p>
+
+<h2>Small habits that improve results</h2>
+<ul>
+<li>At the end of the meeting, read the actions aloud with names and dates. The transcript then contains a clean list.</li>
+<li>Give the attendee list, so near-miss names get mapped correctly.</li>
+<li>Say what you won't need: small talk, the fire drill, lunch.</li>
+<li>One meeting per chat, so details don't leak between them.</li>
+</ul>
+<p>For writing tasks people finish, see <a href="meeting-action-items.html">action items people actually do</a>.</p>
+<h2>When a transcript is too long</h2>
+<p>If the text is rejected or the answer only covers the beginning, split it by agenda item, run prompt 1 on each part, then paste the results back together with this: "Merge these section notes. Where a later section changes an earlier point, keep the later one and say that it changed. Do not add anything new."</p>
+<p>Then read the merged notes once against your agenda. Any item with nothing under it was either skipped in the meeting or lost in the split, and you want to know which before you send.</p>

@@ -1,0 +1,106 @@
+<!--{
+ "order": 100,
+ "topic": "Recording on Android",
+ "updated": "2026-12-28",
+ "title": "Record With a Bluetooth Mic on Android | VoiceVault",
+ "h1": "How to record with a Bluetooth microphone on Android",
+ "description": "How Bluetooth mic recording works on Android, why quality can drop, when wired or USB is better, and a two-minute test to see which mic is in use.",
+ "minutes": 4,
+ "answer": "Pair the microphone or headset, open your recorder and check whether it lets you pick that input, then do a short test: tap the Bluetooth mic, then the phone, and see which is louder on playback. Many apps keep using the phone's mic, and classic Bluetooth lowers microphone audio quality, so wired or USB is often the safer choice.",
+ "disclose": "We make VoiceVault, an Android recorder and note taker, which appears below as one option. Steps for other products come from their makers' help pages; we haven't tested them hands-on.",
+ "note": "Menu steps and limits were checked against the pages below on 28 December 2026. Names and options vary by phone, app version and Android version.",
+ "related": [
+  "android-recording-stops-by-itself",
+  "record-meeting-on-android",
+  "transcribe-interview-android",
+  "record-lecture-android",
+  "transcribe-meeting-android"
+ ],
+ "faq": [
+  [
+   "Why does my recording sound muffled with earbuds?",
+   "Android's developer documentation says classic Bluetooth lowers audio quality when a Bluetooth microphone is used. Earbuds are also tuned for your own voice, not the room."
+  ],
+  [
+   "Are Bluetooth earbuds good for recording a meeting?",
+   "Usually not. A mic in your ear hears you well and everyone else poorly. A phone in the middle of the table is normally better for a group."
+  ],
+  [
+   "Does LE Audio fix the quality problem?",
+   "It helps: Android says input can reach 32 kHz with LE Audio. Your phone, headset and recording app all have to support it."
+  ],
+  [
+   "Will VoiceVault work with my Bluetooth mic?",
+   "We don't claim compatibility with particular devices. Do the short test below with your own mic before relying on it."
+  ]
+ ],
+ "sources": [
+  [
+   "Android Developers: Bluetooth Low Energy Audio",
+   "https://developer.android.com/develop/connectivity/bluetooth/ble-audio/overview"
+  ],
+  [
+   "Android Developers: LE Audio recording",
+   "https://developer.android.com/develop/connectivity/bluetooth/ble-audio/audio-recording"
+  ],
+  [
+   "9to5Google: Recorder can capture audio from Bluetooth headphones (2020)",
+   "https://9to5google.com/2020/12/07/google-recorder-bluetooth-headphones/"
+  ],
+  [
+   "Android Developers: Sharing audio input",
+   "https://developer.android.com/media/platform/sharing-audio-input"
+  ]
+ ]
+}-->
+<p>You want the microphone closer to the speaker than your phone can be, or you want to clip something on and walk around. A Bluetooth mic can do that. The catch is that pairing it doesn't guarantee your recorder is listening to it.</p>
+<h2>How it works</h2>
+<p>Pairing connects the device to your phone. Which microphone gets used is then decided by Android and the recording app. Apps can ask for a particular input, and some offer a setting or button for it. Others just use whatever the system hands them, often the built-in mic. Music playing through your earbuds tells you nothing about where recording comes from.</p>
+<p>Google's Recorder added support for external and Bluetooth mics in 2020, and Samsung owners report a Bluetooth microphone setting in Voice Recorder on some versions. Check your own app's settings.</p>
+<h2>The quality trade-off</h2>
+<p>Classic Bluetooth was designed with limited room for a two-way link, and Android's documentation says it lowers audio quality when you use a Bluetooth microphone. The newer LE Audio standard (built into Android 13 and later) improves this, with input up to 32 kHz, when phone, headset and app all support it. Wireless mic systems that plug a receiver into the USB port are a different thing from Bluetooth; follow their maker's instructions.</p>
+<div class="table"><table>
+<tr><th>Option</th><th>Good</th><th>Watch for</th></tr>
+<tr><td>Phone's own mic</td><td>Nothing to pair or charge; picks up a whole table</td><td>Distance and table noise</td></tr>
+<tr><td>Bluetooth headset or mic</td><td>No cable; close to one speaker</td><td>Lower quality, dropouts, app may ignore it</td></tr>
+<tr><td>Wired headset mic</td><td>Simple and steady</td><td>Needs a jack or adapter; cable</td></tr>
+<tr><td>USB-C microphone</td><td>Good quality without pairing</td><td>Phone and app support vary; uses the charging port</td></tr>
+</table></div>
+<h2>The two-minute test</h2>
+<ol>
+<li>Pair or plug in the mic and charge it.</li>
+<li>Open the recorder and look for a microphone or input choice.</li>
+<li>Put the mic on the far side of the room from the phone.</li>
+<li>Start recording. Say "this is the external mic" right next to it, then "this is the phone" next to the phone.</li>
+<li>Play it back. Whichever sentence is loud and close is the mic in use.</li>
+<li>Lock the screen, walk to the distance you'll really use, and talk for a minute. Listen for dropouts.</li>
+</ol>
+<p>A made-up result: the phone sentence is crisp and the earbud sentence is faint and distant. The app ignored the earbuds, so either change its input setting or put the phone where the earbud was.</p>
+<h2>Common faults</h2>
+<div class="table"><table>
+<tr><th>Fault</th><th>Try</th></tr>
+<tr><td>Recorder uses the phone mic</td><td>Look for an input setting; connect the device before opening the app</td></tr>
+<tr><td>Muffled or tinny sound</td><td>Compare with the phone's mic and use whichever is clearer</td></tr>
+<tr><td>Gaps or crackle</td><td>Keep the phone and mic closer; move away from walls and bodies between them</td></tr>
+<tr><td>Stops partway</td><td>Charge the mic fully; check it didn't power itself off</td></tr>
+</table></div>
+<p>For earbuds, check in Bluetooth settings that the device is allowed to be used for calls, since the microphone side of many headsets belongs to that profile. Take earbuds out of the case and wear or position them as you would on the day.</p>
+<h2>Why the phone often wins</h2>
+<p>Phone microphones are placed and processed to hear speech, and a phone on a table is roughly the same distance from several people. A headset mic is built to hear the person wearing it and to play down everyone else, which is the opposite of what a group meeting needs. So an external mic earns its place mainly when one person is the source and the phone can't get near them: a speaker who paces, or a guide on a noisy floor.</p>
+<!--CTA-->
+<h2>With VoiceVault</h2>
+<p>VoiceVault is our recorder for Android 10 and newer. When a headset or Bluetooth mic is connected, the recording screen lets you choose it or the phone's own microphone. We can't promise how any particular mic will sound, so run the test above first. For most meetings, the phone flat in the middle of the table does the job. After the meeting you can search and replay what was said, get decisions and dates written up, and send a follow-up.</p>
+<h2>Which to pick</h2>
+<ul>
+<li><b>Meeting around a table:</b> the phone itself. See <a href="transcribe-meeting-android.html">where to put it</a>.</li>
+<li><b>Interview across a desk:</b> the phone, or a wired or USB mic between you.</li>
+<li><b>Lecture from the back row:</b> move closer first; see <a href="record-lecture-android.html">recording a lecture</a>. Ask the lecturer before wearing or placing a mic on them.</li>
+<li><b>Walking site visit:</b> a clip mic can help, if your test passes while moving.</li>
+</ul>
+<p>Tell people when you're recording, and be especially clear if the microphone is small enough to miss. A clip mic on your collar should be announced, not discovered.</p>
+<h2>A pre-meeting line for the mic itself</h2>
+<p>When you clip a microphone to someone else, ask them directly and show them how to switch it off:</p>
+<blockquote class="copy">This little clip records to my phone. Are you happy to wear it? Press here to mute it if you want to say something off the record.</blockquote>
+<p>Remember it keeps listening when they walk away. Stop the recording before anyone leaves the room with it on.</p>
+<h2>Before the real session</h2>
+<p>Repeat the test in the actual room if you can, with the real distance and background noise. Carry the phone's own mic as the fallback: if the external one misbehaves at the start, disconnect it, place the phone in the middle and carry on. Nobody in the room will mind a ten-second change. They will mind being asked to repeat an hour.</p>

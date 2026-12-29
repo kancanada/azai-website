@@ -1,0 +1,120 @@
+<!--{
+ "order": 100,
+ "topic": "Transcribing",
+ "updated": "2026-12-28",
+ "title": "Claude Meeting Notes: Prompt and Setup | VoiceVault",
+ "h1": "Using Claude for meeting notes: prompts, projects and Drive",
+ "description": "A meeting notes prompt for Claude, how to set up a project for recurring meetings, what the Drive connector does, and privacy settings.",
+ "minutes": 4,
+ "answer": "Give Claude a text transcript, not audio: audio files aren't among the upload types Anthropic's help page lists. Paste or attach it, ask for decisions, actions and open questions with a supporting quote for each, and require 'not stated' for missing owners or dates. For a recurring meeting, put your format and attendee list in a project.",
+ "disclose": "We make VoiceVault, an Android app that makes transcripts and notes on the phone; its optional Google Drive backup can connect to Claude. Details about Claude come from Anthropic's help pages.",
+ "note": "Upload types, projects, connectors and privacy settings were checked on 28 December 2026 on Anthropic's help pages. They change often.",
+ "related": [
+  "chatgpt-meeting-notes-prompt",
+  "summarize-meeting-transcript",
+  "meeting-minutes-template",
+  "action-items-template",
+  "private-ai-note-taker"
+ ],
+ "faq": [
+  [
+   "Can I upload an M4A to Claude?",
+   "Anthropic's upload help page lists documents and images, not audio. Transcribe the file first and give Claude the text."
+  ],
+  [
+   "Do I need a paid plan for projects?",
+   "No. Anthropic says free users can create up to five projects. Some expanded project features are paid only."
+  ],
+  [
+   "Can Claude edit my Google Doc minutes?",
+   "The Drive connector can change only files Claude created. Anthropic offers separate connectors for editing Google files; check its current help."
+  ],
+  [
+   "Are my chats used to train Claude?",
+   "On consumer accounts it depends on your privacy setting for model improvement. Commercial plans are not used for training by default. Check your own settings."
+  ]
+ ],
+ "sources": [
+  [
+   "Anthropic: upload files to Claude",
+   "https://support.claude.com/en/articles/8241126-upload-files-to-claude"
+  ],
+  [
+   "Anthropic: what are projects?",
+   "https://support.claude.com/en/articles/9517075-what-are-projects"
+  ],
+  [
+   "Anthropic: use Google Workspace connectors",
+   "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
+  ],
+  [
+   "Anthropic Privacy Center: is my data used for model training?",
+   "https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training"
+  ]
+ ]
+}
+-->
+<p>Claude is good to hand a long transcript to, but the setup matters more than the wording. Get the text in, say what a finished set of notes looks like, and keep that instruction somewhere you don't have to retype it.</p>
+
+<h2>Get the transcript in</h2>
+<ul>
+<li><b>Paste it</b> into the chat, or attach it as TXT, DOCX or PDF. Anthropic lists up to 500 MB per chat file and 20 files per chat.</li>
+<li><b>Don't attach audio.</b> It isn't in the listed upload types.</li>
+<li><b>Pull it from Google Drive</b> with the connector, described below.</li>
+</ul>
+
+<h2>The prompt</h2>
+<blockquote class="copy">Here is a transcript of [meeting], held on [date]. Attendees: [names]. I need notes for people who were not there.<br><br>First, pull out the exact quotes that show a decision or a commitment.<br>Then, based on those quotes, write:<br>- Summary: three sentences.<br>- Decisions.<br>- Actions as a table: task, owner, due date. Write "not stated" if the transcript does not say. Never guess an owner or date.<br>- Open questions and disagreements.<br>- Anything uncertain, including likely transcription errors.<br><br>Use only the transcript. If it doesn't answer something, say so.<br><br>&lt;transcript&gt;<br>[paste]<br>&lt;/transcript&gt;</blockquote>
+<p>Asking for quotes first gives you something to check, and wrapping the transcript in tags keeps your instructions separate from what people said.</p>
+
+<h2>A project for a recurring meeting</h2>
+<p>Projects hold instructions and files that apply to every chat inside them. Free accounts can create up to five.</p>
+<ol>
+<li>Create a project called, say, "Monday ops".</li>
+<li>In the instructions, put your format, the "not stated" rule and your tone.</li>
+<li>Add a short file of names, roles, product terms and abbreviations.</li>
+<li>Add last week's approved notes, so open actions can be carried forward.</li>
+<li>Start a new chat in the project for each meeting.</li>
+</ol>
+<p>Anthropic says each project has its own chats and knowledge base; if you want something remembered next week, add it to the project files yourself. A newer version of projects is rolling out with different behaviour.</p>
+<blockquote class="copy">Compare this week's transcript with last week's notes. List each of last week's actions as done, still open, or not mentioned. Do not mark anything done unless someone said so.</blockquote>
+
+<h2>Google Drive</h2>
+<p>Anthropic says its Google Workspace connectors are available to all users, with an owner enabling them on Team and Enterprise plans. Claude can search and read your files. Points to know:</p>
+<ul>
+<li>It extracts text only; images in documents are ignored.</li>
+<li>A Doc added to a chat on the web is a copy that doesn't update.</li>
+<li>Adding Drive files to projects works only in private projects.</li>
+<li>It can change only files it created.</li>
+</ul>
+
+<h2>Where to keep the results</h2>
+<p>A chat is a poor filing system. Once the notes are checked, move them to wherever your team looks: a shared Doc, the project tool or an email. Name them with the date and meeting. If they live in Drive and you use the connector, later chats can search them, so keep approved notes apart from drafts. Otherwise an old guess can come back looking like a decision.</p>
+
+<p>If two people would read the meeting differently, say so in the request and ask for both readings, with the lines that support each.</p>
+
+<h2>Privacy first</h2>
+<p>A transcript holds other people's words. Check your workplace's AI rules. On a consumer account, look under Settings, Privacy, for the model improvement switch; Anthropic says incognito chats are not used for training. Cut anything the notes don't need.</p>
+
+<h2>Before you send anything</h2>
+<ul>
+<li>Every action has an owner, or openly says it has none.</li>
+<li>Every date was said in the meeting.</li>
+<li>Names are spelled as on the invite.</li>
+<li>Nothing private has slipped in from small talk.</li>
+<li>Someone who attended would recognise the summary.</li>
+</ul>
+
+<!--CTA-->
+<h2>Where VoiceVault fits</h2>
+<p>Our app handles the step before Claude, and often the notes as well. On an Android phone it remembers the meeting (the full recording, searchable) and writes up decisions, next steps and dates on the device. You can share the transcript as text for free. The one-time US$19.99 unlock adds Google Drive backup, which can connect to Claude, along with unlimited recaps. It doesn't join video calls, record phone calls or label speakers.</p>
+
+<h2>Worked example</h2>
+<p>Made-up line: "Kofi: I'll probably get the figures over, maybe end of week." Good output puts this under actions as "Send figures, owner Kofi, due: end of week (tentative: 'probably', 'maybe')". If Claude writes "Kofi will send figures Friday", it has firmed up a maybe and turned "end of week" into a day. Ask it to restore the speaker's wording.</p>
+<p>Then check two things yourself: the quotes exist in the transcript, and nothing important from the middle of the meeting is missing. For long meetings, see <a href="summarize-meeting-transcript.html">how to summarize a long transcript</a>, and for the finished shape, a <a href="meeting-minutes-template.html">minutes template</a>.</p>
+<h2>Follow-up prompts worth keeping</h2>
+<blockquote class="copy">Draft a follow-up email from the checked notes only, under 150 words. Put square brackets where information is missing. Do not promise anything that was not agreed.</blockquote>
+<blockquote class="copy">What in this transcript would someone who disagreed with the summary point to? Quote the lines.</blockquote>
+<blockquote class="copy">List every number and date in the transcript with the sentence around it, so I can check them against the recording.</blockquote>
+<p>The last one is the most useful five minutes you can spend. Work down the list with the audio open.</p>
+<p>Keep your prompt in a note you can copy from, and change it when a draft goes wrong. If Claude keeps listing ideas as actions, add one line saying that an action needs someone to agree to do it.</p>
