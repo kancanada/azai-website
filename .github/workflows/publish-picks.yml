@@ -168,7 +168,7 @@ jobs:
                   </div>'''
                   # Score breakdown bars
                   if sb:
-                      details_html += '<div class="breakdown"><h3>Score Breakdown</h3>'
+                      details_html += '<div class="breakdown"><h2>Score Breakdown</h2>'
                       for key, label, icon in [('costScore','Cost Efficiency','&#128176;'),('performanceScore','Performance','&#128200;'),('yieldScore','Yield','&#128181;'),('sizeScore','Size & Liquidity','&#127974;'),('diversificationScore','Diversification','&#127760;')]:
                           val = safe_round(sb.get(key, 0), 0)
                           bar_cls = 'great' if float(val) >= 75 else 'good' if float(val) >= 50 else 'fair' if float(val) >= 25 else 'bad'
@@ -177,7 +177,7 @@ jobs:
                   # Top holdings
                   holdings = rd.get('topHoldings', [])
                   if holdings:
-                      details_html += '<div class="holdings"><h3>Top Holdings</h3><div class="holdings-list">'
+                      details_html += '<div class="holdings"><h2>Top Holdings</h2><div class="holdings-list">'
                       for h in holdings[:10]:
                           hname = html.escape(str(h.get('name', h.get('symbol', '?'))))
                           hweight = safe_round(h.get('weight', h.get('percentage', 0)), 2)
@@ -220,10 +220,26 @@ jobs:
                   for key, title, icon in section_config:
                       if key in ai and ai[key] and title not in seen_titles:
                           seen_titles.add(title)
-                          ai_html += f'<div class="ai-section"><div class="ai-title"><span class="ai-icon">{icon}</span><h3>{title}</h3></div><p>{html.escape(str(ai[key]))}</p></div>'
+                          ai_html += f'<div class="ai-section"><div class="ai-title"><span class="ai-icon">{icon}</span><h2>{title}</h2></div><p>{html.escape(str(ai[key]))}</p></div>'
 
               page_title = f"{ticker} {'ETF' if is_etf else 'Stock'} Analysis - {verdict} | AZAI Oracle"
-              page_desc = f"AZAI Oracle analysis of {html.escape(name)} ({ticker}). Verdict: {verdict}. {'ETF composite score and breakdown.' if is_etf else f'Intrinsic value ${iv}.'}"
+              page_desc = f"AZAI Oracle analysis of {html.escape(name)} ({ticker}). Verdict: {verdict}. {'ETF composite score and breakdown.' if is_etf else (f'Intrinsic value ${iv}.' if iv != 'N/A' else 'Valuation, risks and future outlook.')}"
+
+              page_url = f"https://azai.ca/picks/{slug}.html"
+              org = {"@type": "Organization", "name": "Kan Canada Trading Corp.", "url": "https://azai.ca/", "logo": {"@type": "ImageObject", "url": "https://azai.ca/logo_dark.png"}}
+              schema = json.dumps([
+                  {"@context": "https://schema.org", "@type": "Article",
+                   "headline": f"{name} ({ticker}) Analysis - {verdict}",
+                   "description": html.unescape(page_desc),
+                   "image": "https://azai.ca/og-image.png",
+                   "datePublished": str(timestamp), "dateModified": str(timestamp),
+                   "author": org, "publisher": org, "inLanguage": "en",
+                   "mainEntityOfPage": page_url, "url": page_url},
+                  {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                      {"@type": "ListItem", "position": 1, "name": "AZAI", "item": "https://azai.ca/"},
+                      {"@type": "ListItem", "position": 2, "name": "AZAI Picks", "item": "https://azai.ca/picks/"},
+                      {"@type": "ListItem", "position": 3, "name": f"{name} ({ticker})", "item": page_url}]},
+              ], ensure_ascii=False).replace('<', '\\u003c')
 
               page_html = f"""<!DOCTYPE html>
           <html lang="en">
@@ -232,23 +248,20 @@ jobs:
             <meta name="viewport" content="width=device-width, initial-scale=1.0">
             <title>{page_title}</title>
             <meta name="description" content="{page_desc}">
-            <meta name="robots" content="index, follow">
+            <meta name="robots" content="index,follow,max-image-preview:large">
             <link rel="canonical" href="https://azai.ca/picks/{slug}.html">
             <meta property="og:title" content="{page_title}">
             <meta property="og:description" content="{page_desc}">
             <meta property="og:url" content="https://azai.ca/picks/{slug}.html">
             <meta property="og:type" content="article">
-            <script type="application/ld+json">
-            {{
-              "@context": "https://schema.org",
-              "@type": "Article",
-              "headline": "{ticker} Analysis - {verdict}",
-              "description": "{page_desc}",
-              "datePublished": "{timestamp}",
-              "publisher": {{ "@type": "Organization", "name": "AZAI Oracle" }},
-              "url": "https://azai.ca/picks/{slug}.html"
-            }}
-            </script>
+            <meta property="og:site_name" content="AZAI">
+            <meta property="og:image" content="https://azai.ca/og-image.png">
+            <meta property="og:image:alt" content="AZAI Oracle stock and ETF analysis">
+            <meta name="twitter:card" content="summary_large_image">
+            <meta name="twitter:title" content="{page_title}">
+            <meta name="twitter:description" content="{page_desc}">
+            <meta name="twitter:image" content="https://azai.ca/og-image.png">
+            <script type="application/ld+json">{schema}</script>
             <link rel="icon" type="image/png" href="/favicon.png">
             <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
             <style>
@@ -263,6 +276,10 @@ jobs:
               .nav-logo span em {{ font-style:normal; color:#D4A574; }}
               .nav-links a {{ color:rgba(250,248,245,0.7); text-decoration:none; margin-left:28px; font-size:0.85rem; }}
               .nav-links a:hover {{ color:#D4A574; }}
+
+              /* Breadcrumb */
+              nav.crumbs {{ display:block; padding:0; background:none; margin-bottom:20px; font-size:0.8rem; color:#6b6b78; }}
+              nav.crumbs a {{ color:#8a5a2b; text-decoration:none; }}
 
               /* Report container */
               .report {{ max-width:720px; margin:0 auto; padding:48px 24px; }}
@@ -309,7 +326,7 @@ jobs:
 
               /* Score breakdown */
               .breakdown {{ background:#fff; border:1px solid #eee; border-radius:14px; padding:24px; margin-bottom:24px; }}
-              .breakdown h3 {{ font-size:0.82rem; text-transform:uppercase; letter-spacing:1px; color:#aaa; margin-bottom:16px; }}
+              .breakdown h2 {{ font-size:0.82rem; text-transform:uppercase; letter-spacing:1px; color:#aaa; margin-bottom:16px; }}
               .bar-row {{ display:flex; align-items:center; margin-bottom:12px; gap:10px; }}
               .bar-icon {{ font-size:1rem; width:24px; text-align:center; }}
               .bar-label {{ font-size:0.82rem; color:#555; width:130px; flex-shrink:0; font-weight:500; }}
@@ -323,7 +340,7 @@ jobs:
 
               /* Holdings */
               .holdings {{ background:#fff; border:1px solid #eee; border-radius:14px; padding:24px; margin-bottom:24px; }}
-              .holdings h3 {{ font-size:0.82rem; text-transform:uppercase; letter-spacing:1px; color:#aaa; margin-bottom:16px; }}
+              .holdings h2 {{ font-size:0.82rem; text-transform:uppercase; letter-spacing:1px; color:#aaa; margin-bottom:16px; }}
               .holding-row {{ display:flex; justify-content:space-between; padding:8px 0; border-bottom:1px solid #f5f3f0; }}
               .holding-row:last-child {{ border-bottom:none; }}
               .holding-name {{ font-size:0.85rem; color:#555; }}
@@ -333,7 +350,7 @@ jobs:
               .ai-section {{ background:#fff; border:1px solid #eee; border-radius:14px; padding:24px 28px; margin-bottom:14px; }}
               .ai-title {{ display:flex; align-items:center; gap:10px; margin-bottom:10px; }}
               .ai-icon {{ font-size:1.2rem; }}
-              .ai-section h3 {{ font-size:0.95rem; font-weight:700; color:#1a1a2e; }}
+              .ai-section h2 {{ font-size:0.95rem; font-weight:700; color:#1a1a2e; }}
               .ai-section p {{ font-size:0.88rem; color:#555; line-height:1.7; }}
 
               /* CTA */
@@ -359,10 +376,11 @@ jobs:
           </head>
           <body>
             <nav>
-              <a href="/oracle.html" class="nav-logo"><img src="/logo_dark.png" alt="AZAI Oracle"><span>AZAI <em>Oracle</em></span></a>
+              <a href="/oracle.html" class="nav-logo"><img width="128" height="128" src="/logo_dark.png" alt="AZAI Oracle"><span>AZAI <em>Oracle</em></span></a>
               <div class="nav-links"><a href="/picks/">Picks</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a></div>
             </nav>
             <article class="report">
+              <nav class="crumbs" aria-label="Breadcrumb"><a href="/">AZAI</a> &rsaquo; <a href="/picks/">AZAI Picks</a> &rsaquo; {html.escape(ticker)}</nav>
               <div class="report-header">
                 <div class="report-date">AZAI Oracle Report &mdash; {date_str}</div>
                 <h1>{html.escape(name)}</h1>
@@ -404,6 +422,14 @@ jobs:
           with open('sitemap.xml', 'r') as f:
               sitemap = f.read()
 
+          # Keep each page's own date; only pages written in this run get today's
+          old_dates = dict(re.findall(r'<loc>(https://azai\.ca/picks/[^<]*)</loc>\s*<lastmod>([^<]*)</lastmod>', sitemap))
+          new_urls = {f"https://azai.ca/picks/{t.lower().replace('.', '-')}.html" for t in published}
+          sitemap_entries = [
+              e if u in new_urls else e.replace(f'<lastmod>{today}<', f'<lastmod>{old_dates.get(u, today)}<')
+              for e in sitemap_entries for u in re.findall(r'<loc>([^<]*)</loc>', e)
+          ]
+
           # Remove ALL pick URLs (including /picks/ index and individual pages)
           sitemap = re.sub(r'\s*<url>\s*<loc>https://azai\.ca/picks/[^<]*</loc>.*?</url>', '', sitemap, flags=re.DOTALL)
           # Re-add picks index + deduplicated individual pages
@@ -425,7 +451,7 @@ jobs:
                   ehtml = ef.read()
               # Extract metadata from the generated page
               title_m = re.search(r'<h1>(.*?)</h1>', ehtml)
-              ticker_m = re.search(r'<span class="ticker-badge">(\w+)</span>', ehtml)
+              ticker_m = re.search(r'<span class="ticker-badge">([^<]+)</span>', ehtml)
               verdict_m = re.search(r'<span class="verdict-pill verdict-(\w+)">(.*?)</span>', ehtml)
               date_m = re.search(r'AZAI Oracle Report &mdash; (.*?)</div>', ehtml)
               price_m = re.search(r'hero-price">\$([\d.]+)', ehtml)
@@ -434,7 +460,7 @@ jobs:
               etf_m = re.search(r'etf-badge', ehtml)
 
               t = ticker_m.group(1) if ticker_m else slug_name.upper()
-              n = title_m.group(1) if title_m else slug_name.upper()
+              n = html.unescape(title_m.group(1)) if title_m else slug_name.upper()
               v = verdict_m.group(2) if verdict_m else 'N/A'
               vc2 = verdict_m.group(1) if verdict_m else 'bad'
               ds = date_m.group(1) if date_m else ''
@@ -461,19 +487,41 @@ jobs:
               sub_line = ' &middot; '.join(sub_parts)
               cards_html += f'''<a href="/picks/{pd['slug']}.html" class="pick-card">
                 <div class="pick-top"><span class="pick-ticker">{pd['ticker']}</span><span class="pick-date">{pd['date']}</span></div>
-                <div class="pick-name">{html.escape(pd['name'])}</div>
+                <h2 class="pick-name">{html.escape(pd['name'])}</h2>
                 {f'<div class="pick-sub">{sub_line}</div>' if sub_line else ''}
                 <span class="verdict-pill verdict-{pd['vc']}">{pd['verdict']}</span>
               </a>\n'''
+
+          index_schema = json.dumps([
+              {"@context": "https://schema.org", "@type": "CollectionPage", "name": "AZAI Picks", "url": "https://azai.ca/picks/",
+               "description": "Browse top-rated stock and ETF analyses from AZAI Oracle users.", "inLanguage": "en",
+               "publisher": {"@type": "Organization", "name": "Kan Canada Trading Corp.", "url": "https://azai.ca/"},
+               "mainEntity": {"@type": "ItemList", "numberOfItems": len(all_picks_data), "itemListElement": [
+                   {"@type": "ListItem", "position": i, "name": f"{p['name']} ({p['ticker']})", "url": f"https://azai.ca/picks/{p['slug']}.html"}
+                   for i, p in enumerate(all_picks_data, 1)]}},
+              {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                  {"@type": "ListItem", "position": 1, "name": "AZAI", "item": "https://azai.ca/"},
+                  {"@type": "ListItem", "position": 2, "name": "AZAI Picks", "item": "https://azai.ca/picks/"}]},
+          ], ensure_ascii=False).replace('<', '\\u003c')
 
           index_html = f'''<!DOCTYPE html>
           <html lang="en">
           <head>
             <meta charset="UTF-8">
             <meta name="viewport" content="width=device-width, initial-scale=1.0">
-            <title>AZAI Picks - Top-Rated Stock & ETF Analyses | AZAI Oracle</title>
+            <title>AZAI Picks - Top-Rated Stock &amp; ETF Analyses | AZAI Oracle</title>
             <meta name="description" content="Browse top-rated stock and ETF analyses from AZAI Oracle users. Intrinsic value, AI insights, and verdicts.">
             <link rel="canonical" href="https://azai.ca/picks/">
+            <meta name="robots" content="index,follow,max-image-preview:large">
+            <meta property="og:site_name" content="AZAI">
+            <meta property="og:type" content="website">
+            <meta property="og:url" content="https://azai.ca/picks/">
+            <meta property="og:title" content="AZAI Picks - Top-Rated Stock &amp; ETF Analyses | AZAI Oracle">
+            <meta property="og:description" content="Browse top-rated stock and ETF analyses from AZAI Oracle users. Intrinsic value, AI insights, and verdicts.">
+            <meta property="og:image" content="https://azai.ca/og-image.png">
+            <meta property="og:image:alt" content="AZAI Oracle stock and ETF analysis">
+            <meta name="twitter:card" content="summary_large_image">
+            <script type="application/ld+json">{index_schema}</script>
             <link rel="icon" type="image/png" href="/favicon.png">
             <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
             <style>
@@ -508,7 +556,7 @@ jobs:
           </head>
           <body>
             <nav>
-              <a href="/oracle.html" class="nav-logo"><img src="/logo_dark.png" alt="AZAI"><span>AZAI <em>Oracle</em></span></a>
+              <a href="/oracle.html" class="nav-logo"><img width="128" height="128" src="/logo_dark.png" alt="AZAI"><span>AZAI <em>Oracle</em></span></a>
               <div class="nav-links"><a href="/picks/">Picks</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a></div>
             </nav>
             <div class="container">
